@@ -1,0 +1,74 @@
+{
+  "circles": {
+    "0": {
+      "name": "God Mode",
+      "level": "Circle 0",
+      "description": "天道层 - 系统创始人，拥有无限权限",
+      "members": [{"role": "Prime", "name": "@Prime"}],
+      "permissions": ["*"],
+      "actions": ["*"],
+      "layer_access": {"L0": "write", "L1": "write", "L2": "write", "L3": "write", "L4": "write"}
+    },
+    "1": {
+      "name": "Board",
+      "level": "Circle 1",
+      "description": "董事会层 - 战略决策，审查权力",
+      "members": [
+        {"role": "Board", "name": "@Builder"},
+        {"role": "Board", "name": "@Devil"},
+        {"role": "Board", "name": "@Sage"},
+        {"role": "Board", "name": "@Keeper"}
+      ],
+      "permissions": ["approve_rfc", "veto", "emergency_interrupt", "review_architecture", "consult_strategy"],
+      "actions": ["approve_rfc", "veto", "emergency_interrupt", "review_architecture", "consult_strategy", "read"],
+      "layer_access": {"L0": "read", "L1": "write", "L2": "write", "L3": "read", "L4": "read"}
+    },
+    "2": {
+      "name": "Strategy",
+      "level": "Circle 2",
+      "description": "战略层 - 规划与架构设计",
+      "members": [
+        {"role": "Orchestrator", "name": "@Orchestrator"},
+        {"role": "Inference", "name": "@Inference"}
+      ],
+      "permissions": ["create_rfc", "modify_strategy", "read_context", "propose_architecture", "allocate_budget"],
+      "actions": ["create_rfc", "modify_strategy", "read_context", "propose_architecture", "allocate_budget", "read"],
+      "layer_access": {"L0": "read", "L1": "read", "L2": "read", "L3": "write", "L4": "read"}
+    },
+    "3": {
+      "name": "Execution",
+      "level": "Circle 3",
+      "description": "执行层 - AI Agents 任务执行",
+      "members": [{"role": "Workers", "name": "@Worker-*"}],
+      "permissions": ["execute_task", "read_context", "write_code", "create_report", "update_status"],
+      "actions": ["execute_task", "read_context", "write_code", "create_report", "update_status", "read"],
+      "layer_access": {"L0": "read", "L1": "read", "L2": "read", "L3": "read", "L4": "write"}
+    },
+    "4": {
+      "name": "Guest",
+      "level": "Circle 4",
+      "description": "访客层 - 外部观察者，只能读取公开内容",
+      "members": [{"role": "Guest", "name": "@Guest"}],
+      "permissions": ["read_public", "view_bulletin"],
+      "actions": ["read_public", "view_bulletin", "read"],
+      "layer_access": {"L0": "read", "L1": "read", "L2": "read", "L3": "read", "L4": "read"}
+    }
+  },
+  "raci_matrix": {
+    "rfc_approval": {"Prime": "A", "Board": "R", "GM": "C", "Workers": "I"},
+    "standard_compliance": {"GM": "R", "Prime": "I", "Board": "I", "Workers": "I"},
+    "violation_handling": {"Prime": "A", "GM": "R", "Board": "C", "Workers": "I"},
+    "permission_assignment": {"Prime": "A", "Board": "R", "GM": "C", "Workers": "I"},
+    "architecture_approval": {"Prime": "A", "Board": "R", "Agent-Inference": "R", "GM": "C", "Workers": "I"},
+    "budget_allocation": {"Prime": "A", "Agent-Orchestrator": "R", "Agent-Cost": "R", "Board": "C", "Workers": "I"},
+    "emergency_interrupt": {"Prime": "A", "GM": "R", "Board": "C", "Workers": "I"},
+    "priority_arbitration": {"Prime": "A", "Board": "R", "Agent-Orchestrator": "C", "GM": "C", "Workers": "I"}
+  },
+  "layers": {
+    "L0": {"name": "天道层 (Genesis)", "description": "系统基因，不可变核心", "required_circle": 0, "files": ["SOUL.md", "Constitution/Charter.md"]},
+    "L1": {"name": "愿景层 (Vision)", "description": "长期目标与使命", "required_circle": 1, "files": ["Vision/*.md"]},
+    "L2": {"name": "宪法层 (Constitution)", "description": "治理规则与标准", "required_circle": 1, "files": ["Constitution/*.md", "04-governance/02-standards/*.md"]},
+    "L3": {"name": "战略层 (Strategy)", "description": "战略规划与架构", "required_circle": 2, "files": ["Infrastructure/*.md", "04-governance/03-protocols/*.md"]},
+    "L4": {"name": "执行层 (Execution)", "description": "具体实现与任务", "required_circle": 3, "files": ["Agents/**/*", "Hive/**/*"]}
+  }
+}

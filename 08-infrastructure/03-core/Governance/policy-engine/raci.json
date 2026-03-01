@@ -1,0 +1,10 @@
+{
+  "rfc_approval": {"Prime": "A", "Board": "R", "GM": "C", "Workers": "I"},
+  "standard_compliance": {"GM": "R", "Prime": "I", "Board": "I", "Workers": "I"},
+  "violation_handling": {"Prime": "A", "GM": "R", "Board": "C", "Workers": "I"},
+  "permission_assignment": {"Prime": "A", "Board": "R", "GM": "C", "Workers": "I"},
+  "architecture_approval": {"Prime": "A", "Board": "R", "Agent-Inference": "R", "GM": "C", "Workers": "I"},
+  "budget_allocation": {"Prime": "A", "Agent-Orchestrator": "R", "Agent-Cost": "R", "Board": "C", "Workers": "I"},
+  "emergency_interrupt": {"Prime": "A", "GM": "R", "Board": "C", "Workers": "I"},
+  "priority_arbitration": {"Prime": "A", "Board": "R", "Agent-Orchestrator": "C", "GM": "C", "Workers": "I"}
+}

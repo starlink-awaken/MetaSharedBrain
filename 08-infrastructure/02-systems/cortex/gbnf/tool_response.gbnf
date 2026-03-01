@@ -1,0 +1,45 @@
+# Extended JSON Tool Response Grammar with Logit Masking Support
+# Supports: nested objects, arrays, all JSON types, tool response patterns
+
+# Root
+root   ::= object
+
+# Object structures
+object ::= "{" space members "}"
+members ::= pair ("," space pair)*
+pair ::= string ":" space value
+
+# String patterns (supports alphanumeric, underscores, hyphens, dots, slashes)
+string ::= """ [a-zA-Z0-9_\-./:]* """
+
+# Value types
+value ::= string | number | boolean | null | object | array
+
+# Numbers (integers and floats, including negative)
+number ::= "-"? [0-9]+ ("." [0-9]+)?
+
+# Booleans
+boolean ::= "true" | "false"
+
+# Null
+null ::= "null"
+
+# Arrays
+array ::= "[" space (value ("," space value)*)? "]" space
+
+# Whitespace
+space ::= " "*
+
+# Tool response envelope (common pattern)
+tool_response ::= "{" space
+    """type""" ":" space """tool""" ","
+    """name""" ":" space string ","
+    """result""" ":" space value
+"}"
+
+# Error response envelope
+error_response ::= "{" space
+    """type""" ":" space """error""" ","
+    """message""" ":" space string ","
+    """code""" ":" space number
+"}"

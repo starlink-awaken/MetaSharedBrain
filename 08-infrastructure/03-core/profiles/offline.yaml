@@ -1,0 +1,17 @@
+---
+name: offline
+mode: LocalFirst
+description: Execution profile for offline or restricted environments.
+constraints:
+  llm_fallback: "ollama/llama3"
+  embedding_fallback: "local/bge-small"
+  network_access: False
+  vector_search: LocalOnly
+  event_log: SyncToDisk
+actions:
+  on_start:
+    - check_ollama_status
+    - load_local_matrix
+  on_error:
+    - cache_for_resync
+---

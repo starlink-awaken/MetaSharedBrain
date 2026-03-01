@@ -1,0 +1,14 @@
+Layer: "L4"
+SemanticLayer: "08-infrastructure"
+semantic_index:
+  purpose: "Infrastructure Layer - Systems, Hive and Core"
+  description: "SharedBrain 的技术基石。包含治理引擎、感知系统、内存管理以及底层的矩阵元数据。"
+  maturity: 95
+  status: "ACTIVE"
+  child_dirs:
+    - "01-hive"
+    - "02-systems"
+    - "03-core"
+    - "04-operators"
+    - "05-archive"
+    - "06-messages"

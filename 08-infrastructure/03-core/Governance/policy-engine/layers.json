@@ -1,0 +1,7 @@
+{
+  "L0": {"name": "天道层 (Genesis)", "description": "系统基因，不可变核心", "required_circle": 0, "files": ["SOUL.md", "Constitution/Charter.md"]},
+  "L1": {"name": "愿景层 (Vision)", "description": "长期目标与使命", "required_circle": 1, "files": ["Vision/*.md"]},
+  "L2": {"name": "宪法层 (Constitution)", "description": "治理规则与标准", "required_circle": 1, "files": ["Constitution/*.md", "04-governance/02-standards/*.md"]},
+  "L3": {"name": "战略层 (Strategy)", "description": "战略规划与架构", "required_circle": 2, "files": ["Infrastructure/*.md", "04-governance/03-protocols/*.md"]},
+  "L4": {"name": "执行层 (Execution)", "description": "具体实现与任务", "required_circle": 3, "files": ["Agents/**/*", "Hive/**/*"]}
+}

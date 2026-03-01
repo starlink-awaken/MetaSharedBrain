@@ -1,0 +1,9 @@
+# Layer Mapping for Operators
+semantic_layer: "08-infrastructure/04-operators"
+layer: "L4"
+semantic_index:
+  purpose: "Physical Layer Operators"
+  description: "负责将逻辑操作映射到物理环境的适配器，如 OS Proxy、Proxy Trap 等。"
+  status: "ACTIVE"
+  maturity: 75
+  child_dirs: ["os_proxy"]

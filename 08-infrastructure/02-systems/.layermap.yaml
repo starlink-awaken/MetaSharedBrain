@@ -1,0 +1,9 @@
+# Layer Mapping for Systems
+semantic_layer: "08-infrastructure/02-systems"
+layer: "L4"
+semantic_index:
+  purpose: "Core Subsystems and Engines"
+  description: "系统的核心功能模块，如治理引擎 (Governance)、感知引擎 (Cortex)、矩阵引擎 (Matrix) 等。"
+  status: "ACTIVE"
+  maturity: 85
+  child_dirs: ["governance", "cortex", "matrix", "skillforge", "pao"]

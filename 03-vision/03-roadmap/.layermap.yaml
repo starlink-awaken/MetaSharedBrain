@@ -1,0 +1,9 @@
+# Layer Mapping for Roadmap
+semantic_layer: "03-vision/03-roadmap"
+layer: "L1"
+semantic_index:
+  purpose: "Strategic Milestones and Timeline"
+  description: "SharedBrain 的演化路线图，包含短期目标、中期里程碑和长期愿景。"
+  status: "ACTIVE"
+  maturity: 80
+  child_dirs: []

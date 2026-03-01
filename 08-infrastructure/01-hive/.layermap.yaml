@@ -1,0 +1,9 @@
+# Layer Mapping for Hive
+semantic_layer: "08-infrastructure/01-hive"
+layer: "L4"
+semantic_index:
+  purpose: "Communication and Notification Hub"
+  description: "SharedBrain 的通信中心。包含全局公告板 (Bulletin) 和各 Agent 的收件箱 (Inbox)。"
+  status: "ACTIVE"
+  maturity: 90
+  child_dirs: ["Inbox", "Messages", "Archive"]

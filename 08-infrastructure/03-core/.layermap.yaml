@@ -1,0 +1,9 @@
+# Layer Mapping for Core
+semantic_layer: "08-infrastructure/03-core"
+layer: "L4"
+semantic_index:
+  purpose: "Foundational Infrastructure"
+  description: "系统的底层基础设施，包含标准实现、物理操作器等。"
+  status: "ACTIVE"
+  maturity: 80
+  child_dirs: ["Governance", "Observability"]

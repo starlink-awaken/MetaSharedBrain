@@ -1,0 +1,66 @@
+# =============================================================================
+# SharedBrain Deployment Configuration
+# =============================================================================
+# 本文件定义不同部署环境的配置
+# =============================================================================
+
+# 开发环境
+dev:
+  host: "dev.sharedbrain.example.com"
+  port: 8000
+  debug: true
+  log_level: "DEBUG"
+  workers: 2
+
+# 预发布环境
+staging:
+  host: "staging.sharedbrain.example.com"
+  port: 8000
+  debug: false
+  log_level: "INFO"
+  workers: 4
+
+# 生产环境
+prod:
+  host: "sharedbrain.example.com"
+  port: 8000
+  debug: false
+  log_level: "WARNING"
+  workers: 8
+
+# 部署设置
+deploy:
+  # 部署前检查
+  pre_deploy:
+    - run_tests: true
+    - run_lint: true
+    - run_security_scan: true
+
+  # 部署策略
+  strategy:
+    type: "rolling"  # rolling, blue-green, canary
+    health_check:
+      enabled: true
+      endpoint: "/health"
+      timeout: 30
+      retries: 3
+
+  # 回滚设置
+  rollback:
+    enabled: true
+    auto_rollback_on_failure: true
+
+  # 通知设置
+  notifications:
+    slack:
+      enabled: false
+      webhook_url: ""
+    email:
+      enabled: false
+      recipients: []
+
+# 缓存配置
+cache:
+  enabled: true
+  backend: "redis"
+  ttl: 3600

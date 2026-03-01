@@ -1,0 +1,58 @@
+# 轻量级审计系统配置
+# Lightweight Audit System Configuration
+
+# 审计触发器配置
+triggers:
+  # Pre-commit 触发
+  pre_commit: true
+  # Pre-push 触发
+  pre_push: true
+
+# 审计范围配置
+scope:
+  # 审计类型
+  audit_types:
+    - "link"      # 断链检查
+    - "naming"    # 命名检查
+    - "metadata"  # 元数据检查
+    - "layer"     # 层级检查 (仅 pre-push)
+
+# 自动修复配置
+auto_fix:
+  # 自动修复已知模式
+  enabled: true
+  # 需要确认的阈值
+  confirm_threshold: 5
+
+# 忽略配置
+ignore:
+  # 忽略的目录
+  ignore_dirs:
+    - "node_modules"
+    - ".venv"
+    - ".git"
+    - "99-backup"
+    - "__pycache__"
+
+  # 忽略的文件模式
+  ignore_patterns:
+    - "*.tmp"
+    - "*.log"
+    - "*.bak"
+
+# 状态存储配置
+storage:
+  # 审计历史存储
+  history_file: "audit_state/history.json"
+  # 修复日志
+  fix_log_file: "audit_state/fix_log.json"
+  # 待修复队列
+  pending_file: "audit_state/pending.json"
+
+# 告警配置
+alert:
+  # 告警级别
+  level: "warning"  # warning | error | critical
+
+  # 告警方式
+  # 暂未实现，仅记录

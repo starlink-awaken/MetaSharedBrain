@@ -1,0 +1,12 @@
+Layer: "L1"
+SemanticLayer: "03-vision"
+semantic_index:
+  purpose: "Vision Layer - Strategy, Roadmap and Mission"
+  description: "定义 SharedBrain 的长期愿景、核心使命以及分阶段的发展路线图。"
+  maturity: 85
+  status: "ACTIVE"
+  child_dirs:
+    - "01-mission"
+    - "02-strategy"
+    - "03-roadmap"
+    - "04-archive"
