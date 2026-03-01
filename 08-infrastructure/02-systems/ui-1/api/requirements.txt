@@ -1,0 +1,11 @@
+# SharedBrain Dashboard API Dependencies
+
+# FastAPI framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# CORS support
+python-multipart>=0.0.6
+
+# For dashboard_api.py (uses existing modules)
+# No additional dependencies required - uses standard library

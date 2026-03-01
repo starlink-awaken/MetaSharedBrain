@@ -1,0 +1,402 @@
+{
+  "final-90plus-verify": [
+    "final-90plus-verify",
+    "automated",
+    "system"
+  ],
+  "fix-layer-quotes": [
+    "fix-layer-quotes",
+    "automated",
+    "system"
+  ],
+  "auto_backup": [
+    "auto",
+    "automated",
+    "system"
+  ],
+  "rfc-check": [
+    "rfc-check",
+    "automated",
+    "system"
+  ],
+  "meta_hygiene": [
+    "meta",
+    "automated",
+    "system"
+  ],
+  "rfc-audit": [
+    "rfc-audit",
+    "automated",
+    "system"
+  ],
+  "metadata_fixer": [
+    "metadata",
+    "automated",
+    "system"
+  ],
+  "output_governance": [
+    "output",
+    "automated",
+    "system"
+  ],
+  "verify-epoch-alpha": [
+    "verify-epoch-alpha",
+    "automated",
+    "system"
+  ],
+  "config": [
+    "config",
+    "automated",
+    "system"
+  ],
+  "ltp-check": [
+    "ltp-check",
+    "automated",
+    "system"
+  ],
+  "converge_rfc_status": [
+    "converge",
+    "automated",
+    "system"
+  ],
+  "deploy": [
+    "deploy",
+    "automated",
+    "system"
+  ],
+  "gov_feedback_learner": [
+    "gov",
+    "automated",
+    "system"
+  ],
+  "import-rfcs-to-matrix": [
+    "import-rfcs-to-matrix",
+    "automated",
+    "system"
+  ],
+  "link_self_heal": [
+    "link",
+    "automated",
+    "system"
+  ],
+  "naming-governance": [
+    "naming-governance",
+    "automated",
+    "system"
+  ],
+  "hygiene-check": [
+    "hygiene-check",
+    "automated",
+    "system"
+  ],
+  "path_self_heal": [
+    "path",
+    "automated",
+    "system"
+  ],
+  "pre-exec-check": [
+    "pre-exec-check",
+    "automated",
+    "system"
+  ],
+  "batch-fix-metadata": [
+    "batch-fix-metadata",
+    "automated",
+    "system"
+  ],
+  "task-scanner": [
+    "task-scanner",
+    "automated",
+    "system"
+  ],
+  "verify-epoch-3": [
+    "verify-epoch-3",
+    "automated",
+    "system"
+  ],
+  "synapse-scan": [
+    "synapse-scan",
+    "automated",
+    "system"
+  ],
+  "generate_ssot_indexes": [
+    "generate",
+    "automated",
+    "system"
+  ],
+  "pccp-check": [
+    "pccp-check",
+    "automated",
+    "system"
+  ],
+  "cortex-command": [
+    "cortex-command",
+    "automated",
+    "system"
+  ],
+  "synapse_tool": [
+    "synapse",
+    "automated",
+    "system"
+  ],
+  "lpp-promote": [
+    "lpp-promote",
+    "automated",
+    "system"
+  ],
+  "batch-fix-remaining": [
+    "batch-fix-remaining",
+    "automated",
+    "system"
+  ],
+  "governance_check": [
+    "governance",
+    "automated",
+    "system"
+  ],
+  "benchmark-synapse": [
+    "benchmark-synapse",
+    "automated",
+    "system"
+  ],
+  "worker-bulk-upgrader": [
+    "worker-bulk-upgrader",
+    "automated",
+    "system"
+  ],
+  "temp-cleanup": [
+    "temp-cleanup",
+    "automated",
+    "system"
+  ],
+  "batch-hygiene-fix": [
+    "batch-hygiene-fix",
+    "automated",
+    "system"
+  ],
+  "seed_pro_gene": [
+    "seed",
+    "automated",
+    "system"
+  ],
+  "consistency-audit": [
+    "consistency-audit",
+    "automated",
+    "system"
+  ],
+  "find-missing": [
+    "find-missing",
+    "automated",
+    "system"
+  ],
+  "synaptic_fix": [
+    "synaptic",
+    "automated",
+    "system"
+  ],
+  "test-cache": [
+    "test-cache",
+    "automated",
+    "system"
+  ],
+  "repair_frontmatter": [
+    "repair",
+    "automated",
+    "system"
+  ],
+  "layer_self_heal": [
+    "layer",
+    "automated",
+    "system"
+  ],
+  "metadata-fixer": [
+    "metadata-fixer",
+    "automated",
+    "system"
+  ],
+  "link-fixer": [
+    "link-fixer",
+    "automated",
+    "system"
+  ],
+  "cci-dynamic-engine": [
+    "cci-dynamic-engine",
+    "automated",
+    "system"
+  ],
+  "generate_ppt": [
+    "generate",
+    "automated",
+    "system"
+  ],
+  "hive": [
+    "hive",
+    "automated",
+    "system"
+  ],
+  "governance_sync": [
+    "governance",
+    "automated",
+    "system"
+  ],
+  "batch-fix-final": [
+    "batch-fix-final",
+    "automated",
+    "system"
+  ],
+  "cli": [
+    "cli",
+    "automated",
+    "system"
+  ],
+  "lpp": [
+    "lpp",
+    "automated",
+    "system"
+  ],
+  "test_governor_interception": [
+    "test",
+    "automated",
+    "system"
+  ],
+  "fix_frontmatter": [
+    "fix",
+    "automated",
+    "system"
+  ],
+  "visual-prism": [
+    "visual-prism",
+    "automated",
+    "system"
+  ],
+  "quick-scan": [
+    "quick-scan",
+    "automated",
+    "system"
+  ],
+  "link-check": [
+    "link-check",
+    "automated",
+    "system"
+  ],
+  "vector_indexer": [
+    "vector",
+    "automated",
+    "system"
+  ],
+  "remediate-layermap": [
+    "remediate-layermap",
+    "automated",
+    "system"
+  ],
+  "doc_generator": [
+    "doc",
+    "automated",
+    "system"
+  ],
+  "performance-utils": [
+    "performance-utils",
+    "automated",
+    "system"
+  ],
+  "connect_islands": [
+    "connect",
+    "automated",
+    "system"
+  ],
+  "restore_backup": [
+    "restore",
+    "automated",
+    "system"
+  ],
+  "audit-system": [
+    "audit-system",
+    "automated",
+    "system"
+  ],
+  "batch-fix-root": [
+    "batch-fix-root",
+    "automated",
+    "system"
+  ],
+  "todo-scanner": [
+    "todo-scanner",
+    "automated",
+    "system"
+  ],
+  "antibody": [
+    "antibody",
+    "automated",
+    "system"
+  ],
+  "governance-check": [
+    "governance-check",
+    "automated",
+    "system"
+  ],
+  "trinity": [
+    "trinity",
+    "automated",
+    "system"
+  ],
+  "consistency_audit": [
+    "consistency",
+    "automated",
+    "system"
+  ],
+  "knowledge_distiller_v2": [
+    "knowledge",
+    "automated",
+    "system"
+  ],
+  "governance-sync": [
+    "governance-sync",
+    "automated",
+    "system"
+  ],
+  "analyze-issues": [
+    "analyze-issues",
+    "automated",
+    "system"
+  ],
+  "evidence_generator": [
+    "evidence",
+    "automated",
+    "system"
+  ],
+  "kernel-boot": [
+    "kernel-boot",
+    "automated",
+    "system"
+  ],
+  "auto_repair_engine": [
+    "auto",
+    "automated",
+    "system"
+  ],
+  "behavioral_fingerprint": [
+    "behavioral",
+    "automated",
+    "system"
+  ],
+  "wal_checkpoint": [
+    "wal",
+    "automated",
+    "system"
+  ],
+  "resonance_engine": [
+    "resonance",
+    "automated",
+    "system"
+  ],
+  "output_monitor": [
+    "output",
+    "automated",
+    "system"
+  ],
+  "trust_circle_factory": [
+    "trust",
+    "automated",
+    "system"
+  ]
+}

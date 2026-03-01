@@ -1,0 +1,112 @@
+[
+  {
+    "id": "exp-0001",
+    "intent_id": "intent-0001",
+    "action": "npx purgecss --css site.css --content index.html",
+    "result": "Removed 40% unused CSS rules. All visual tests passed.",
+    "feedback": 0.9,
+    "utility": 0.81,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587539"
+  },
+  {
+    "id": "exp-0002",
+    "intent_id": "intent-0002",
+    "action": "npx purgecss --css site.css --content index.html",
+    "result": "Removed 40% unused CSS rules. All visual tests passed.",
+    "feedback": 0.9,
+    "utility": 0.81,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587551"
+  },
+  {
+    "id": "exp-0003",
+    "intent_id": "intent-0003",
+    "action": "npx purgecss --css site.css --content index.html",
+    "result": "Removed 40% unused CSS rules. All visual tests passed.",
+    "feedback": 0.9,
+    "utility": 0.81,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587561"
+  },
+  {
+    "id": "exp-0004",
+    "intent_id": "intent-0004",
+    "action": "Created CognitiveModule with symmetry",
+    "result": "Success: Code taste score was high.",
+    "feedback": 1.0,
+    "utility": 0.8300000000000001,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587565"
+  },
+  {
+    "id": "exp-0005",
+    "intent_id": "intent-0005",
+    "action": "Created CognitiveModule with symmetry",
+    "result": "Success: Code taste score was high.",
+    "feedback": 1.0,
+    "utility": 0.8300000000000001,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587570"
+  },
+  {
+    "id": "exp-0006",
+    "intent_id": "intent-0006",
+    "action": "x=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\n",
+    "result": "Done",
+    "feedback": 0.5,
+    "utility": 0.7300000000000002,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587575"
+  },
+  {
+    "id": "exp-0007",
+    "intent_id": "intent-0007",
+    "action": "x=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\nx=1\n",
+    "result": "Done",
+    "feedback": 0.5,
+    "utility": 0.7300000000000002,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587582"
+  },
+  {
+    "id": "exp-0008",
+    "intent_id": "intent-0008",
+    "action": "Create system_pulse.log",
+    "result": "Done",
+    "feedback": 1.0,
+    "utility": 0.8300000000000001,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587587"
+  },
+  {
+    "id": "exp-0009",
+    "intent_id": "RFC-042",
+    "action": "Complete RFC-042: My Feature RFC",
+    "result": "RFC completed. Retro written. ECU cost: 12.5",
+    "feedback": 0.9,
+    "utility": 0.85,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587594"
+  },
+  {
+    "id": "exp-0010",
+    "intent_id": "RFC-099",
+    "action": "Complete RFC-099: Another RFC",
+    "result": "RFC completed. Retro written. ECU cost: 5.0",
+    "feedback": 0.9,
+    "utility": 0.85,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587599"
+  },
+  {
+    "id": "exp-0011",
+    "intent_id": "RFC-007",
+    "action": "Complete RFC-007: Bond RFC",
+    "result": "RFC completed. Retro written. ECU cost: 0.0",
+    "feedback": 0.9,
+    "utility": 0.85,
+    "duration_seconds": 0.0,
+    "created_at": "2026-02-28T09:58:24.587604"
+  }
+]

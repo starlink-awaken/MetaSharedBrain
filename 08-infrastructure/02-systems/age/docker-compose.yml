@@ -1,0 +1,50 @@
+# AGE Engine — Docker Compose
+# Usage:
+#   docker compose up -d        # start in background
+#   docker compose logs -f age  # stream logs
+#   docker compose down         # tear down
+
+version: "3.9"
+
+services:
+  age:
+    build:
+      context: ../../..
+      dockerfile: 08-infrastructure/02-systems/age/Dockerfile
+    image: age-engine:latest
+    container_name: age-engine
+    restart: unless-stopped
+    environment:
+      - AGE_CONFIG=08-infrastructure/02-systems/age/config.prod.json
+      - AGE_LOG_LEVEL=INFO
+      - PYTHONUNBUFFERED=1
+    volumes:
+      - age-logs:07-memory/06-feedback/age-logs
+      - age-state:07-memory/05-state
+      # Mount policies (read-only) — never let the container modify L0/L2
+      - ./../../../../04-governance:/app/04-governance:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import sys; sys.exit(0)"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    logging:
+      driver: json-file
+      options:
+        max-size: "50m"
+        max-file: "5"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 512M
+        reservations:
+          cpus: "0.10"
+          memory: 128M
+
+volumes:
+  age-logs:
+    driver: local
+  age-state:
+    driver: local

@@ -1,0 +1,70 @@
+# Bootstrap 闭环验证配置
+
+version: "1.0"
+layer: "L-1"
+description: "Bootstrap 闭环验证 - 确保系统自洽性"
+
+rules:
+  # ========== 维度闭环 ==========
+  - id: "BS001"
+    name: "12维度闭环"
+    description: "12维度必须形成闭环，不能有孤立的维度"
+    enabled: true
+    condition:
+      type: "bootstrap"
+      expression: "ℒ ⟲"
+      dimensions:
+        - "Being"
+        - "Dynamics"
+        - "Cognition"
+        - "Constraint"
+    severity: "critical"
+    action:
+      message: "维度网络不完整，存在孤立维度"
+      block: true
+
+  # ========== 自举验证 ==========
+  - id: "BS002"
+    name: "系统自举验证"
+    description: "系统必须能够自我验证"
+    enabled: false  # 可选，暂时禁用
+    condition:
+      type: "self_derivation"
+      expression: "S ⊢ S"  # 自指
+    severity: "high"
+    action:
+      message: "系统无法自我验证"
+
+  # ========== 依赖环检测 ==========
+  - id: "BS003"
+    name: "循环依赖检测"
+    description: "检测系统中是否存在循环依赖"
+    enabled: true
+    condition:
+      type: "cycle"
+      expression: "⟲"
+      max_depth: 5
+    severity: "high"
+    action:
+      message: "检测到循环依赖"
+      suggestion: "请解耦循环依赖"
+
+  # ========== 核心维度完整性 ==========
+  - id: "BS004"
+    name: "核心维度存在"
+    description: "Being/Dynamics/Cognition/Constraint 四个核心维度必须存在"
+    enabled: true
+    condition:
+      type: "bootstrap"
+      expression: "core_dims"
+      required:
+        - "Being"
+        - "Dynamics"
+        - "Cognition"
+        - "Constraint"
+    severity: "critical"
+    action:
+      message: "核心维度缺失"
+
+# 维度顺序:
+# Being → Dynamics → Cognition → Constraint → Being

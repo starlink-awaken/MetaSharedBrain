@@ -1,0 +1,45 @@
+{
+  "timestamp": 1771547416.4250722,
+  "layers": {
+    "L-2": {
+      "files": 24,
+      "primitives": 66
+    },
+    "L-1": {
+      "files": 46,
+      "primitives": 28
+    },
+    "L0": {
+      "files": 26,
+      "primitives": 59
+    },
+    "L1": {
+      "files": 11,
+      "primitives": 9
+    },
+    "L2": {
+      "files": 103,
+      "primitives": 352
+    },
+    "L3": {
+      "files": 50,
+      "primitives": 92
+    },
+    "L4": {
+      "files": 1611,
+      "primitives": 472
+    }
+  },
+  "primitives": {
+    "axioms": 1373,
+    "principles": 727,
+    "laws": 1493,
+    "rules": 5616,
+    "protocols": 4783,
+    "standards": 3048,
+    "mechanisms": 896,
+    "processes": 1381,
+    "constraints": 4304,
+    "files": 13160
+  }
+}

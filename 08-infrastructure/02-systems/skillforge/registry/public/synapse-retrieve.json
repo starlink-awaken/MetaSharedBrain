@@ -1,0 +1,12 @@
+{
+  "id": "synapse-retrieve",
+  "name": "Synapse Context Retrieval",
+  "version": "1.0.0",
+  "description": "Intelligently retrieves relevant context files for a given task using semantic mapping.",
+  "spec": {
+    "runtime": "Python",
+    "entrypoint": "10-support/01-scripts/synapse.py",
+    "args": ["retrieve", "--task", "{task_description}"],
+    "provides_capability": "context-retrieval"
+  }
+}

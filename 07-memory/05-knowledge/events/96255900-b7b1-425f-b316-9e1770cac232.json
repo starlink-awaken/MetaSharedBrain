@@ -1,0 +1,12 @@
+{
+  "id": "96255900-b7b1-425f-b316-9e1770cac232",
+  "timestamp": 1771284503.518369,
+  "type": "external_perception",
+  "payload": {
+    "count": 1
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  }
+}

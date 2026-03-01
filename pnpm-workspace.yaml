@@ -1,0 +1,6 @@
+packages:
+  - 08-infrastructure/02-systems/ui-user
+  - 08-infrastructure/02-systems/ui-1/web
+  - 08-infrastructure/02-systems/genesis-cortex
+
+ignoreScripts: false

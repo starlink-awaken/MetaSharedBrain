@@ -1,0 +1,56 @@
+[run]
+# Omit files that are not designed to be unit-tested:
+# 1. Scripts with hyphens in name — not importable as Python modules
+# 2. Heavy integration scripts with external DB/network dependencies
+omit =
+    # Un-importable hyphenated scripts
+    10-support/01-scripts/*-*.py
+    # Heavy integration / automation scripts
+    10-support/01-scripts/antibody.py
+    10-support/01-scripts/auto_backup.py
+    10-support/01-scripts/auto_repair_engine.py
+    10-support/01-scripts/connect_islands.py
+    10-support/01-scripts/consistency_audit.py
+    10-support/01-scripts/converge_rfc_status.py
+    10-support/01-scripts/deploy.py
+    10-support/01-scripts/doc_generator.py
+    10-support/01-scripts/evidence_generator.py
+    10-support/01-scripts/fix_frontmatter.py
+    10-support/01-scripts/generate_ppt.py
+    10-support/01-scripts/generate_ssot_indexes.py
+    10-support/01-scripts/gov_feedback_learner.py
+    10-support/01-scripts/governance_check.py
+    10-support/01-scripts/governance_sync.py
+    10-support/01-scripts/hive.py
+    10-support/01-scripts/knowledge_distiller_v2.py
+    10-support/01-scripts/layer_self_heal.py
+    10-support/01-scripts/link_self_heal.py
+    10-support/01-scripts/lpp.py
+    10-support/01-scripts/meta_hygiene.py
+    10-support/01-scripts/metadata_fixer.py
+    10-support/01-scripts/output_governance.py
+    10-support/01-scripts/output_monitor.py
+    10-support/01-scripts/path_self_heal.py
+    10-support/01-scripts/repair_frontmatter.py
+    10-support/01-scripts/resonance_engine.py
+    10-support/01-scripts/restore_backup.py
+    10-support/01-scripts/seed_pro_gene.py
+    10-support/01-scripts/synapse.py
+    10-support/01-scripts/synapse_tool.py
+    10-support/01-scripts/synaptic_fix.py
+    10-support/01-scripts/test_governor_interception.py
+    10-support/01-scripts/trinity.py
+    10-support/01-scripts/vector_indexer.py
+    # Internal scripts lib (complex governance registry with live DB)
+    10-support/01-scripts/lib/governance_core.py
+    # Test infrastructure
+    tests/*
+
+[report]
+# Lines matching these patterns are excluded from the "missed" count
+exclude_lines =
+    pragma: no cover
+    if __name__ == .__main__.:
+    ^\s*\.\.\.$
+    ^\s*pass$
+    raise NotImplementedError

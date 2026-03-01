@@ -1,0 +1,33 @@
+
+name: refactor-code
+version: 1.0.0
+type: workflow
+description: Automated code refactoring workflow using Hybrid Cortex.
+
+steps:
+  - name: analyze
+    description: Analyze code for improvement opportunities.
+    action:
+      tool: hybrid_cortex
+      method: think
+      args:
+        mode: analysis
+        query: "Analyze the following code for refactoring opportunities: {{code}}"
+
+  - name: plan
+    description: Create a refactoring plan.
+    action:
+      tool: hybrid_cortex
+      method: think
+      args:
+        mode: analysis
+        query: "Create a step-by-step refactoring plan based on the analysis: {{analysis_result}}"
+
+  - name: execute
+    description: Apply refactoring changes.
+    action:
+      tool: hybrid_cortex
+      method: think
+      args:
+        mode: intuition
+        query: "Apply the refactoring plan to the code: {{plan_result}}"

@@ -1,0 +1,412 @@
+# Event Bus Topic Permissions Configuration
+# =========================================
+#
+# This file defines topic-level access control for the Secure Event Bus.
+# Each pattern specifies which agent types can subscribe and publish.
+#
+# Pattern Syntax:
+#   # - Matches zero or more topic levels
+#   + - Matches exactly one topic level
+#   {agent_id} - Template variable (replaced with actual agent ID)
+#
+# Agent Types:
+#   - system: Core system components (Hive, Gateway, etc.)
+#   - auditor: L0/L1/L2 Auditor agents
+#   - worker: Worker agents (Task executors)
+#   - economy: Economy module agents
+#   - governance: Governance module agents
+#   - agent: Specific agent (used with {agent_id} template)
+#
+# Permissions:
+#   - subscribe: List of agent types allowed to subscribe
+#   - publish: List of agent types allowed to publish
+#
+# Last Updated: 2026-02-24
+# Task: SEC-002 Event Bus 认证机制
+
+permissions:
+  # ==========================================================================
+  # SYSTEM TOPICS
+  # ==========================================================================
+  # Critical system infrastructure topics
+  # Access restricted to system components and auditors
+
+  "system.#":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "system.health":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "system.alerts":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "system.alerts.l0_violation":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "system.metrics":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  # ==========================================================================
+  # GOVERNANCE TOPICS
+  # ==========================================================================
+  # Governance and compliance related topics
+
+  "governance.#":
+    subscribe:
+      - system
+      - governance
+      - auditor
+    publish:
+      - governance
+      - system
+
+  "governance.compliance":
+    subscribe:
+      - system
+      - governance
+      - auditor
+    publish:
+      - governance
+
+  "governance.violations":
+    subscribe:
+      - system
+      - governance
+      - auditor
+    publish:
+      - governance
+      - auditor
+
+  # ==========================================================================
+  # AUDITOR TOPICS
+  # ==========================================================================
+  # Audit trail and compliance monitoring
+
+  "auditor.#":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - auditor
+      - system
+
+  "auditor.l0.events":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - auditor
+
+  "auditor.l1.events":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - auditor
+
+  "auditor.reports":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - auditor
+
+  # ==========================================================================
+  # ECONOMY TOPICS
+  # ==========================================================================
+  # Economic transactions and balance updates
+
+  "economy.#":
+    subscribe:
+      - system
+      - economy
+      - auditor
+    publish:
+      - economy
+      - system
+
+  "economy.transactions":
+    subscribe:
+      - system
+      - economy
+      - auditor
+    publish:
+      - economy
+
+  "economy.balances":
+    subscribe:
+      - system
+      - economy
+      - auditor
+    publish:
+      - economy
+
+  "economy.rewards":
+    subscribe:
+      - system
+      - economy
+      - auditor
+    publish:
+      - economy
+
+  # ==========================================================================
+  # AGENT-SPECIFIC TOPICS
+  # ==========================================================================
+  # Per-agent topics for task delivery and status
+
+  "agent.#":
+    subscribe:
+      - "*"  # Any authenticated agent can subscribe to agent topics
+    publish:
+      - system
+      - "{agent_id}"  # Agent can publish to its own topic
+
+  "agent.{agent_id}.tasks":
+    subscribe:
+      - "{agent_id}"
+      - system
+    publish:
+      - system
+      - governance
+
+  "agent.{agent_id}.status":
+    subscribe:
+      - "*"
+    publish:
+      - "{agent_id}"
+
+  "agent.{agent_id}.heartbeats":
+    subscribe:
+      - system
+    publish:
+      - "{agent_id}"
+
+  # ==========================================================================
+  # WORKER TOPICS
+  # ==========================================================================
+  # Worker-specific coordination and task execution
+
+  "worker.#":
+    subscribe:
+      - worker
+      - system
+    publish:
+      - worker
+      - system
+
+  "worker.tasks":
+    subscribe:
+      - worker
+    publish:
+      - system
+      - governance
+
+  "worker.completions":
+    subscribe:
+      - system
+      - worker
+    publish:
+      - worker
+
+  "worker.errors":
+    subscribe:
+      - system
+      - auditor
+      - worker
+    publish:
+      - worker
+
+  # ==========================================================================
+  # HIVE TOPICS
+  # ==========================================================================
+  # Hive memory and consensus related topics
+
+  "hive.#":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "hive.memory":
+    subscribe:
+      - system
+    publish:
+      - system
+
+  "hive.consensus":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "hive.projections":
+    subscribe:
+      - system
+    publish:
+      - system
+
+  # ==========================================================================
+  # PUBLIC TOPICS
+  # ==========================================================================
+  # Public read-only topics
+
+  "public.#":
+    subscribe:
+      - "*"  # Any authenticated agent
+    publish:
+      - system
+
+  "public.announcements":
+    subscribe:
+      - "*"
+    publish:
+      - system
+
+  "public.logs":
+    subscribe:
+      - "*"
+    publish:
+      - system
+
+  # ==========================================================================
+  # DEBUG TOPICS
+  # ==========================================================================
+  # Development and debugging topics
+
+  "debug.#":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+      - auditor
+
+  "debug.trace":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  # ==========================================================================
+  # EVENT BUS INTERNAL
+  # ==========================================================================
+  # Event Bus internal management topics
+
+  "eventbus.#":
+    subscribe:
+      - system
+    publish:
+      - system
+
+  "eventbus.audit":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+  "eventbus.metrics":
+    subscribe:
+      - system
+      - auditor
+    publish:
+      - system
+
+
+# ==========================================================================
+# RATE LIMITING CONFIGURATION
+# ==========================================================================
+# Override default rate limits for specific agent types
+
+rate_limits:
+  # Default limits (applies to all unless overridden)
+  default:
+    max_requests: 100
+    window_seconds: 60
+    burst_size: 20
+
+  # System components have higher limits
+  system:
+    max_requests: 1000
+    window_seconds: 60
+    burst_size: 100
+
+  # Auditors need moderate limits
+  auditor:
+    max_requests: 500
+    window_seconds: 60
+    burst_size: 50
+
+  # Workers have standard limits
+  worker:
+    max_requests: 100
+    window_seconds: 60
+    burst_size: 20
+
+
+# ==========================================================================
+# AUDIT CONFIGURATION
+# ==========================================================================
+# Configure audit logging behavior
+
+audit:
+  # Enable/disable audit logging
+  enabled: true
+
+  # Log file path (empty = memory only)
+  log_path: "/var/log/sharedbrain/eventbus_audit.log"
+
+  # Maximum entries to keep in memory
+  max_entries: 10000
+
+  # Retention period in days
+  retention_days: 30
+
+  # Actions to always log (regardless of level)
+  always_log:
+    - AUTH_FAILURE
+    - PERMISSION_DENIED
+    - SIGNATURE_FAILURE
+    - RATE_LIMIT
+
+
+# ==========================================================================
+# SIGNATURE CONFIGURATION
+# ==========================================================================
+# Message signing configuration
+
+signatures:
+  # Enable message signing
+  enabled: true
+
+  # Algorithm (HMAC-SHA256)
+  algorithm: "HMAC-SHA256"
+
+  # Default TTL for signed messages (seconds)
+  default_ttl: 300
+
+  # Require signature verification
+  require_verification: true

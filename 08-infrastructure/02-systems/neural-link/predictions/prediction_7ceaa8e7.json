@@ -1,0 +1,9 @@
+{
+  "id": "7ceaa8e7-746b-40f8-8bf0-422bf6472e0f",
+  "context_id": "1e29bd5f-10eb-47f6-9cf6-983c45a234b8",
+  "intent": "code_assist",
+  "confidence": 0.6,
+  "reasoning": "Matched 1 keyword(s) for code_assist",
+  "suggestion": "review_code",
+  "timestamp": "2026-02-25T00:42:25.416648"
+}

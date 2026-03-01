@@ -1,0 +1,22 @@
+---
+id: gene-audit-hardening
+type: thematic
+created: 2026-02-23T15:42:32.842334Z
+tags: ['gene', 'audit', 'experience', 'best-practice']
+utility_score: 0.99
+---
+
+# Gene: Audit Hardening
+
+# Gene: Audit Hardening (Lessons from Epoch Beta)
+
+## Pattern
+1. Use ils.resolve_path() exclusively.
+2. Run python3 -m py_compile before finalizing core edits.
+3. Mandatory dry-run for FileSystemGuardian.
+
+## Triggers
+System refactoring, Core infrastructure update.
+
+## Expression Template
+Execute pre-flight audit for {target}.

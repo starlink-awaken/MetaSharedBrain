@@ -1,0 +1,29 @@
+graph TD
+    classDef pillar fill:#f9f,stroke:#333,stroke-width:2px;
+    00-origin["Genesis Origin Layer - Declarations and Meta-Vision (UNKNOWN)"]
+    02-heaven["Heaven Layer - Universal Meta-Rules and Laws (UNKNOWN)"]
+    class 02-heaven pillar;
+    04-governance["Governance Layer - Standards, Protocols and RFCs (UNKNOWN)"]
+    08-infrastructure["Infrastructure Layer - Systems, Hive and Core (UNKNOWN)"]
+    CONFIGURATION.md["CONFIGURATION.md (UNKNOWN)"]
+    meta-rules.yaml["meta-rules.yaml (UNKNOWN)"]
+    07-memory/02-state/event_log.db["07-memory/02-state/event_log.db (UNKNOWN)"]
+    09-output/04-visuals/metrics-v2.json["metrics-v2.json (UNKNOWN)"]
+    03-vision["Vision Layer - Strategy, Roadmap and Mission (UNKNOWN)"]
+    07-memory["Memory Layer - Feedback, Knowledge and State (UNKNOWN)"]
+    09-output["Output Layer - Reports and Archives (UNKNOWN)"]
+    01-philosophy["Philosophy Layer - Meta-Meta Model and Methodology (UNKNOWN)"]
+    06-context["Context Layer - RFCs, Projects and Sessions (UNKNOWN)"]
+    05-actors["Actors Layer - Roles, Agents and Workers (UNKNOWN)"]
+    10-support["Support Layer - Scripts, Tools and Templates (UNKNOWN)"]
+    03-vision/03-roadmap["Strategic Milestones and Timeline (UNKNOWN)"]
+    06-context/30-areas/rfc["Requests for Comments (RFC) and Decision Records (UNKNOWN)"]
+    08-infrastructure/01-hive["Communication and Notification Hub (UNKNOWN)"]
+    08-infrastructure/03-core["Foundational Infrastructure (UNKNOWN)"]
+    08-infrastructure/04-operators["Physical Layer Operators (UNKNOWN)"]
+    08-infrastructure/02-systems["Core Subsystems and Engines (UNKNOWN)"]
+    02-heaven -->|DEPENDS_ON| 04-governance
+    04-governance -->|DEPENDS_ON| 08-infrastructure
+    04-governance -->|DEPENDS_ON| CONFIGURATION.md
+    04-governance -->|DEPENDS_ON| meta-rules.yaml
+    08-infrastructure -->|DEPENDS_ON| 09-output/04-visuals/metrics-v2.json

@@ -1,0 +1,13 @@
+Layer: "L3"
+SemanticLayer: "06-context"
+semantic_index:
+  purpose: "Context Layer - RFCs, Projects and Sessions"
+  description: "SharedBrain 的运行上下文层。存储动态提案 (RFC)、项目进度以及所有 Agent 的会话历史。"
+  maturity: 88
+  status: "ACTIVE"
+  child_dirs:
+    - "10-inbox"
+    - "20-projects"
+    - "30-areas"
+    - "40-resources"
+    - "90-archives"

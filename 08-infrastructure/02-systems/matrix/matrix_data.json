@@ -1,0 +1,211 @@
+{
+  "nodes": [
+    {
+      "id": "00-origin",
+      "pillar": 0,
+      "layer": -2,
+      "status": "ACTIVE",
+      "coherence": 1.0,
+      "last_sync": "2026-02-20T12:00:00Z",
+      "name": "Genesis Origin Layer - Declarations and Meta-Vision",
+      "maturity": 100
+    },
+    {
+      "id": "02-heaven",
+      "pillar": 2,
+      "layer": 0,
+      "status": "ACTIVE",
+      "coherence": 0.95,
+      "last_sync": "2026-02-20T12:00:00Z",
+      "name": "Heaven Layer - Universal Meta-Rules and Laws",
+      "maturity": 100
+    },
+    {
+      "id": "04-governance",
+      "pillar": 4,
+      "layer": 2,
+      "status": "ACTIVE",
+      "coherence": 0.85,
+      "last_sync": "2026-02-20T12:00:00Z",
+      "name": "Governance Layer - Standards, Protocols and RFCs",
+      "maturity": 90
+    },
+    {
+      "id": "08-infrastructure",
+      "pillar": 8,
+      "layer": 4,
+      "status": "ACTIVE",
+      "coherence": 0.75,
+      "last_sync": "2026-02-20T12:00:00Z",
+      "name": "Infrastructure Layer - Systems, Hive and Core",
+      "maturity": 100,
+      "last_evolved": "2026-02-28T20:24:29.736630"
+    },
+    {
+      "id": "CONFIGURATION.md",
+      "pillar": null,
+      "name": "CONFIGURATION.md",
+      "layer": 2,
+      "status": "active",
+      "coherence": 1.0,
+      "last_sync": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": "meta-rules.yaml",
+      "pillar": null,
+      "name": "meta-rules.yaml",
+      "layer": 2,
+      "status": "active",
+      "coherence": 1.0,
+      "last_sync": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": "07-memory/02-state/event_log.db",
+      "pillar": 7,
+      "layer": 4,
+      "status": "active",
+      "coherence": 1.0,
+      "last_sync": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": "09-output/04-visuals/metrics-v2.json",
+      "pillar": 9,
+      "name": "metrics-v2.json",
+      "layer": 4,
+      "status": "active",
+      "coherence": 1.0,
+      "last_sync": "2026-02-20T12:00:00Z"
+    },
+    {
+      "id": "03-vision",
+      "pillar": 3,
+      "layer": 1,
+      "name": "Vision Layer - Strategy, Roadmap and Mission",
+      "maturity": 85,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "07-memory",
+      "pillar": 7,
+      "layer": 4,
+      "name": "Memory Layer - Feedback, Knowledge and State",
+      "maturity": 82,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "09-output",
+      "pillar": 9,
+      "layer": 4,
+      "name": "Output Layer - Reports and Archives",
+      "maturity": 75,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "01-philosophy",
+      "pillar": 1,
+      "layer": -1,
+      "name": "Philosophy Layer - Meta-Meta Model and Methodology",
+      "maturity": 100,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "06-context",
+      "pillar": 6,
+      "layer": 3,
+      "name": "Context Layer - RFCs, Projects and Sessions",
+      "maturity": 88,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "05-actors",
+      "pillar": 5,
+      "layer": 3,
+      "name": "Actors Layer - Roles, Agents and Workers",
+      "maturity": 92,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "10-support",
+      "pillar": 10,
+      "layer": 4,
+      "name": "Support Layer - Scripts, Tools and Templates",
+      "maturity": 80,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "03-vision/03-roadmap",
+      "pillar": 3,
+      "layer": 1,
+      "name": "Strategic Milestones and Timeline",
+      "maturity": 80,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "06-context/30-areas/rfc",
+      "pillar": 0,
+      "layer": 2,
+      "name": "Requests for Comments (RFC) and Decision Records",
+      "maturity": 95,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-infrastructure/01-hive",
+      "pillar": 1,
+      "layer": 4,
+      "name": "Communication and Notification Hub",
+      "maturity": 90,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-infrastructure/03-core",
+      "pillar": 3,
+      "layer": 4,
+      "name": "Foundational Infrastructure",
+      "maturity": 80,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-infrastructure/04-operators",
+      "pillar": 4,
+      "layer": 4,
+      "name": "Physical Layer Operators",
+      "maturity": 75,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-infrastructure/02-systems",
+      "pillar": 2,
+      "layer": 4,
+      "name": "Core Subsystems and Engines",
+      "maturity": 85,
+      "status": "ACTIVE"
+    }
+  ],
+  "relations": [
+    {
+      "source": "02-heaven",
+      "target": "04-governance",
+      "strength": 0.9
+    },
+    {
+      "source": "04-governance",
+      "target": "08-infrastructure",
+      "strength": 0.8
+    },
+    {
+      "source": "04-governance",
+      "target": "CONFIGURATION.md",
+      "strength": 1.0
+    },
+    {
+      "source": "04-governance",
+      "target": "meta-rules.yaml",
+      "strength": 1.0
+    },
+    {
+      "source": "08-infrastructure",
+      "target": "09-output/04-visuals/metrics-v2.json",
+      "strength": 1.0
+    }
+  ]
+}

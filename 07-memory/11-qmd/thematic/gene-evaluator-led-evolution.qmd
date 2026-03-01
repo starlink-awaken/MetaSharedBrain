@@ -1,0 +1,20 @@
+---
+id: gene-evaluator-led-evolution
+type: thematic
+created: 2026-02-23T16:15:27.691327Z
+tags: ['gene', 'evolution', 'evals', 'harvest']
+utility_score: 0.96
+---
+
+# Gene: Evaluator-Led Evolution
+
+# Gene: Evaluator-Led Evolution
+
+## Pattern
+Automated Benchmarking before Gene Solidification.
+
+## Triggers
+SkillForge distillation, capability promotion.
+
+## Expression Template
+Run OpenAI-style Evals for the newly distilled {gene}.

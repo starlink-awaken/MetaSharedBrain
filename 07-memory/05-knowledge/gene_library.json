@@ -1,0 +1,132 @@
+[
+  {
+    "skill_id": "skill_alpha",
+    "context_summary": "skill=skill_alpha runs=7 success=6 reliability=0.86",
+    "reward_signal": 0.75,
+    "quality_score": 0.6429,
+    "extracted_at": "2026-02-27T06:31:54.158154+00:00",
+    "stats_snapshot": {
+      "total": 7,
+      "success": 6,
+      "fail": 1,
+      "avg_gain": 0.75
+    }
+  },
+  {
+    "skill_id": "schnorr_zkp",
+    "context_summary": "Schnorr ZKP with RFC-3526 Group-14; 18 tests pass (100% success)",
+    "reward_signal": 0.95,
+    "quality_score": 0.90,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 18,
+      "success": 18,
+      "fail": 0,
+      "avg_gain": 0.95
+    }
+  },
+  {
+    "skill_id": "hive_memory_threadsafe",
+    "context_summary": "Thread-safe SQLite HiveMemory with connection pool, RLock, EXCLUSIVE tx; 46 tests pass",
+    "reward_signal": 0.92,
+    "quality_score": 0.88,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 46,
+      "success": 46,
+      "fail": 0,
+      "avg_gain": 0.92
+    }
+  },
+  {
+    "skill_id": "react_loop_controller",
+    "context_summary": "Async ReActLoop with 5-phase cognitive loop, emergency stop, replan; 22 tests pass",
+    "reward_signal": 0.88,
+    "quality_score": 0.85,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 22,
+      "success": 22,
+      "fail": 0,
+      "avg_gain": 0.88
+    }
+  },
+  {
+    "skill_id": "residual_extractor",
+    "context_summary": "DNA residuals sanitize+extract pipeline with LLM mock support; tests pass",
+    "reward_signal": 0.82,
+    "quality_score": 0.78,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 10,
+      "success": 10,
+      "fail": 0,
+      "avg_gain": 0.82
+    }
+  },
+  {
+    "skill_id": "gep_fingerprint_twoter",
+    "context_summary": "SHA-256 content fingerprint DB + name fallback for GENE file protection; 21 tests pass",
+    "reward_signal": 0.87,
+    "quality_score": 0.83,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 21,
+      "success": 21,
+      "fail": 0,
+      "avg_gain": 0.87
+    }
+  },
+  {
+    "skill_id": "mock_connectivity_monitor",
+    "context_summary": "MockConnectivityMonitor presets(online/offline/degraded) for offline-mode testing; 21 tests pass",
+    "reward_signal": 0.85,
+    "quality_score": 0.82,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 21,
+      "success": 21,
+      "fail": 0,
+      "avg_gain": 0.85
+    }
+  },
+  {
+    "skill_id": "bridge_mixin_governance",
+    "context_summary": "Brain bridge mixin with ethics-override, ILS path guard, AST preflight; 27 tests pass",
+    "reward_signal": 0.90,
+    "quality_score": 0.86,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 27,
+      "success": 27,
+      "fail": 0,
+      "avg_gain": 0.90
+    }
+  },
+  {
+    "skill_id": "economy_reward_bridge",
+    "context_summary": "NectarLedger→SkillDistiller reward wiring via EventBusBridge",
+    "reward_signal": 0.83,
+    "quality_score": 0.80,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 10,
+      "success": 10,
+      "fail": 0,
+      "avg_gain": 0.83
+    }
+  },
+  {
+    "skill_id": "sprint0_calibration",
+    "context_summary": "ECU accounting, risk scenarios RISK-001→RISK-005, 48h/72h timeout classes; 75 tests pass",
+    "reward_signal": 0.91,
+    "quality_score": 0.89,
+    "extracted_at": "2026-02-27T08:00:00.000000+00:00",
+    "stats_snapshot": {
+      "total": 75,
+      "success": 75,
+      "fail": 0,
+      "avg_gain": 0.91
+    }
+  }
+]

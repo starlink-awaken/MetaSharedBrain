@@ -1,0 +1,35 @@
+{
+  "id": "00931daa-ef2d-4132-bd3e-679ed414099c",
+  "timestamp": 1771495435.874772,
+  "type": "system_evolution",
+  "payload": {
+    "metrics": {
+      "total_events": 3,
+      "synced_events": 1,
+      "pending_events": 2,
+      "sync_rate": 0.3333,
+      "event_types": {
+        "evolution_start": 1,
+        "user_command": 1,
+        "pulse_start": 1
+      },
+      "avg_event_interval_seconds": 5555.628,
+      "context_load": 0.3,
+      "drift_seconds": 0.0,
+      "low_maturity_nodes": 0,
+      "external_findings": 30,
+      "prediction_confidence": 0.0,
+      "prediction_source": "none",
+      "timestamp": 1771495435.8744462
+    },
+    "timestamp": "2026-02-19T18:03:55.874628"
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

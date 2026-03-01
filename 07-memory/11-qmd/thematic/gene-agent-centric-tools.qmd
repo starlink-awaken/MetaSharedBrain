@@ -1,0 +1,18 @@
+---
+id: gene-agent-centric-tools
+type: thematic
+created: 2026-02-23T15:27:47.191488Z
+tags: ['gene', 'tooling', 'mcp', 'harvest']
+utility_score: 0.92
+---
+
+# Gene: Agent-Centric Tools
+
+## Pattern
+Providing machine-readable skills (AGENTS.md) and MCP interfaces.
+
+## Triggers
+Library design, tool integration.
+
+## Expression Template
+Format tool definition as AGENTS.md for {target}.

@@ -1,0 +1,13 @@
+{
+  "id": "794403a4-b134-4550-853a-9a024b261bbc",
+  "timestamp": 1771284287.83763,
+  "type": "user_command",
+  "payload": {
+    "query": "启动第一次意图共振实验：分析当前系统的共生状态并提出三个演化建议",
+    "timestamp": 1771284287.8374422
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  }
+}

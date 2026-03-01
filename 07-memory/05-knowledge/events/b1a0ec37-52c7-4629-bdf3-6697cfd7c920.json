@@ -1,0 +1,13 @@
+{
+  "id": "b1a0ec37-52c7-4629-bdf3-6697cfd7c920",
+  "timestamp": 1771284131.671177,
+  "type": "user_command",
+  "payload": {
+    "query": "Generate report",
+    "timestamp": 1771284131.670959
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  }
+}

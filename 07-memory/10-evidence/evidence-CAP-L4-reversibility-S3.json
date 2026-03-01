@@ -1,0 +1,25 @@
+{
+  "gate_id": "G0-S3-REVERSAL-001",
+  "gate_level": "G0",
+  "intent_id": "INT-20260221-002",
+  "capability_id": "CAP-L4-reversibility-S3",
+  "collector": "verify_s3_rollback.py",
+  "collected_at": 1771669689.754679,
+  "evidence_items": [
+    {
+      "source": "auto",
+      "owner": "@Governor",
+      "type": "test_coverage",
+      "value": 1.0,
+      "detail": "3/3 scenarios passed (v1.0 Ghost Snapshot Restore)",
+      "timestamp": "2026-02-21T10:28:09.754512+00:00"
+    },
+    {
+      "source": "auto",
+      "owner": "@Governor",
+      "type": "consistency_check",
+      "value": 1.0,
+      "detail": "Verified physical restoration via byte-level comparison."
+    }
+  ]
+}

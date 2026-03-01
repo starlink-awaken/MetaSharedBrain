@@ -1,0 +1,87 @@
+[
+  {
+    "id": "intent-0001",
+    "description": "Automated CSS cleanup and optimization",
+    "goal": "Clean CSS",
+    "constraints": [
+      "No breaking changes",
+      "Minify output"
+    ],
+    "created_at": "2026-02-28T09:58:24.586307"
+  },
+  {
+    "id": "intent-0002",
+    "description": "Automated CSS cleanup and optimization",
+    "goal": "Clean CSS",
+    "constraints": [
+      "No breaking changes",
+      "Minify output"
+    ],
+    "created_at": "2026-02-28T09:58:24.586321"
+  },
+  {
+    "id": "intent-0003",
+    "description": "Automated CSS cleanup and optimization",
+    "goal": "Clean CSS",
+    "constraints": [
+      "No breaking changes",
+      "Minify output"
+    ],
+    "created_at": "2026-02-28T09:58:24.586328"
+  },
+  {
+    "id": "intent-0004",
+    "description": "Refactor memory modules for high coherence",
+    "goal": "Refactor Memory",
+    "constraints": [
+      "Symmetry > 0.8",
+      "Minimalism > 0.7"
+    ],
+    "created_at": "2026-02-28T09:58:24.586333"
+  },
+  {
+    "id": "intent-0005",
+    "description": "Refactor memory modules for high coherence",
+    "goal": "Refactor Memory",
+    "constraints": [
+      "Symmetry > 0.8",
+      "Minimalism > 0.7"
+    ],
+    "created_at": "2026-02-28T09:58:24.586337"
+  },
+  {
+    "id": "intent-0006",
+    "description": "Messy",
+    "goal": "Messy",
+    "constraints": [],
+    "created_at": "2026-02-28T09:58:24.586358"
+  },
+  {
+    "id": "intent-0007",
+    "description": "Messy",
+    "goal": "Messy",
+    "constraints": [],
+    "created_at": "2026-02-28T09:58:24.586375"
+  },
+  {
+    "id": "intent-0008",
+    "description": "LogGen",
+    "goal": "LogGen",
+    "constraints": [],
+    "created_at": "2026-02-28T09:58:24.586380"
+  },
+  {
+    "id": "intent-0009",
+    "description": "test-audit",
+    "goal": "\u9a8c\u8bc1\u7cfb\u7edf\u529f\u80fd\u5b8c\u6574\u6027",
+    "constraints": [],
+    "created_at": "2026-02-28T09:58:24.586385"
+  },
+  {
+    "id": "intent-0010",
+    "description": "test intent",
+    "goal": "test goal",
+    "constraints": [],
+    "created_at": "2026-02-28T09:58:24.589088"
+  }
+]

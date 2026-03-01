@@ -1,0 +1,129 @@
+[96m[Governance Check] Starting compliance check...[0m
+   Root: /Volumes/Model/Workspace/SharedBrain
+   Timestamp: 2026-02-20T01:25:48.132565+00:00
+
+[2m[1/3] Scanning markdown files...[0m
+   Found 958 markdown files
+
+[2m[2/3] Running compliance checks...[0m
+   Checked 958 files
+   Found 383 violations
+
+[2m[3/3] Generating summary...[0m
+
+============================================================
+[1mGovernance Check Summary[0m
+============================================================
+Status: [91m❌ FAIL[0m
+Files checked: 958
+Timestamp: 2026-02-20T01:25:48.132565+00:00
+
+[2mViolations by Severity:[0m
+  Errors:   [91m2[0m
+  Warnings: [93m282[0m
+  Info:     [2m99[0m
+
+[2mViolations by Type:[0m
+  content: 92
+  frontmatter: 143
+  naming: 141
+  structure: 7
+
+[1mDetailed Violations:[0m
+
+[91mERRORS (2)[0m
+  [frontmatter] 09-output/01-reports/20260218-audit-matrix-status.md
+    Missing required field: Owner:
+  [frontmatter] 09-output/01-reports/20260218-audit-matrix-status.md
+    Missing required field: Layer:
+
+[93mWARNINGS (282)[0m
+  [naming] P0_REMEDIATION_COMPLETE.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] P0_REMEDIATION_COMPLETE.md
+    File name contains uppercase letters (should be lowercase)
+  [naming] session-ses_39c2.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] CONFIGURATION.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] CONFIGURATION.md
+    File name contains uppercase letters (should be lowercase)
+  [naming] HEALTH_AUDIT_20260219.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] HEALTH_AUDIT_20260219.md
+    File name contains uppercase letters (should be lowercase)
+  [frontmatter] P1_COMPLETION_REPORT.md
+    Invalid Status value: FINAL. Expected one of: ACTIVE, DRAFT, ARCHIVED, DEPRECATED, WIP
+  [frontmatter] P1_COMPLETION_REPORT.md
+    Invalid Layer value: L4 (Output). Expected one of: L-2, L-1, L0, L1, L2, L3, L4
+  [naming] P1_COMPLETION_REPORT.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] P1_COMPLETION_REPORT.md
+    File name contains uppercase letters (should be lowercase)
+  [naming] session-ses_3a08.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 03-vision/INDEX.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 03-vision/INDEX.md
+    File name contains uppercase letters (should be lowercase)
+  [naming] 03-vision/AGENTS.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 08-infrastructure/INDEX.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 08-infrastructure/INDEX.md
+    File name contains uppercase letters (should be lowercase)
+  [naming] 08-infrastructure/AGENTS.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 08-infrastructure/01-hive/Bulletin.md
+    File name should be lowercase kebab-case (a-z, 0-9, -, _)
+  [naming] 08-infrastructure/01-hive/Bulletin.md
+    File name contains uppercase letters (should be lowercase)
+
+  ... and 262 more
+
+[2mINFO (99)[0m
+  [content] session-ses_39c2.md
+    Line 145 exceeds 500 characters
+  [content] session-ses_39c2.md
+    Contains TODO (ensure it has an owner)
+  [content] README.md
+    Contains TODO (ensure it has an owner)
+  [content] CONFIGURATION.md
+    Contains TODO (ensure it has an owner)
+  [content] P1_COMPLETION_REPORT.md
+    Contains TODO (ensure it has an owner)
+  [content] SOUL.md
+    Contains TODO (ensure it has an owner)
+  [content] AGENTS.md
+    Contains TODO (ensure it has an owner)
+  [content] session-ses_3a08.md
+    Line 248 exceeds 500 characters
+  [content] session-ses_3a08.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/bulletin.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/01-hive/Inbox/worker-trae.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/01-hive/Inbox/worker-vs-code.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/01-hive/Inbox/worker-open-code.md
+    Contains TODO (ensure it has an owner)
+  [structure] 08-infrastructure/01-hive/Inbox/README.md
+    Redundant nested index file (consider removing)
+  [content] 08-infrastructure/01-hive/Inbox/worker-qwen.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/01-hive/Inbox/worker-trae-cn.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/01-hive/Inbox/worker-droid.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/Inbox/worker-trae.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/Inbox/worker-vs-code.md
+    Contains TODO (ensure it has an owner)
+  [content] 08-infrastructure/Inbox/worker-open-code.md
+    Contains TODO (ensure it has an owner)
+
+  ... and 79 more
+
+
+[91m✗ Governance check failed - issues need attention[0m

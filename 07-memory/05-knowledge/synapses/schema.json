@@ -1,0 +1,14 @@
+{
+  "@context": {
+    "sb": "https://sharedbrain.org/ns/v5#",
+    "synapse_id": "sb:synapse_id",
+    "origin_event": "sb:origin_event",
+    "logic_type": "sb:logic_type",
+    "decision_path": "sb:decision_path",
+    "confidence_score": "sb:confidence_score",
+    "last_activated": "sb:last_activated",
+    "dependencies": "sb:dependencies"
+  },
+  "type": "sb:Synapse",
+  "description": "JSON-LD Schema for persisting cross-session decision logic and architectural mapping."
+}

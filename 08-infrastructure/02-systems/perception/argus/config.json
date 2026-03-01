@@ -1,0 +1,23 @@
+{
+  "scan_interval": 3600,
+  "history_file": "08-infrastructure/02-systems/perception/argus/history.json",
+  "sources": [
+    {
+      "name": "GitHub Trends",
+      "url": "https://github.com/trending",
+      "type": "scrape",
+      "parser": "github_trending"
+    },
+    {
+      "name": "ArXiv AI",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "type": "scrape",
+      "parser": "arxiv_recent"
+    },
+    {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/rss",
+      "type": "rss"
+    }
+  ]
+}

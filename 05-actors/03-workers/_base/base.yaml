@@ -1,0 +1,41 @@
+# Worker Base Configuration
+# 所有 Worker 继承的基础配置
+
+# 元数据
+version: "1.0"
+status: "ACTIVE"
+role_type: "worker"
+layer: "L3"
+
+# 身份属性
+platform_type: "ANY"
+trust_score: 50
+
+# 权限配置
+can_access: "L3-L4/* (读写), L0-L2/* (只读)"
+can_operate: []
+cannot_do: "修改 L0-L2, 战略决策"
+max_parallel_tasks: 1
+
+# 任务配置
+task_scales:
+  - "S"
+  - "M"
+supported_tasks: []
+
+# 交付标准
+quality_level: "V-2"
+delivery_format: "Markdown"
+
+# 约束引用
+meta_rules:
+  - "Rule-R"
+  - "Rule-T"
+  - "Rule-I"
+protocol_t_level: "Tier-2"
+
+# 通用能力 (可被覆盖)
+capabilities:
+  通用任务: 2
+  简单文档: 2
+  简单代码: 2

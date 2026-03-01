@@ -1,0 +1,1451 @@
+{
+  "07-memory/05-knowledge/governance-models-for-multi-level-organizations--20260217.md": {
+    "id": "9712c768567e",
+    "path": "07-memory/05-knowledge/governance-models-for-multi-level-organizations--20260217.md",
+    "indexed_at": "2026-02-20T23:44:27.693149",
+    "type": "document",
+    "summary": "Incremental index entry for governance-models-for-multi-level-organizations--20260217.md"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-124909.md": {
+    "id": "b63ee0c73910",
+    "path": "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.694791",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123833.md": {
+    "id": "433ffda3d624",
+    "path": "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.694985",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123505.md": {
+    "id": "a84a98232b87",
+    "path": "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.695081",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/personal/role-capabilities-report.md": {
+    "id": "66c8338393a2",
+    "path": "07-memory/05-knowledge/personal/role-capabilities-report.md",
+    "indexed_at": "2026-02-20T23:44:27.695946",
+    "type": "document",
+    "summary": "Incremental index entry for role-capabilities-report.md"
+  },
+  "07-memory/05-knowledge/personal/prime-capabilities-report.md": {
+    "id": "cb36fa8c29b2",
+    "path": "07-memory/05-knowledge/personal/prime-capabilities-report.md",
+    "indexed_at": "2026-02-20T23:44:27.696502",
+    "type": "document",
+    "summary": "Incremental index entry for prime-capabilities-report.md"
+  },
+  "07-memory/05-knowledge/archive/research-help-20260211-132355.md": {
+    "id": "0c6ebf4b9d41",
+    "path": "07-memory/05-knowledge/archive/research-help-20260211-132355.md",
+    "indexed_at": "2026-02-20T23:44:27.698710",
+    "type": "document",
+    "summary": "Incremental index entry for research-help-20260211-132355.md"
+  },
+  "07-memory/05-knowledge/archive/research-help-20260211-230129.md": {
+    "id": "fbf9311c4045",
+    "path": "07-memory/05-knowledge/archive/research-help-20260211-230129.md",
+    "indexed_at": "2026-02-20T23:44:27.699493",
+    "type": "document",
+    "summary": "Incremental index entry for research-help-20260211-230129.md"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-https-example-com.md": {
+    "id": "746ce0db137c",
+    "path": "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-https-example-com.md",
+    "indexed_at": "2026-02-20T23:44:27.700201",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-20260216-162539-https-example-com.md"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-path-to-doc-pdf.md": {
+    "id": "4e6bb53a93bd",
+    "path": "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-path-to-doc-pdf.md",
+    "indexed_at": "2026-02-20T23:44:27.700480",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-20260216-162445-path-to-doc-pdf.md"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-https-example-com.md": {
+    "id": "237f27a6f9eb",
+    "path": "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-https-example-com.md",
+    "indexed_at": "2026-02-20T23:44:27.700699",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-20260216-162445-https-example-com.md"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-path-to-doc-pdf.md": {
+    "id": "96546ccdac8c",
+    "path": "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-path-to-doc-pdf.md",
+    "indexed_at": "2026-02-20T23:44:27.700931",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-20260216-162539-path-to-doc-pdf.md"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-165523-what-is-the-secret-code.md": {
+    "id": "ce15b2de0e0a",
+    "path": "07-memory/05-knowledge/sensor_data/knowledge-20260216-165523-what-is-the-secret-code.md",
+    "indexed_at": "2026-02-20T23:44:27.701193",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-20260216-165523-what-is-the-secret-code.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123505.md": {
+    "id": "1364630e4211",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701319",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-meta-methodology-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123833.md": {
+    "id": "82106799a589",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.701368",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-legacy-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-124909.md": {
+    "id": "d2582d1d7650",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.701410",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-legacy-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123505.md": {
+    "id": "bff245714cac",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701453",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-ui-1-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123833.md": {
+    "id": "3bef0c9ae24e",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.701497",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-meta-cognition-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-124909.md": {
+    "id": "bccc75e3f7c2",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.701537",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-meta-cognition-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123833.md": {
+    "id": "f64e9932b49f",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.701577",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-comprehensive-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123833.md": {
+    "id": "2925b93a6c3c",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.701620",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-neuroflow-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-124909.md": {
+    "id": "31330466d2b9",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.701660",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-neuroflow-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-124909.md": {
+    "id": "d55d6f3f2574",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.701701",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-comprehensive-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123505.md": {
+    "id": "f066e10cb69c",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701741",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-neuroflow-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123505.md": {
+    "id": "f702739304e4",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701811",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-comprehensive-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-124909.md": {
+    "id": "dcef5b5d001a",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.701851",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-ui-1-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123505.md": {
+    "id": "56bf99f77874",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701891",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-meta-cognition-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123833.md": {
+    "id": "2d713438f99d",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.701930",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-ui-1-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123505.md": {
+    "id": "0d809dcb72db",
+    "path": "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.701971",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-legacy-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123833.md": {
+    "id": "7921352ce094",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.702011",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-meta-methodology-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-124909.md": {
+    "id": "7a3916bf572a",
+    "path": "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.702050",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-capability-gap-meta-methodology-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/world/20260216-total-unification-strategy.md": {
+    "id": "d766a811c43e",
+    "path": "07-memory/05-knowledge/world/20260216-total-unification-strategy.md",
+    "indexed_at": "2026-02-20T23:44:27.702176",
+    "type": "document",
+    "summary": "Incremental index entry for 20260216-total-unification-strategy.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-gh-3-worker-antigravity-delivery.md": {
+    "id": "c427670090d4",
+    "path": "07-memory/05-knowledge/world/knowledge-from-gh-3-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.702399",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-gh-3-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/startup-solo-evolution-logic-20260211.md": {
+    "id": "177f8a65a762",
+    "path": "07-memory/05-knowledge/world/startup-solo-evolution-logic-20260211.md",
+    "indexed_at": "2026-02-20T23:44:27.702443",
+    "type": "document",
+    "summary": "Incremental index entry for startup-solo-evolution-logic-20260211.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-hc-1-delivery-worker-antigravity.md": {
+    "id": "fd4615432c9c",
+    "path": "07-memory/05-knowledge/world/knowledge-from-hc-1-delivery-worker-antigravity.md",
+    "indexed_at": "2026-02-20T23:44:27.702482",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-hc-1-delivery-worker-antigravity.md"
+  },
+  "07-memory/05-knowledge/world/ai-framework-trends-20260216.md": {
+    "id": "d01b108028e9",
+    "path": "07-memory/05-knowledge/world/ai-framework-trends-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.702758",
+    "type": "document",
+    "summary": "Incremental index entry for ai-framework-trends-20260216.md"
+  },
+  "07-memory/05-knowledge/world/untitled-memory.md": {
+    "id": "a2fe0282c358",
+    "path": "07-memory/05-knowledge/world/untitled-memory.md",
+    "indexed_at": "2026-02-20T23:44:27.702953",
+    "type": "document",
+    "summary": "Incremental index entry for untitled-memory.md"
+  },
+  "07-memory/05-knowledge/world/ai-infrastructure-survey.md": {
+    "id": "46ac38b2102a",
+    "path": "07-memory/05-knowledge/world/ai-infrastructure-survey.md",
+    "indexed_at": "2026-02-20T23:44:27.702994",
+    "type": "document",
+    "summary": "Incremental index entry for ai-infrastructure-survey.md"
+  },
+  "07-memory/05-knowledge/world/20260216-external-articles-analysis.md": {
+    "id": "a51b0ef85b89",
+    "path": "07-memory/05-knowledge/world/20260216-external-articles-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.703365",
+    "type": "document",
+    "summary": "Incremental index entry for 20260216-external-articles-analysis.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-nl-1-worker-antigravity-delivery.md": {
+    "id": "fac6023b57ef",
+    "path": "07-memory/05-knowledge/world/knowledge-from-nl-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.706036",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-nl-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/multi-agent-compatibility-report.md": {
+    "id": "efe49e2df73d",
+    "path": "07-memory/05-knowledge/world/multi-agent-compatibility-report.md",
+    "indexed_at": "2026-02-20T23:44:27.707001",
+    "type": "document",
+    "summary": "Incremental index entry for multi-agent-compatibility-report.md"
+  },
+  "07-memory/05-knowledge/world/external-analysis-ai4se-20260216.md": {
+    "id": "af6d5d795d83",
+    "path": "07-memory/05-knowledge/world/external-analysis-ai4se-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.707293",
+    "type": "document",
+    "summary": "Incremental index entry for external-analysis-ai4se-20260216.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-pa-1-worker-antigravity-delivery.md": {
+    "id": "12c40035ba29",
+    "path": "07-memory/05-knowledge/world/knowledge-from-pa-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.708193",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-pa-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/ai-agent-design-patterns-20260216.md": {
+    "id": "6af8adc7beb8",
+    "path": "07-memory/05-knowledge/world/ai-agent-design-patterns-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.708777",
+    "type": "document",
+    "summary": "Incremental index entry for ai-agent-design-patterns-20260216.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-20260216.md": {
+    "id": "893331b02e81",
+    "path": "07-memory/05-knowledge/world/knowledge-from-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.710367",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260216.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-si-1-worker-antigravity-delivery.md": {
+    "id": "d6c1a899e60a",
+    "path": "07-memory/05-knowledge/world/knowledge-from-si-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.710716",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-si-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-hc-1-worker-antigravity-delivery.md": {
+    "id": "27c86b1ca80c",
+    "path": "07-memory/05-knowledge/world/knowledge-from-hc-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.710951",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-hc-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/sharedbrain-knowledge-system.md": {
+    "id": "a27a2a80aeda",
+    "path": "07-memory/05-knowledge/world/sharedbrain-knowledge-system.md",
+    "indexed_at": "2026-02-20T23:44:27.711890",
+    "type": "document",
+    "summary": "Incremental index entry for sharedbrain-knowledge-system.md"
+  },
+  "07-memory/05-knowledge/world/llm-platforms-research-20260216.md": {
+    "id": "3fd32c3e1c3d",
+    "path": "07-memory/05-knowledge/world/llm-platforms-research-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.712841",
+    "type": "document",
+    "summary": "Incremental index entry for llm-platforms-research-20260216.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-ar-1-worker-antigravity-delivery.md": {
+    "id": "14301eb8e294",
+    "path": "07-memory/05-knowledge/world/knowledge-from-ar-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.713431",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-ar-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-mn-1-worker-antigravity-delivery.md": {
+    "id": "e1e7e68d598c",
+    "path": "07-memory/05-knowledge/world/knowledge-from-mn-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.713811",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-mn-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123505.md": {
+    "id": "77dbf1a7780f",
+    "path": "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.714164",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-124909.md": {
+    "id": "6778d6aa02c6",
+    "path": "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.714631",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123833.md": {
+    "id": "9a6171259b1a",
+    "path": "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.715479",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123505.md": {
+    "id": "50d007cf8eb2",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.715852",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-knowledge-from-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123505.md": {
+    "id": "f38d7b60cfdf",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.715950",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-implicit-knowledge-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-124909.md": {
+    "id": "4ad451b7c25e",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.716353",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-implicit-knowledge-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123833.md": {
+    "id": "bf2f0babb6ad",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.716645",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260211-implicit-knowledge-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-124909.md": {
+    "id": "5e1525a54c52",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.716713",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-knowledge-from-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123833.md": {
+    "id": "63b543e2004c",
+    "path": "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.716763",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-knowledge-from-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/governance/p0-governance-remediation-plan-20260216.md": {
+    "id": "0c9e6d6d01bc",
+    "path": "07-memory/05-knowledge/governance/p0-governance-remediation-plan-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.717405",
+    "type": "document",
+    "summary": "Incremental index entry for p0-governance-remediation-plan-20260216.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-rfc-governance-sync-20260215-review.md": {
+    "id": "245a67108683",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-rfc-governance-sync-20260215-review.md",
+    "indexed_at": "2026-02-20T23:44:27.717981",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-governance-sync-20260215-review.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cx-7-worker-antigravity-delivery.md": {
+    "id": "dd04590325f6",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-cx-7-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.718629",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cx-7-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-governance-remediation-phase0-completion-20260216.md": {
+    "id": "8d8ab979c660",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-governance-remediation-phase0-completion-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.718968",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-governance-remediation-phase0-completion-20260216.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-session-delivery-worker-antigravity.md": {
+    "id": "d31249c979ed",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-session-delivery-worker-antigravity.md",
+    "indexed_at": "2026-02-20T23:44:27.721224",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-session-delivery-worker-antigravity.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-restoration-worker-antigravity-20260215.md": {
+    "id": "d0696331f23f",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-restoration-worker-antigravity-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.722465",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-restoration-worker-antigravity-20260215.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-feedback-copilot-role-runtime-delivery-20260214.md": {
+    "id": "24b227beee89",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-feedback-copilot-role-runtime-delivery-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.723475",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-copilot-role-runtime-delivery-20260214.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-0-b-0-worker-claude-keeper-delivery.md": {
+    "id": "f1ff85d44a7d",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-0-b-0-worker-claude-keeper-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.725958",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-b-0-worker-claude-keeper-delivery.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-v0-validation-worker-copilot-delivery-20260213.md": {
+    "id": "c676d1d51432",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-v0-validation-worker-copilot-delivery-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.726395",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-v0-validation-worker-copilot-delivery-20260213.md"
+  },
+  "07-memory/05-knowledge/governance/20260216-rfc-executive-summary.md": {
+    "id": "8ecd6fe92b19",
+    "path": "07-memory/05-knowledge/governance/20260216-rfc-executive-summary.md",
+    "indexed_at": "2026-02-20T23:44:27.726770",
+    "type": "document",
+    "summary": "Incremental index entry for 20260216-rfc-executive-summary.md"
+  },
+  "07-memory/05-knowledge/governance/governance-context-audit-20260216.md": {
+    "id": "70fc2c15a1ee",
+    "path": "07-memory/05-knowledge/governance/governance-context-audit-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.728419",
+    "type": "document",
+    "summary": "Incremental index entry for governance-context-audit-20260216.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-rfc-theory-20260215-01-review.md": {
+    "id": "1ae7bebfb83e",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-rfc-theory-20260215-01-review.md",
+    "indexed_at": "2026-02-20T23:44:27.730205",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-theory-20260215-01-review.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cx-9-worker-antigravity-delivery.md": {
+    "id": "6544f8ad7fbb",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-cx-9-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.730881",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cx-9-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-research-phase-2-autopoietic-ai-delivery.md": {
+    "id": "361b36c2b00d",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-research-phase-2-autopoietic-ai-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.733310",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-research-phase-2-autopoietic-ai-delivery.md"
+  },
+  "07-memory/05-knowledge/governance/retro-issue-resolution-status.md": {
+    "id": "96ca304118b5",
+    "path": "07-memory/05-knowledge/governance/retro-issue-resolution-status.md",
+    "indexed_at": "2026-02-20T23:44:27.734277",
+    "type": "document",
+    "summary": "Incremental index entry for retro-issue-resolution-status.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cap-review-20260212-worker-claude.md": {
+    "id": "edd0ba98fa5e",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-cap-review-20260212-worker-claude.md",
+    "indexed_at": "2026-02-20T23:44:27.735961",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cap-review-20260212-worker-claude.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-assessment-trinity-os-implementation-20260215.md": {
+    "id": "9f236fe3da38",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-assessment-trinity-os-implementation-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.736229",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-assessment-trinity-os-implementation-20260215.md"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-20260216-compile-comprehensive-analysis-report-worker-antigravity-delivery.md": {
+    "id": "f2ab6c08bdac",
+    "path": "07-memory/05-knowledge/governance/knowledge-from-20260216-compile-comprehensive-analysis-report-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.737780",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-20260216-compile-comprehensive-analysis-report-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-coverage-analysis.md": {
+    "id": "5be61b3c6885",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-coverage-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.739443",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-ten-pillar-coverage-analysis.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-1-r-2-worker-claude-review-20260213.md": {
+    "id": "9b078555049a",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-r-1-r-2-worker-claude-review-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.740588",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-r-1-r-2-worker-claude-review-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-b-0-worker-claude-delivery.md": {
+    "id": "ee45a4434672",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-0-b-0-worker-claude-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.741770",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-b-0-worker-claude-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r1-worker-kiro-review.md": {
+    "id": "ee3eefc25457",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-r1-worker-kiro-review.md",
+    "indexed_at": "2026-02-20T23:44:27.742035",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-r1-worker-kiro-review.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-trae-report-gov-exec-20260214.md": {
+    "id": "0c5119acf006",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-trae-report-gov-exec-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.742365",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-trae-report-gov-exec-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123833.md": {
+    "id": "3c2a2b0cf47b",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.742624",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-upgrade-20260214.md": {
+    "id": "f78788f7485c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-upgrade-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.743300",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-kiro-l0-philosophy-upgrade-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-8-worker-open-code-delivery.md": {
+    "id": "4724e35a28ce",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-0-a-8-worker-open-code-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.743848",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-a-8-worker-open-code-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-124909.md": {
+    "id": "eac4553907cd",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.744416",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-retest-20260213.md": {
+    "id": "90826667fa2c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-retest-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.744763",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-oc4-retest-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-retrospective-20260214.md": {
+    "id": "483b4a786ca1",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-retrospective-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.745013",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-retrospective-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-digital-life-simulation-delivery.md": {
+    "id": "38c35497ae10",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-digital-life-simulation-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.745228",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-digital-life-simulation-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123505.md": {
+    "id": "fa6b4fc828ea",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.745297",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-20260216.md": {
+    "id": "465fa1b32181",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.745359",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-optimization-complete-summary-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-v2-worker-vs-code-delivery.md": {
+    "id": "b83ff4cfd895",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-v2-worker-vs-code-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.747016",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-v2-worker-vs-code-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p3-complete-20260216.md": {
+    "id": "b33b1643e6e3",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-optimization-p3-complete-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.747198",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-optimization-p3-complete-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-daa-worker-claude-review-20260213.md": {
+    "id": "507ab694e215",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rfc-daa-worker-claude-review-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.747460",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-daa-worker-claude-review-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-4-agent-integration-design-20260214.md": {
+    "id": "e7e16865e924",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-4-agent-integration-design-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.747685",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-m7-4-agent-integration-design-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-si-7-1-20260213.md": {
+    "id": "76ced038e539",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-si-7-1-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.747895",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-kiro-task-si-7-1-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-1-raci-matrix-20260214.md": {
+    "id": "ea7f480f6173",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-1-raci-matrix-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.748406",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-m7-1-raci-matrix-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-g7-hive-rfc-check-worker-codex-20260215.md": {
+    "id": "78798fe3271d",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-retro-g7-hive-rfc-check-worker-codex-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.748633",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-retro-g7-hive-rfc-check-worker-codex-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-sg-1-worker-antigravity-delivery.md": {
+    "id": "ed160db36e2f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-sg-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.749135",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-sg-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-pm-framework-worker-claude-review-20260214.md": {
+    "id": "a8851fad1ed1",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-pm-framework-worker-claude-review-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.749606",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-pm-framework-worker-claude-review-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-task-0-a-8-obo-codex-20260213.md": {
+    "id": "4b9beba09b74",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-task-0-a-8-obo-codex-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.750118",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-open-code-task-0-a-8-obo-codex-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-m5-m6-m7-acceptance-worker-claude-20260214.md": {
+    "id": "bccc02ab2200",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-m5-m6-m7-acceptance-worker-claude-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.751181",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-m5-m6-m7-acceptance-worker-claude-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-2-opa-rego-policy-engine-20260214.md": {
+    "id": "da597b930263",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-2-opa-rego-policy-engine-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.753096",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-m7-2-opa-rego-policy-engine-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-4-worker-kiro-delivery.md": {
+    "id": "a7a1f141fef9",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-0-a-4-worker-kiro-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.753813",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-a-4-worker-kiro-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123833.md": {
+    "id": "82f8326062b6",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.753997",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-coherence-convergence-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retrospective-trinity-kernel-phase-0-c-20260215.md": {
+    "id": "441c5d42c71d",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-retrospective-trinity-kernel-phase-0-c-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.755153",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-retrospective-trinity-kernel-phase-0-c-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-b-4-protocol-review-worker-claude.md": {
+    "id": "f73dc7b6fc6c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-0-b-4-protocol-review-worker-claude.md",
+    "indexed_at": "2026-02-20T23:44:27.755838",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-b-4-protocol-review-worker-claude.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-integration-test-20260213.md": {
+    "id": "5735f2ee1136",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-integration-test-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.756469",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-oc4-integration-test-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-agents.md": {
+    "id": "bb54a1e3fb85",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-agents.md",
+    "indexed_at": "2026-02-20T23:44:27.756862",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-agents.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-124909.md": {
+    "id": "f3697433dcf8",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.757032",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-coherence-convergence-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-bulletin-optimization-worker-kiro-evaluation.md": {
+    "id": "16ef916b047a",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-bulletin-optimization-worker-kiro-evaluation.md",
+    "indexed_at": "2026-02-20T23:44:27.757322",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-bulletin-optimization-worker-kiro-evaluation.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-003-delivery-20260214.md": {
+    "id": "ea7a7b471e55",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-003-delivery-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.757565",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-inb-trae-cn-003-delivery-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-code-review-scripts-20260216.md": {
+    "id": "76f7dd62cf5b",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-code-review-scripts-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.757615",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-code-review-scripts-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-6-worker-antigravity-delivery.md": {
+    "id": "0f0141d19563",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-cx-6-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.758029",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cx-6-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-phase0-b-closure-worker-claude-20260214.md": {
+    "id": "d36c620002ec",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-phase0-b-closure-worker-claude-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.758599",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-phase0-b-closure-worker-claude-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-phase0-b-integration-review-worker-claude-20260214.md": {
+    "id": "f7dee00540df",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-phase0-b-integration-review-worker-claude-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.758922",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-phase0-b-integration-review-worker-claude-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-epoch-1-review-worker-antigravity.md": {
+    "id": "aea6e1df65f2",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-epoch-1-review-worker-antigravity.md",
+    "indexed_at": "2026-02-20T23:44:27.759356",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-epoch-1-review-worker-antigravity.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-p0-optimization-complete-20260216.md": {
+    "id": "421bec9d22dd",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-p0-optimization-complete-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.759415",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-p0-optimization-complete-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-7-worker-qwen-delivery.md": {
+    "id": "9ac8c9167c1f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-qw-7-worker-qwen-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.759628",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-qw-7-worker-qwen-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-trae-cn-phase0-a-retro.md": {
+    "id": "c94149dd0e62",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-trae-cn-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.759846",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-trae-cn-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-claude-phase0-a-retro.md": {
+    "id": "67b594f9ae39",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-worker-claude-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.760300",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-worker-claude-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-summary-p0-p3-20260216.md": {
+    "id": "d8303eddc844",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-summary-p0-p3-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.760634",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-summary-p0-p3-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-da-1-worker-antigravity-delivery.md": {
+    "id": "991ce6234151",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-da-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.760983",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-da-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rp-1-worker-antigravity-delivery.md": {
+    "id": "da3ccd14e0dc",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rp-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.761769",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rp-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-0-a-7-obo-claude-20260213.md": {
+    "id": "2abe07a47502",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-0-a-7-obo-claude-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.762179",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-kiro-task-0-a-7-obo-claude-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p2-complete-20260216.md": {
+    "id": "f67462cb19d3",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-optimization-p2-complete-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.762806",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-optimization-p2-complete-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-5-event-sourcing-20260214.md": {
+    "id": "300436c5f0df",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-5-event-sourcing-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.763273",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-m7-5-event-sourcing-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-tds-worker-antigravity-review-20260214.md": {
+    "id": "70fa79e5cfb4",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rfc-tds-worker-antigravity-review-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.763627",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-tds-worker-antigravity-review-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p0-p1-complete-20260216.md": {
+    "id": "34b4638c2a38",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-optimization-p0-p1-complete-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.764655",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-optimization-p0-p1-complete-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l-1-philosophy-upgrade-20260214.md": {
+    "id": "75df22ffd07f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l-1-philosophy-upgrade-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.765062",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-kiro-l-1-philosophy-upgrade-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-4-qw-5-qw-6-worker-qwen-delivery.md": {
+    "id": "007b6f878a0f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-qw-4-qw-5-qw-6-worker-qwen-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.765499",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-qw-4-qw-5-qw-6-worker-qwen-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-antigravity-pccp-implementation-20260215.md": {
+    "id": "540d880d9686",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-antigravity-pccp-implementation-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.766294",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-antigravity-pccp-implementation-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-m8-worker-vs-code-delivery-20260214.md": {
+    "id": "68e690672336",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-m8-worker-vs-code-delivery-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.766746",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-m8-worker-vs-code-delivery-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-architecture-analysis-20260216.md": {
+    "id": "d98da456aa87",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-architecture-analysis-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.767181",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-architecture-analysis-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-v2-worker-kiro-acceptance.md": {
+    "id": "8f16d5dbda9a",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-v2-worker-kiro-acceptance.md",
+    "indexed_at": "2026-02-20T23:44:27.767893",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-v2-worker-kiro-acceptance.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-k-1-worker-kiro-delivery.md": {
+    "id": "664a134b6f72",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-k-1-worker-kiro-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.768331",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-k-1-worker-kiro-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-mm-1-worker-antigravity-delivery.md": {
+    "id": "a159e18c0bb3",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-mm-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.768718",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-mm-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-gh-1-worker-antigravity-delivery.md": {
+    "id": "e0bb839c170a",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-gh-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.769194",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-gh-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-opencode-20260215.md": {
+    "id": "46cdb69f9897",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-opencode-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.769592",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-retro-phase1-final-worker-opencode-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-3-consistency-mapping-20260214.md": {
+    "id": "c844f8cf95aa",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-3-consistency-mapping-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.769816",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-m7-3-consistency-mapping-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-vs-code-phase0-a-retro.md": {
+    "id": "dfb858d54f0c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-worker-vs-code-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.771382",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-worker-vs-code-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-dg-1-worker-antigravity-delivery.md": {
+    "id": "a2280d08465f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-dg-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.771982",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-dg-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-claude-20260215.md": {
+    "id": "f1816e08a3f1",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-claude-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.772558",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-retro-phase1-final-worker-claude-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-synapse-v1-delivery-20260212.md": {
+    "id": "46ee0ea230e5",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-synapse-v1-delivery-20260212.md",
+    "indexed_at": "2026-02-20T23:44:27.773882",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-open-code-synapse-v1-delivery-20260212.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-sprint-worker-vs-code-delivery-20260213.md": {
+    "id": "cd4847944ff5",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-sprint-worker-vs-code-delivery-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.774838",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-sprint-worker-vs-code-delivery-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-glm-20260215.md": {
+    "id": "421cb12dcee7",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-glm-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.778518",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-retro-phase1-final-worker-glm-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-placement-review.md": {
+    "id": "361441dfe0fa",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-placement-review.md",
+    "indexed_at": "2026-02-20T23:44:27.780080",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-ten-pillar-placement-review.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123505.md": {
+    "id": "23fa83f97c38",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.781105",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-coherence-convergence-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-nf-1-worker-antigravity-delivery.md": {
+    "id": "f1d97c852e6c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-nf-1-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.781790",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-nf-1-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-claude-011-acceptance-worker-kiro-20260214.md": {
+    "id": "4e792705ef0f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-inb-claude-011-acceptance-worker-kiro-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.784220",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-inb-claude-011-acceptance-worker-kiro-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-daa-rfc-20260213.md": {
+    "id": "d2c549abdf9a",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-daa-rfc-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.786455",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-daa-rfc-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-v1-obo-open-code-20260213.md": {
+    "id": "9ac69528443c",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-v1-obo-open-code-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.788592",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-kiro-task-v1-obo-open-code-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-124909.md": {
+    "id": "165768a68b69",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-124909.md",
+    "indexed_at": "2026-02-20T23:44:27.789892",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-124909.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc2-standards-verification-20260213.md": {
+    "id": "efe45fca07c3",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc2-standards-verification-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.790889",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-oc2-standards-verification-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-2-worker-open-code-delivery.md": {
+    "id": "57ffb51aee76",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-r-2-worker-open-code-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.792076",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-r-2-worker-open-code-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-protocol-abc-audit-20260213.md": {
+    "id": "fbee0dd72577",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-protocol-abc-audit-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.792948",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-protocol-abc-audit-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-claude-report-gov-review-20260214.md": {
+    "id": "eb2647453dd2",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-feedback-claude-report-gov-review-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.795104",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-feedback-claude-report-gov-review-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-1-qw-2-worker-qwen-delivery.md": {
+    "id": "ae80499b8966",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-qw-1-qw-2-worker-qwen-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.796014",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-qw-1-qw-2-worker-qwen-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123833.md": {
+    "id": "e97ef45195e9",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123833.md",
+    "indexed_at": "2026-02-20T23:44:27.796601",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123833.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-20260214.md": {
+    "id": "4f86c9fc6147",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-20260214.md",
+    "indexed_at": "2026-02-20T23:44:27.797312",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-kiro-l0-philosophy-20260214.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc3-boundary-markers-20260213.md": {
+    "id": "dc98fb86be04",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc3-boundary-markers-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.798108",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-delivery-open-code-oc3-boundary-markers-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-8-worker-antigravity-delivery.md": {
+    "id": "b9169e774234",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-cx-8-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.798847",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cx-8-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-10-worker-antigravity-delivery.md": {
+    "id": "79336f746d79",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-cx-10-worker-antigravity-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.799233",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-cx-10-worker-antigravity-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-tpa-protocol-t-implementation-20260215.md": {
+    "id": "52348a7d75c3",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-tpa-protocol-t-implementation-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.799640",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-tpa-protocol-t-implementation-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-pgp-worker-antigravity-review-20260213.md": {
+    "id": "9ee628e60f70",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rfc-pgp-worker-antigravity-review-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.800749",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-pgp-worker-antigravity-review-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-gcr-01--worker-kiro-delivery-20260216.md": {
+    "id": "f5f91a7f4ac8",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rfc-gcr-01--worker-kiro-delivery-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.801201",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-gcr-01--worker-kiro-delivery-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-code-review--scripts-20260216.md": {
+    "id": "4cf99f77386b",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-code-review--scripts-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.802890",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-code-review--scripts-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-v2-20260216.md": {
+    "id": "7f6a1dce01bc",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-v2-20260216.md",
+    "indexed_at": "2026-02-20T23:44:27.803714",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-optimization-complete-summary-v2-20260216.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-trae-phase0-a-retro.md": {
+    "id": "a14cf7a82993",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-worker-trae-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.805187",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-worker-trae-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123505.md": {
+    "id": "a36825b36dcf",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123505.md",
+    "indexed_at": "2026-02-20T23:44:27.806604",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123505.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-g-7-hive-rfc-check-worker-codex-20260215.md": {
+    "id": "52a7269d793f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-g-7-hive-rfc-check-worker-codex-20260215.md",
+    "indexed_at": "2026-02-20T23:44:27.808463",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-g-7-hive-rfc-check-worker-codex-20260215.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-layer-constraint-analysis.md": {
+    "id": "ed5d57732d10",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-layer-constraint-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.809069",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-ten-pillar-layer-constraint-analysis.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-kiro-phase0-a-retro.md": {
+    "id": "cbe401028c6f",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-worker-kiro-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.809795",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-worker-kiro-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-antigravity-phase0-a-retro.md": {
+    "id": "78c260df4563",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-worker-antigravity-phase0-a-retro.md",
+    "indexed_at": "2026-02-20T23:44:27.812884",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-worker-antigravity-phase0-a-retro.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-5-worker-kiro-delivery.md": {
+    "id": "940157d01294",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-0-a-5-worker-kiro-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.813440",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-0-a-5-worker-kiro-delivery.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-document-optimization-analysis.md": {
+    "id": "adfa59ccc886",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-document-optimization-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.813834",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-document-optimization-analysis.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-2026-0215-review.md": {
+    "id": "5a3d25a95851",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-rfc-2026-0215-review.md",
+    "indexed_at": "2026-02-20T23:44:27.814300",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-rfc-2026-0215-review.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-hc-2-delivery-worker-antigravity.md": {
+    "id": "fe44b1a94a21",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-hc-2-delivery-worker-antigravity.md",
+    "indexed_at": "2026-02-20T23:44:27.815326",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-hc-2-delivery-worker-antigravity.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-002-delivery-20260213.md": {
+    "id": "147513f088b9",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-002-delivery-20260213.md",
+    "indexed_at": "2026-02-20T23:44:27.815947",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-inb-trae-cn-002-delivery-20260213.md"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-1-worker-open-code-delivery.md": {
+    "id": "7cb67a383978",
+    "path": "07-memory/05-knowledge/coding/knowledge-from-r-1-worker-open-code-delivery.md",
+    "indexed_at": "2026-02-20T23:44:27.816160",
+    "type": "document",
+    "summary": "Incremental index entry for knowledge-from-r-1-worker-open-code-delivery.md"
+  },
+  "07-memory/05-knowledge/events/2026-02-20-daily-brief.md": {
+    "id": "7c741d5f447e",
+    "path": "07-memory/05-knowledge/events/2026-02-20-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.817498",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-20-daily-brief.md"
+  },
+  "07-memory/05-knowledge/events/2026-02-18-daily-brief.md": {
+    "id": "a24f326871be",
+    "path": "07-memory/05-knowledge/events/2026-02-18-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.817965",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-18-daily-brief.md"
+  },
+  "07-memory/05-knowledge/events/2026-02-19-daily-brief.md": {
+    "id": "9f0a62e980e8",
+    "path": "07-memory/05-knowledge/events/2026-02-19-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.820949",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-19-daily-brief.md"
+  },
+  "07-memory/05-knowledge/world/trends/2026-workflow-optimization-analysis.md": {
+    "id": "857b742b3f7d",
+    "path": "07-memory/05-knowledge/world/trends/2026-workflow-optimization-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.825429",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-workflow-optimization-analysis.md"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md": {
+    "id": "4015262129d3",
+    "path": "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.825939",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-17-daily-brief.md"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-18-daily-brief.md": {
+    "id": "c02b0559850f",
+    "path": "07-memory/05-knowledge/world/summaries/2026-02-18-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.827337",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-18-daily-brief.md"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md": {
+    "id": "d65c2466ee64",
+    "path": "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md",
+    "indexed_at": "2026-02-20T23:44:27.828881",
+    "type": "document",
+    "summary": "Incremental index entry for 2026-02-19-daily-brief.md"
+  },
+  "01-philosophy/03-theory/INDEX.md": {
+    "id": "3403dd215773",
+    "path": "01-philosophy/03-theory/INDEX.md",
+    "indexed_at": "2026-02-20T23:44:27.830113",
+    "type": "document",
+    "summary": "Incremental index entry for INDEX.md"
+  },
+  "01-philosophy/03-theory/AGENTS.md": {
+    "id": "21f4738348e5",
+    "path": "01-philosophy/03-theory/AGENTS.md",
+    "indexed_at": "2026-02-20T23:44:27.831670",
+    "type": "document",
+    "summary": "Incremental index entry for AGENTS.md"
+  },
+  "01-philosophy/03-theory/01-cognition/reasoning.md": {
+    "id": "e333314f4709",
+    "path": "01-philosophy/03-theory/01-cognition/reasoning.md",
+    "indexed_at": "2026-02-20T23:44:27.833075",
+    "type": "document",
+    "summary": "Incremental index entry for reasoning.md"
+  },
+  "01-philosophy/03-theory/01-cognition/memory-system.md": {
+    "id": "bbb9a04875f9",
+    "path": "01-philosophy/03-theory/01-cognition/memory-system.md",
+    "indexed_at": "2026-02-20T23:44:27.833447",
+    "type": "document",
+    "summary": "Incremental index entry for memory-system.md"
+  },
+  "01-philosophy/03-theory/04-verification/verification-suite.md": {
+    "id": "bfc0712b9e14",
+    "path": "01-philosophy/03-theory/04-verification/verification-suite.md",
+    "indexed_at": "2026-02-20T23:44:27.834418",
+    "type": "document",
+    "summary": "Incremental index entry for verification-suite.md"
+  },
+  "01-philosophy/03-theory/04-verification/derivation-logic.md": {
+    "id": "bca1863ad9b6",
+    "path": "01-philosophy/03-theory/04-verification/derivation-logic.md",
+    "indexed_at": "2026-02-20T23:44:27.835033",
+    "type": "document",
+    "summary": "Incremental index entry for derivation-logic.md"
+  },
+  "01-philosophy/03-theory/04-verification/limitations.md": {
+    "id": "7b0258e1a4e0",
+    "path": "01-philosophy/03-theory/04-verification/limitations.md",
+    "indexed_at": "2026-02-20T23:44:27.835567",
+    "type": "document",
+    "summary": "Incremental index entry for limitations.md"
+  },
+  "01-philosophy/03-theory/04-verification/self-derivation.md": {
+    "id": "e7487c09502f",
+    "path": "01-philosophy/03-theory/04-verification/self-derivation.md",
+    "indexed_at": "2026-02-20T23:44:27.835970",
+    "type": "document",
+    "summary": "Incremental index entry for self-derivation.md"
+  },
+  "01-philosophy/03-theory/04-verification/derivation.md": {
+    "id": "63bd189d7092",
+    "path": "01-philosophy/03-theory/04-verification/derivation.md",
+    "indexed_at": "2026-02-20T23:44:27.838154",
+    "type": "document",
+    "summary": "Incremental index entry for derivation.md"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-mechanism.md": {
+    "id": "4e923d98eeda",
+    "path": "01-philosophy/03-theory/03-architecture/relation-mechanism.md",
+    "indexed_at": "2026-02-20T23:44:27.839340",
+    "type": "document",
+    "summary": "Incremental index entry for relation-mechanism.md"
+  },
+  "01-philosophy/03-theory/03-architecture/agent-patterns.md": {
+    "id": "bccd4517dcc2",
+    "path": "01-philosophy/03-theory/03-architecture/agent-patterns.md",
+    "indexed_at": "2026-02-20T23:44:27.839907",
+    "type": "document",
+    "summary": "Incremental index entry for agent-patterns.md"
+  },
+  "01-philosophy/03-theory/03-architecture/uml-relation-mapping.md": {
+    "id": "b0107c076dd8",
+    "path": "01-philosophy/03-theory/03-architecture/uml-relation-mapping.md",
+    "indexed_at": "2026-02-20T23:44:27.840795",
+    "type": "document",
+    "summary": "Incremental index entry for uml-relation-mapping.md"
+  },
+  "01-philosophy/03-theory/03-architecture/cloud-edge.md": {
+    "id": "3c03eb3f02ca",
+    "path": "01-philosophy/03-theory/03-architecture/cloud-edge.md",
+    "indexed_at": "2026-02-20T23:44:27.841430",
+    "type": "document",
+    "summary": "Incremental index entry for cloud-edge.md"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-analysis.md": {
+    "id": "5fe6d57cb961",
+    "path": "01-philosophy/03-theory/03-architecture/relation-analysis.md",
+    "indexed_at": "2026-02-20T23:44:27.841698",
+    "type": "document",
+    "summary": "Incremental index entry for relation-analysis.md"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-network.md": {
+    "id": "463fb65950ed",
+    "path": "01-philosophy/03-theory/03-architecture/relation-network.md",
+    "indexed_at": "2026-02-20T23:44:27.842029",
+    "type": "document",
+    "summary": "Incremental index entry for relation-network.md"
+  },
+  "01-philosophy/03-theory/02-modeling/rule.md": {
+    "id": "e3b71eff6c51",
+    "path": "01-philosophy/03-theory/02-modeling/rule.md",
+    "indexed_at": "2026-02-20T23:44:27.842347",
+    "type": "document",
+    "summary": "Incremental index entry for rule.md"
+  },
+  "01-philosophy/03-theory/02-modeling/object.md": {
+    "id": "9052119d6232",
+    "path": "01-philosophy/03-theory/02-modeling/object.md",
+    "indexed_at": "2026-02-20T23:44:27.842732",
+    "type": "document",
+    "summary": "Incremental index entry for object.md"
+  },
+  "01-philosophy/03-theory/02-modeling/action.md": {
+    "id": "4da34c70afa7",
+    "path": "01-philosophy/03-theory/02-modeling/action.md",
+    "indexed_at": "2026-02-20T23:44:27.842962",
+    "type": "document",
+    "summary": "Incremental index entry for action.md"
+  },
+  "00-origin/01-meta-vision/meta-vision.md": {
+    "id": "bb3c9a480566",
+    "path": "00-origin/01-meta-vision/meta-vision.md",
+    "indexed_at": "2026-02-20T23:44:27.843424",
+    "type": "document",
+    "summary": "Incremental index entry for meta-vision.md"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "a84ab1f0-24b0-4669-af38-327587dd80b5",
+  "context_id": "fdd2c39c-1ef3-4b43-972a-af0ce59de6b2",
+  "intent": "general",
+  "confidence": 0.3,
+  "reasoning": "No strong signal detected",
+  "suggestion": "Summarize and store in memory",
+  "timestamp": "2026-02-25T00:42:25.416404"
+}

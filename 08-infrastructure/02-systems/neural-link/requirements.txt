@@ -1,0 +1,13 @@
+# DEPRECATED - 已废弃
+# 此文件已被根目录 requirements.txt 整合
+# 请使用: pip install -r ../../../../../requirements.txt
+
+# 原有注释保留:
+# Neural Link Dependencies
+# Minimal dependencies for v1 prototype
+
+# Future v2 dependencies:
+# watchdog>=3.0.0  # File watching
+# pyperclip>=1.8.0  # Clipboard monitoring
+# flask>=2.0.0  # API endpoint
+# anthropic>=0.18.0  # Claude API for LLM prediction

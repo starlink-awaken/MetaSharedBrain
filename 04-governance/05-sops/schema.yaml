@@ -1,0 +1,230 @@
+---
+Type: Schema
+Status: ACTIVE
+Owner: Prime
+Created: 2026-02-16
+Updated: 2026-02-16
+Tags: [sop, schema, governance]
+description: NeuroFlow Playbook Schema - Defines structure of executable SOPs
+ 
+schema_definition:
+  required_fields:
+    name:
+      type: string
+      format: kebab-case
+      description: Playbook identifier
+
+    version:
+      type: string
+      format: semantic-versioning
+      pattern: "^\\d+\\.\\d+\\.\\d+(-[a-z0-9]+)?$"
+
+    type:
+      type: enum
+      values:
+        - development
+        - governance
+        - infrastructure
+        - documentation
+        - quality
+
+  metadata:
+    type: object
+    required: true
+    properties:
+      owner:
+        type: string
+        description: Role responsible
+
+      created:
+        type: string
+        format: date
+        pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+
+      updated:
+        type: string
+        format: date
+        pattern: "^\\d{4}-\\d{2}-\\d{2}$"
+
+      description:
+        type: string
+        minLength: 10
+
+      tags:
+        type: array
+        items:
+          type: string
+
+  context:
+    type: object
+    required: false
+    properties:
+      required_skills:
+        type: array
+        items:
+          type: string
+
+      required_context:
+        type: array
+        items:
+          type: string
+
+      prerequisites:
+        type: array
+        items:
+          type: string
+
+      timeout:
+        type: number
+        minimum: 0
+
+  constraints:
+    type: object
+    required: false
+    properties:
+      blocked_roles:
+        type: array
+        items:
+          type: string
+
+      allowed_roles:
+        type: array
+        items:
+          type: string
+
+      min_priority:
+        type: enum
+        values:
+          - INT-0
+          - INT-1
+          - INT-2
+          - INT-3
+
+      max_parallel:
+        type: number
+        minimum: 0
+
+  steps:
+    type: array
+    required: true
+    items:
+      type: object
+      required: [name, type, priority, execute_on, description, action]
+      properties:
+        name:
+          type: string
+
+        type:
+          type: enum
+          values:
+            - manual
+            - automated
+            - validation
+            - notification
+
+        priority:
+          type: enum
+          values:
+            - critical
+            - important
+            - optional
+
+        execute_on:
+          type: enum
+          values:
+            - success
+            - failure
+            - always
+            - manual_trigger
+
+        description:
+          type: string
+
+        action:
+          type: object
+
+        outputs:
+          type: object
+          properties:
+            artifacts:
+              type: array
+              items:
+                type: string
+            messages:
+              type: array
+              items:
+                type: string
+            updates:
+              type: array
+              items:
+                type: string
+
+        dependencies:
+          type: array
+          items:
+            type: string
+
+        timeout:
+          type: number
+          minimum: 0
+
+        retry_policy:
+          type: object
+          properties:
+            max_attempts:
+              type: number
+              minimum: 1
+            backoff:
+              type: enum
+              values:
+                - fixed
+                - exponential
+                - none
+
+  quality_gates:
+    type: array
+    required: false
+    items:
+      type: object
+      properties:
+        name:
+          type: string
+        condition:
+          type: string
+        severity:
+          type: enum
+          values:
+            - blocking
+            - warning
+            - info
+        action_on_fail:
+          type: string
+
+  documentation:
+    type: object
+    required: false
+    properties:
+      examples:
+        type: array
+        items:
+          type: object
+      troubleshooting:
+        type: array
+        items:
+          type: object
+      references:
+        type: array
+        items:
+          type: string
+
+validation:
+  naming:
+    name_pattern: "^[a-z0-9-]+$"
+    kebab_case: true
+
+  version:
+    semver: true
+
+  dependencies:
+    must_exist: true
+    acyclic: true

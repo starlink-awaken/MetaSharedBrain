@@ -1,0 +1,14 @@
+Layer: "L3"
+SemanticLayer: "05-actors"
+semantic_index:
+  purpose: "Actors Layer - Roles, Agents and Workers"
+  description: "定义系统中不同角色的职责、行为逻辑以及 Agent 之间的协作关系。"
+  maturity: 92
+  status: "ACTIVE"
+  child_dirs:
+    - "01-board"
+    - "02-executives"
+    - "03-workers"
+    - "04-tasks"
+    - "05-council"
+    - "06-hci"

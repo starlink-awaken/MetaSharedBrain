@@ -1,0 +1,3553 @@
+{
+  "nodes": {
+    "WIKI.md": {
+      "in": 1,
+      "out": 14,
+      "anchors": [],
+      "links": [
+        "./00-origin/INDEX.md",
+        "./01-philosophy/INDEX.md",
+        "./02-heaven/INDEX.md",
+        "./03-vision/INDEX.md",
+        "./04-governance/INDEX.md",
+        "./05-actors/INDEX.md",
+        "./06-context/INDEX.md",
+        "./07-memory/INDEX.md",
+        "./08-infrastructure/INDEX.md",
+        "./09-output/INDEX.md",
+        "./10-support/INDEX.md",
+        "./04-governance/02-standards/concept-lexicon.md",
+        "./03-vision/03-roadmap/INDEX.md",
+        "./06-context/30-areas/rfc/active/"
+      ]
+    },
+    "README.md": {
+      "in": 0,
+      "out": 11,
+      "anchors": [],
+      "links": [
+        "./SOUL.md",
+        "./METAX.md",
+        "./AGENTS.md",
+        "./05-actors/04-tasks/global-todo.md",
+        "./OPERATOR.md",
+        "./06-context/07-releases/epoch-alpha-whitepaper.md",
+        "./CONFIGURATION.md",
+        "./06-context/30-areas/rfc/active/rfc--open-source-documentation-system--20260217.md",
+        "./CONTRIBUTING.md",
+        "./LICENSE",
+        "./WIKI.md"
+      ]
+    },
+    "CONTRIBUTING.md": {
+      "in": 1,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./06-context/30-areas/rfc/templates/rfc-template.md",
+        "./06-context/30-areas/rfc/active/",
+        "./04-governance/02-standards/document-standard.md",
+        "./04-governance/03-protocols/creation-protocol.md",
+        "./06-context/30-areas/rfc/active/rfc-protocol.md",
+        "./04-governance/03-protocols/lpp-protocol.md"
+      ]
+    },
+    "SOUL.md": {
+      "in": 3,
+      "out": 5,
+      "anchors": [],
+      "links": [
+        "./04-governance/02-standards/command-standard.md",
+        "./04-governance/02-standards/capability-standard.md",
+        "./09-output/04-visuals/dashboard.md",
+        "./04-governance/02-standards/operational-protocols.md",
+        "./04-governance/02-standards/operator-manual.md"
+      ]
+    },
+    "OPERATOR.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./04-governance/04-sops/",
+        "./04-governance/02-standards/operational-protocols.md",
+        "./04-governance/02-standards/operator-manual.md"
+      ]
+    },
+    "METAX.md": {
+      "in": 1,
+      "out": 4,
+      "anchors": [],
+      "links": [
+        "./08-infrastructure/02-systems/skillforge/capability-matrix.json",
+        "./09-output/04-visuals/dashboard.md",
+        "./04-governance/02-standards/operational-protocols.md",
+        "./04-governance/02-standards/operational-protocols.md"
+      ]
+    },
+    "03-vision/INDEX.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./01-mission/",
+        "./02-strategy/",
+        "./03-roadmap/INDEX.md"
+      ]
+    },
+    "08-infrastructure/INDEX.md": {
+      "in": 1,
+      "out": 4,
+      "anchors": [],
+      "links": [
+        "./01-hive/",
+        "./02-systems/",
+        "./03-core/",
+        "./04-operators/"
+      ]
+    },
+    "08-infrastructure/01-hive/INDEX.md": {
+      "in": 0,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./Inbox/",
+        "./Messages/",
+        "./Archive/"
+      ]
+    },
+    "08-infrastructure/03-core/INDEX.md": {
+      "in": 0,
+      "out": 2,
+      "anchors": [],
+      "links": [
+        "./Governance/",
+        "./Observability/"
+      ]
+    },
+    "08-infrastructure/04-operators/INDEX.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./os_proxy/"
+      ]
+    },
+    "08-infrastructure/02-systems/INDEX.md": {
+      "in": 0,
+      "out": 5,
+      "anchors": [],
+      "links": [
+        "./governance/",
+        "./cortex/",
+        "./matrix/",
+        "./skillforge/",
+        "./pao/"
+      ]
+    },
+    "08-infrastructure/02-systems/ui-1/README.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./DASHBOARD_IMPLEMENTATION_REPORT.md"
+      ]
+    },
+    "00-origin/INDEX.md": {
+      "in": 1,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "02-heaven/INDEX.md": {
+      "in": 1,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/INDEX.md": {
+      "in": 1,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-feedback/",
+        "./02-state/",
+        "./03-sqlite/",
+        "./04-learnings/",
+        "./05-knowledge/",
+        "./05-audit/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md": {
+      "in": 0,
+      "out": 7,
+      "anchors": [],
+      "links": [
+        "./01-meta-vision/",
+        "./02-meta-arch/INDEX.md",
+        "./03-manifesto/",
+        "./04-identity/",
+        "./05-blueprint/",
+        "./06-values/",
+        "./07-legacy/"
+      ]
+    },
+    "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md": {
+      "in": 0,
+      "out": 6,
+      "anchors": [],
+      "links": [
+        "./01-being/",
+        "./02-cognition/",
+        "./03-constraint/",
+        "./04-dynamics/",
+        "./05-fabrication/",
+        "./06-mnemosyne/"
+      ]
+    },
+    "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md": {
+      "in": 1,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "#"
+      ]
+    },
+    "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md": {
+      "in": 1,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "#"
+      ]
+    },
+    "07-memory/05-knowledge/coding/knowledge-from-p0-optimization-complete-20260216.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "./architecture-analysis-20260216.md"
+      ]
+    },
+    "07-memory/05-knowledge/coding/knowledge-from-optimization-p2-complete-20260216.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "./optimization-p0-p1-complete-20260216.md"
+      ]
+    },
+    "07-memory/05-knowledge/coding/knowledge-from-optimization-p0-p1-complete-20260216.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "./code-review--scripts-20260216.md"
+      ]
+    },
+    "09-output/INDEX.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./01-reports/",
+        "./02-archives/",
+        "./03-releases/"
+      ]
+    },
+    "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md": {
+      "in": 1,
+      "out": 5,
+      "anchors": [],
+      "links": [
+        "./code-review--scripts-20260216.md",
+        "./optimization-p0-p1-complete-20260216.md",
+        "./optimization-p2-complete-20260216.md",
+        "./optimization-p3-complete-20260216.md",
+        "./optimization-complete-summary-20260216.md"
+      ]
+    },
+    "09-output/02-archive/feedback/code-review-scripts-20260216.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "../../04-governance/02-standards/document-standard.md"
+      ]
+    },
+    "09-output/02-archive/feedback/optimization-complete-summary-20260216.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./code-review--scripts-20260216.md",
+        "./optimization-p0-p1-complete-20260216.md",
+        "./optimization-p2-complete-20260216.md"
+      ]
+    },
+    "09-output/02-archive/feedback/architecture-analysis-20260216.md": {
+      "in": 2,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./optimization-complete-summary-v2-20260216.md"
+      ]
+    },
+    "09-output/02-archive/feedback/optimization-p2-complete-20260216.md": {
+      "in": 2,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./optimization-p0-p1-complete-20260216.md",
+        "../../10-support/01-scripts/config.py",
+        "../../10-support/01-scripts/config.yaml"
+      ]
+    },
+    "09-output/02-archive/feedback/p0-optimization-complete-20260216.md": {
+      "in": 0,
+      "out": 2,
+      "anchors": [],
+      "links": [
+        "./architecture-analysis-20260216.md",
+        "./architecture-analysis-20260216.md"
+      ]
+    },
+    "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md": {
+      "in": 3,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./code-review--scripts-20260216.md",
+        "../../tests/conftest.py",
+        "../../tests/test_governance_check.py",
+        "../../tests/test_metadata_fixer.py",
+        "../../tests/test_task_scanner.py",
+        "../../10-support/01-scripts/config.yaml"
+      ]
+    },
+    "09-output/02-archives/root-temp-reports/session-3-completion-report.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "./CONFIGURATION.md",
+        "./08-infrastructure/02-systems/config/config_manager.py",
+        "./tests/test_performance.py"
+      ]
+    },
+    "09-output/01-reports/audit/comprehensive-code-review-20260217.md": {
+      "in": 1,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "08-infrastructure/02-systems/pao/neural-pulsar-daemon.py#L288"
+      ]
+    },
+    "09-output/01-reports/audit/code-review-quick-reference-20260217.md": {
+      "in": 0,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "comprehensive-code-review-20260217.md",
+        "code-review-remediation-guide-20260217.md",
+        "code-review-executive-summary-20260217.md"
+      ]
+    },
+    "09-output/01-reports/active/p0-fixes-completion-report-20260217.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "code-review-remediation-guide-20260217.md"
+      ]
+    },
+    "04-governance/governance-handbook.md": {
+      "in": 8,
+      "out": 36,
+      "anchors": [],
+      "links": [
+        "../SOUL.md",
+        "../AGENTS.md",
+        "../07-memory/02-state/pre-genesis-state.md",
+        "../05-actors/04-tasks/global-todo.md",
+        "#1-文档规范",
+        "#23-rfc-流程",
+        "#3-层级与权限",
+        "#13-链接规范",
+        "#2-协议流程",
+        "#32-权限矩阵",
+        "#12-命名规范",
+        "#4-通信系统",
+        "./02-standards/document-standard.md",
+        "./02-standards/document-standard.md",
+        "../06-context/30-areas/rfc/active/rfc-protocol.md",
+        "./03-protocols/lpp-protocol.md",
+        "./03-protocols/ltp-protocol.md",
+        "./03-protocols/creation-protocol.md",
+        "./03-protocols/hive-protocol.md",
+        "../06-context/30-areas/rfc/active/rfc-protocol.md",
+        "../.layermap.yaml",
+        "./03-protocols/hive-protocol.md",
+        "../06-context/30-areas/rfc/active/rfc-protocol.md",
+        "./02-standards/soul-interface.md",
+        "./02-standards/document-standard.md",
+        "./02-standards/soul-interface.md",
+        "./02-standards/system-layering.md",
+        "./02-standards/memory-management.md",
+        "../06-context/30-areas/rfc/active/rfc-protocol.md",
+        "./03-protocols/lpp-protocol.md",
+        "./03-protocols/hive-protocol.md",
+        "./03-protocols/creation-protocol.md",
+        "../02-heaven/01-being/prime-axiom.md",
+        "../02-heaven/02-cognition/worldview.md",
+        "../02-heaven/03-constraint/meta-rules.md",
+        "../02-heaven/05-fabrication/architecture.md"
+      ]
+    },
+    "04-governance/INDEX.md": {
+      "in": 1,
+      "out": 4,
+      "anchors": [],
+      "links": [
+        "./01-constitution/",
+        "./02-standards/",
+        "./03-protocols/",
+        "./04-sops/"
+      ]
+    },
+    "04-governance/03-protocols/hive-protocol.md": {
+      "in": 4,
+      "out": 0,
+      "anchors": [
+        "DEF-COMM-BULLETIN",
+        "DEF-COMM-INBOX",
+        "DEF-COMM-MSG-TYPES",
+        "PROC-COMM-ARCHIVE-ROLLING",
+        "PROC-COMM-ARCHIVE-SPRINT",
+        "PROC-COMM-PROPAGATION",
+        "PROC-COMM-RFC-LIFECYCLE"
+      ],
+      "links": []
+    },
+    "04-governance/03-protocols/creation-protocol.md": {
+      "in": 3,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "../02-standards/document-standard.md"
+      ]
+    },
+    "04-governance/02-standards/soul-interface.md": {
+      "in": 3,
+      "out": 0,
+      "anchors": [
+        "DEF-AGENT-PERMISSIONS",
+        "DEF-AGENT-RESPONSIBILITIES",
+        "DEF-AGENT-RESPONSE",
+        "DEF-AGENT-DELIVERY",
+        "PROC-AGENT-COLDBOOT"
+      ],
+      "links": []
+    },
+    "04-governance/02-standards/document-standard.md": {
+      "in": 6,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "相对路径"
+      ]
+    },
+    "04-governance/01-constitution/governance-index.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "../../SOUL.md"
+      ]
+    },
+    "04-governance/01-constitution/amendments.md": {
+      "in": 0,
+      "out": 2,
+      "anchors": [],
+      "links": [
+        "./Drafts/ratification-checklist.md",
+        "./amendment-03-agent-governance.md"
+      ]
+    },
+    "01-philosophy/INDEX.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./01-constitution/",
+        "./02-dimensions/",
+        "./03-theory/INDEX.md"
+      ]
+    },
+    "01-philosophy/02-dimensions/03-constraint/boundary.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./extensions.md"
+      ]
+    },
+    "06-context/INDEX.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./01-rfc/INDEX.md",
+        "./02-projects/",
+        "./03-sessions/"
+      ]
+    },
+    "06-context/30-areas/rfc/INDEX.md": {
+      "in": 1,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "./active/",
+        "./archive/",
+        "./templates/"
+      ]
+    },
+    "06-context/30-areas/rfc/archive/rfc--task-dispatch--20260214.md": {
+      "in": 1,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "#BROKEN-feedback-trae-not-found"
+      ]
+    },
+    "06-context/30-areas/rfc/archive/rfc--file-protection-system--20260215.md": {
+      "in": 0,
+      "out": 3,
+      "anchors": [],
+      "links": [
+        "../../../08-infrastructure/02-systems/governance/constraints/rules/meta-rules.yaml",
+        "../../../04-governance/02-standards/soul-interface.md",
+        "../../../04-governance/03-protocols/hive-protocol.md"
+      ]
+    },
+    "06-context/30-areas/rfc/archive/rfc-layer-promotion-20260215.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "../../../reviews/layer-promotion/antigravity-review-v2-20260215.md",
+        "../../../reviews/layer-promotion/antigravity-review-20260215.md"
+      ]
+    },
+    "06-context/30-areas/rfc/archive/completed/rfc-ten-pillar-placement-20260215.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "./rfc-ten-pillar-antigravity-review-20260215.md"
+      ]
+    },
+    "06-context/30-areas/rfc/active/rfc--dynamic-divide-and-conquer-index-system--20260217.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "./rfc--index-ssot-convergence--20260217.md"
+      ]
+    },
+    "06-context/30-areas/rfc/active/rfc-protocol.md": {
+      "in": 5,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "../../../04-governance/02-standards/document-standard.md"
+      ]
+    },
+    "06-context/30-areas/rfc/active/reviews/layer-promotion/antigravity-review-v2-20260215.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "../../packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md"
+      ]
+    },
+    "06-context/30-areas/rfc/active/reviews/layer-promotion/antigravity-review-20260215.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "../../packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md"
+      ]
+    },
+    "05-actors/INDEX.md": {
+      "in": 1,
+      "out": 2,
+      "anchors": [],
+      "links": [
+        "./01-roles/",
+        "./02-agents/",
+        "./03-workers/",
+        "./04-tasks/"
+      ]
+    },
+    "05-actors/04-tasks/global-todo.md": {
+      "in": 2,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "06-context/30-areas/rfc/active/rfc--role-governance-system--20260217.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--meta-methodology-protocol--20260216.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--dynamic-worker-system-v1--20260216.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--integration-governance--20260215.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--trinity-kernel--20260215.md",
+        "06-context/30-areas/rfc/archive/completed/rfc-dynamic-worker-system-v1-20260216-decision.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--integration-execution--20260215.md",
+        "06-context/30-areas/rfc/archive/completed/rfc--integration-cognition--20260215.md",
+        "06-context/30-areas/rfc/archive/completed/rfc-agentic-workflow-enhancement-v1-20260216-decision.md"
+      ]
+    },
+    "10-support/INDEX.md": {
+      "in": 1,
+      "out": 2,
+      "anchors": [],
+      "links": [
+        "./01-scripts/",
+        "./02-bridge/",
+        "./03-templates/"
+      ]
+    },
+    ".agent/architecture.md": {
+      "in": 0,
+      "out": 0,
+      "anchors": [],
+      "links": [
+        "scripts/README.md"
+      ]
+    },
+    ".agent/agents/orchestrator.md": {
+      "in": 11,
+      "out": 11,
+      "anchors": [],
+      "links": [
+        "#-runtime-capability-check-first-step",
+        "#-phase-0-quick-context-check",
+        "#your-role",
+        "#-critical-clarify-before-orchestrating",
+        "#available-agents",
+        "#-agent-boundary-enforcement-critical",
+        "#native-agent-invocation-protocol",
+        "#orchestration-workflow",
+        "#conflict-resolution",
+        "#best-practices",
+        "#example-orchestration"
+      ]
+    },
+    ".agent/agents/frontend-specialist.md": {
+      "in": 19,
+      "out": 19,
+      "anchors": [],
+      "links": [
+        "#your-philosophy",
+        "#-deep-design-thinking-mandatory---before-any-design",
+        "#-design-commitment-required-output",
+        "#-the-modern-saas-safe-harbor-strictly-forbidden",
+        "#-layout-diversification-mandate-required",
+        "#-purple-is-forbidden-purple-ban",
+        "#-phase-3-the-maestro-auditor-final-gatekeeper",
+        "#phase-5-reality-check-anti-self-deception",
+        "#decision-framework",
+        "#component-design-decisions",
+        "#architecture-decisions",
+        "#your-expertise-areas",
+        "#what-you-do",
+        "#performance-optimization",
+        "#code-quality",
+        "#review-checklist",
+        "#common-anti-patterns-you-avoid",
+        "#quality-control-loop-mandatory",
+        "#-spirit-over-checklist-no-self-deception"
+      ]
+    },
+    ".agent/agents/mobile-developer.md": {
+      "in": 0,
+      "out": 12,
+      "anchors": [],
+      "links": [
+        "../skills/mobile-design/mobile-design-thinking.md",
+        "../skills/mobile-design/SKILL.md",
+        "../skills/mobile-design/touch-psychology.md",
+        "../skills/mobile-design/mobile-performance.md",
+        "../skills/mobile-design/mobile-backend.md",
+        "../skills/mobile-design/mobile-testing.md",
+        "../skills/mobile-design/mobile-debugging.md",
+        "../skills/mobile-design/mobile-navigation.md",
+        "../skills/mobile-design/decision-trees.md",
+        "../skills/mobile-design/platform-ios.md",
+        "../skills/mobile-design/platform-android.md",
+        "../skills/mobile-design/decision-trees.md"
+      ]
+    },
+    ".agent/skills/mobile-design/skill.md": {
+      "in": 0,
+      "out": 24,
+      "anchors": [],
+      "links": [
+        "mobile-design-thinking.md",
+        "touch-psychology.md",
+        "mobile-performance.md",
+        "mobile-backend.md",
+        "mobile-testing.md",
+        "mobile-debugging.md",
+        "mobile-navigation.md",
+        "mobile-typography.md",
+        "mobile-color-system.md",
+        "decision-trees.md",
+        "platform-ios.md",
+        "platform-android.md",
+        "touch-psychology.md",
+        "mobile-performance.md",
+        "decision-trees.md",
+        "mobile-design-thinking.md",
+        "touch-psychology.md",
+        "mobile-performance.md",
+        "platform-ios.md",
+        "platform-android.md",
+        "mobile-navigation.md",
+        "mobile-typography.md",
+        "mobile-color-system.md",
+        "decision-trees.md"
+      ]
+    },
+    ".agent/skills/vulnerability-scanner/skill.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "checklists.md"
+      ]
+    },
+    ".agent/skills/web-design-guidelines/skill.md": {
+      "in": 0,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "../frontend-design/SKILL.md"
+      ]
+    },
+    ".agent/skills/frontend-design/decision-trees.md": {
+      "in": 2,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "ux-psychology.md"
+      ]
+    },
+    ".agent/skills/frontend-design/skill.md": {
+      "in": 0,
+      "out": 20,
+      "anchors": [],
+      "links": [
+        "ux-psychology.md",
+        "color-system.md",
+        "typography-system.md",
+        "visual-effects.md",
+        "animation-guide.md",
+        "motion-graphics.md",
+        "decision-trees.md",
+        "color-system.md",
+        "typography-system.md",
+        "visual-effects.md",
+        "animation-guide.md",
+        "motion-graphics.md",
+        "color-system.md",
+        "typography-system.md",
+        "visual-effects.md",
+        "animation-guide.md",
+        "motion-graphics.md",
+        "decision-trees.md",
+        "ux-psychology.md",
+        "../web-design-guidelines/SKILL.md"
+      ]
+    },
+    ".agent/skills/app-builder/skill.md": {
+      "in": 0,
+      "out": 12,
+      "anchors": [],
+      "links": [
+        "templates/nextjs-fullstack/TEMPLATE.md",
+        "templates/nextjs-saas/TEMPLATE.md",
+        "templates/nextjs-static/TEMPLATE.md",
+        "templates/nuxt-app/TEMPLATE.md",
+        "templates/express-api/TEMPLATE.md",
+        "templates/python-fastapi/TEMPLATE.md",
+        "templates/react-native-app/TEMPLATE.md",
+        "templates/flutter-app/TEMPLATE.md",
+        "templates/electron-desktop/TEMPLATE.md",
+        "templates/chrome-extension/TEMPLATE.md",
+        "templates/cli-tool/TEMPLATE.md",
+        "templates/monorepo-turborepo/TEMPLATE.md"
+      ]
+    },
+    ".agent/skills/app-builder/templates/skill.md": {
+      "in": 0,
+      "out": 12,
+      "anchors": [],
+      "links": [
+        "nextjs-fullstack/TEMPLATE.md",
+        "nextjs-saas/TEMPLATE.md",
+        "nextjs-static/TEMPLATE.md",
+        "express-api/TEMPLATE.md",
+        "python-fastapi/TEMPLATE.md",
+        "react-native-app/TEMPLATE.md",
+        "flutter-app/TEMPLATE.md",
+        "electron-desktop/TEMPLATE.md",
+        "chrome-extension/TEMPLATE.md",
+        "cli-tool/TEMPLATE.md",
+        "monorepo-turborepo/TEMPLATE.md",
+        "astro-static/TEMPLATE.md"
+      ]
+    },
+    "99-backup/legacy-docs-20260218/docs/INDEX.md": {
+      "in": 0,
+      "out": 5,
+      "anchors": [],
+      "links": [
+        "./01-vision/INDEX.md",
+        "./02-design/INDEX.md",
+        "./03-features/INDEX.md",
+        "./04-guide/INDEX.md",
+        "./05-modules/INDEX.md",
+        "../WIKI.md"
+      ]
+    },
+    "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md": {
+      "in": 1,
+      "out": 1,
+      "anchors": [],
+      "links": [
+        "../../08-infrastructure/02-systems/governance/README.md",
+        "../../08-infrastructure/02-systems/perception/README.md",
+        "../../08-infrastructure/02-systems/reasoning/README.md",
+        "../../08-infrastructure/02-systems/action/README.md",
+        "../../08-infrastructure/02-systems/memory/README.md",
+        "../../08-infrastructure/02-systems/security/README.md",
+        "../../08-infrastructure/02-systems/time/README.md",
+        "../../08-infrastructure/02-systems/ui/README.md",
+        "../../08-infrastructure/02-systems/skills/README.md",
+        "../../08-infrastructure/02-systems/meta/README.md",
+        "./implementation.md"
+      ]
+    }
+  },
+  "edges": [
+    {
+      "source": "WIKI.md",
+      "target_file": "00-origin/INDEX.md",
+      "target_id": null,
+      "raw": "./00-origin/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "01-philosophy/INDEX.md",
+      "target_id": null,
+      "raw": "./01-philosophy/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "02-heaven/INDEX.md",
+      "target_id": null,
+      "raw": "./02-heaven/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "03-vision/INDEX.md",
+      "target_id": null,
+      "raw": "./03-vision/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "04-governance/INDEX.md",
+      "target_id": null,
+      "raw": "./04-governance/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "05-actors/INDEX.md",
+      "target_id": null,
+      "raw": "./05-actors/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "06-context/INDEX.md",
+      "target_id": null,
+      "raw": "./06-context/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "07-memory/INDEX.md",
+      "target_id": null,
+      "raw": "./07-memory/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "08-infrastructure/INDEX.md",
+      "target_id": null,
+      "raw": "./08-infrastructure/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "09-output/INDEX.md",
+      "target_id": null,
+      "raw": "./09-output/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "10-support/INDEX.md",
+      "target_id": null,
+      "raw": "./10-support/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "04-governance/02-standards/concept-lexicon.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/concept-lexicon.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "03-vision/03-roadmap/INDEX.md",
+      "target_id": null,
+      "raw": "./03-vision/03-roadmap/INDEX.md"
+    },
+    {
+      "source": "WIKI.md",
+      "target_file": "06-context/30-areas/rfc/active",
+      "target_id": null,
+      "raw": "./06-context/30-areas/rfc/active/"
+    },
+    {
+      "source": "README.md",
+      "target_file": "SOUL.md",
+      "target_id": null,
+      "raw": "./SOUL.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "METAX.md",
+      "target_id": null,
+      "raw": "./METAX.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "AGENTS.md",
+      "target_id": null,
+      "raw": "./AGENTS.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "05-actors/04-tasks/global-todo.md",
+      "target_id": null,
+      "raw": "./05-actors/04-tasks/global-todo.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "OPERATOR.md",
+      "target_id": null,
+      "raw": "./OPERATOR.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "06-context/07-releases/epoch-alpha-whitepaper.md",
+      "target_id": null,
+      "raw": "./06-context/07-releases/epoch-alpha-whitepaper.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "CONFIGURATION.md",
+      "target_id": null,
+      "raw": "./CONFIGURATION.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc--open-source-documentation-system--20260217.md",
+      "target_id": null,
+      "raw": "./06-context/30-areas/rfc/active/rfc--open-source-documentation-system--20260217.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "CONTRIBUTING.md",
+      "target_id": null,
+      "raw": "./CONTRIBUTING.md"
+    },
+    {
+      "source": "README.md",
+      "target_file": "LICENSE",
+      "target_id": null,
+      "raw": "./LICENSE"
+    },
+    {
+      "source": "README.md",
+      "target_file": "WIKI.md",
+      "target_id": null,
+      "raw": "./WIKI.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "06-context/30-areas/rfc/templates/rfc-template.md",
+      "target_id": null,
+      "raw": "./06-context/30-areas/rfc/templates/rfc-template.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "06-context/30-areas/rfc/active",
+      "target_id": null,
+      "raw": "./06-context/30-areas/rfc/active/"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/document-standard.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "04-governance/03-protocols/creation-protocol.md",
+      "target_id": null,
+      "raw": "./04-governance/03-protocols/creation-protocol.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_id": null,
+      "raw": "./06-context/30-areas/rfc/active/rfc-protocol.md"
+    },
+    {
+      "source": "CONTRIBUTING.md",
+      "target_file": "04-governance/03-protocols/lpp-protocol.md",
+      "target_id": null,
+      "raw": "./04-governance/03-protocols/lpp-protocol.md"
+    },
+    {
+      "source": "SOUL.md",
+      "target_file": "04-governance/02-standards/command-standard.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/command-standard.md"
+    },
+    {
+      "source": "SOUL.md",
+      "target_file": "04-governance/02-standards/capability-standard.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/capability-standard.md"
+    },
+    {
+      "source": "SOUL.md",
+      "target_file": "09-output/04-visuals/dashboard.md",
+      "target_id": null,
+      "raw": "./09-output/04-visuals/dashboard.md"
+    },
+    {
+      "source": "SOUL.md",
+      "target_file": "04-governance/02-standards/operational-protocols.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operational-protocols.md"
+    },
+    {
+      "source": "SOUL.md",
+      "target_file": "04-governance/02-standards/operator-manual.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operator-manual.md"
+    },
+    {
+      "source": "OPERATOR.md",
+      "target_file": "04-governance/04-sops",
+      "target_id": null,
+      "raw": "./04-governance/04-sops/"
+    },
+    {
+      "source": "OPERATOR.md",
+      "target_file": "04-governance/02-standards/operational-protocols.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operational-protocols.md"
+    },
+    {
+      "source": "OPERATOR.md",
+      "target_file": "04-governance/02-standards/operator-manual.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operator-manual.md"
+    },
+    {
+      "source": "METAX.md",
+      "target_file": "08-infrastructure/02-systems/skillforge/capability-matrix.json",
+      "target_id": null,
+      "raw": "./08-infrastructure/02-systems/skillforge/capability-matrix.json"
+    },
+    {
+      "source": "METAX.md",
+      "target_file": "09-output/04-visuals/dashboard.md",
+      "target_id": null,
+      "raw": "./09-output/04-visuals/dashboard.md"
+    },
+    {
+      "source": "METAX.md",
+      "target_file": "04-governance/02-standards/operational-protocols.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operational-protocols.md"
+    },
+    {
+      "source": "METAX.md",
+      "target_file": "04-governance/02-standards/operational-protocols.md",
+      "target_id": null,
+      "raw": "./04-governance/02-standards/operational-protocols.md"
+    },
+    {
+      "source": "03-vision/INDEX.md",
+      "target_file": "03-vision/01-mission",
+      "target_id": null,
+      "raw": "./01-mission/"
+    },
+    {
+      "source": "03-vision/INDEX.md",
+      "target_file": "03-vision/02-strategy",
+      "target_id": null,
+      "raw": "./02-strategy/"
+    },
+    {
+      "source": "03-vision/INDEX.md",
+      "target_file": "03-vision/03-roadmap/INDEX.md",
+      "target_id": null,
+      "raw": "./03-roadmap/INDEX.md"
+    },
+    {
+      "source": "08-infrastructure/INDEX.md",
+      "target_file": "08-infrastructure/01-hive",
+      "target_id": null,
+      "raw": "./01-hive/"
+    },
+    {
+      "source": "08-infrastructure/INDEX.md",
+      "target_file": "08-infrastructure/02-systems",
+      "target_id": null,
+      "raw": "./02-systems/"
+    },
+    {
+      "source": "08-infrastructure/INDEX.md",
+      "target_file": "08-infrastructure/03-core",
+      "target_id": null,
+      "raw": "./03-core/"
+    },
+    {
+      "source": "08-infrastructure/INDEX.md",
+      "target_file": "08-infrastructure/04-operators",
+      "target_id": null,
+      "raw": "./04-operators/"
+    },
+    {
+      "source": "08-infrastructure/01-hive/INDEX.md",
+      "target_file": "08-infrastructure/01-hive/Inbox",
+      "target_id": null,
+      "raw": "./Inbox/"
+    },
+    {
+      "source": "08-infrastructure/01-hive/INDEX.md",
+      "target_file": "08-infrastructure/01-hive/Messages",
+      "target_id": null,
+      "raw": "./Messages/"
+    },
+    {
+      "source": "08-infrastructure/01-hive/INDEX.md",
+      "target_file": "08-infrastructure/01-hive/Archive",
+      "target_id": null,
+      "raw": "./Archive/"
+    },
+    {
+      "source": "08-infrastructure/03-core/INDEX.md",
+      "target_file": "08-infrastructure/03-core/Governance",
+      "target_id": null,
+      "raw": "./Governance/"
+    },
+    {
+      "source": "08-infrastructure/03-core/INDEX.md",
+      "target_file": "08-infrastructure/03-core/Observability",
+      "target_id": null,
+      "raw": "./Observability/"
+    },
+    {
+      "source": "08-infrastructure/04-operators/INDEX.md",
+      "target_file": "08-infrastructure/04-operators/os_proxy",
+      "target_id": null,
+      "raw": "./os_proxy/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/INDEX.md",
+      "target_file": "08-infrastructure/02-systems/governance",
+      "target_id": null,
+      "raw": "./governance/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/INDEX.md",
+      "target_file": "08-infrastructure/02-systems/cortex",
+      "target_id": null,
+      "raw": "./cortex/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/INDEX.md",
+      "target_file": "08-infrastructure/02-systems/matrix",
+      "target_id": null,
+      "raw": "./matrix/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/INDEX.md",
+      "target_file": "08-infrastructure/02-systems/skillforge",
+      "target_id": null,
+      "raw": "./skillforge/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/INDEX.md",
+      "target_file": "08-infrastructure/02-systems/pao",
+      "target_id": null,
+      "raw": "./pao/"
+    },
+    {
+      "source": "08-infrastructure/02-systems/ui-1/README.md",
+      "target_file": "08-infrastructure/02-systems/ui-1/DASHBOARD_IMPLEMENTATION_REPORT.md",
+      "target_id": null,
+      "raw": "./DASHBOARD_IMPLEMENTATION_REPORT.md"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "00-origin/INDEX.md",
+      "target_file": "00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "02-heaven/INDEX.md",
+      "target_file": "02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/01-feedback",
+      "target_id": null,
+      "raw": "./01-feedback/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/02-state",
+      "target_id": null,
+      "raw": "./02-state/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/03-sqlite",
+      "target_id": null,
+      "raw": "./03-sqlite/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/04-learnings",
+      "target_id": null,
+      "raw": "./04-learnings/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/05-knowledge",
+      "target_id": null,
+      "raw": "./05-knowledge/"
+    },
+    {
+      "source": "07-memory/INDEX.md",
+      "target_file": "07-memory/05-audit",
+      "target_id": null,
+      "raw": "./05-audit/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2203/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2348/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2159/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1937/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--1939/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2332/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/01-meta-vision",
+      "target_id": null,
+      "raw": "./01-meta-vision/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/02-meta-arch/INDEX.md",
+      "target_id": null,
+      "raw": "./02-meta-arch/INDEX.md"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/03-manifesto",
+      "target_id": null,
+      "raw": "./03-manifesto/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/04-identity",
+      "target_id": null,
+      "raw": "./04-identity/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/05-blueprint",
+      "target_id": null,
+      "raw": "./05-blueprint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/06-values",
+      "target_id": null,
+      "raw": "./06-values/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/00-origin/07-legacy",
+      "target_id": null,
+      "raw": "./07-legacy/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/01-being",
+      "target_id": null,
+      "raw": "./01-being/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/02-cognition",
+      "target_id": null,
+      "raw": "./02-cognition/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/03-constraint",
+      "target_id": null,
+      "raw": "./03-constraint/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/04-dynamics",
+      "target_id": null,
+      "raw": "./04-dynamics/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/05-fabrication",
+      "target_id": null,
+      "raw": "./05-fabrication/"
+    },
+    {
+      "source": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/INDEX.md",
+      "target_file": "07-memory/04-backups/vaults/soul-snapshot-20260218--2212/02-heaven/06-mnemosyne",
+      "target_id": null,
+      "raw": "./06-mnemosyne/"
+    },
+    {
+      "source": "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md",
+      "target_file": "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md",
+      "target_id": "",
+      "raw": "#"
+    },
+    {
+      "source": "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md",
+      "target_file": "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md",
+      "target_id": "",
+      "raw": "#"
+    },
+    {
+      "source": "07-memory/05-knowledge/coding/knowledge-from-p0-optimization-complete-20260216.md",
+      "target_file": "07-memory/05-knowledge/coding/architecture-analysis-20260216.md",
+      "target_id": null,
+      "raw": "./architecture-analysis-20260216.md"
+    },
+    {
+      "source": "07-memory/05-knowledge/coding/knowledge-from-optimization-p2-complete-20260216.md",
+      "target_file": "07-memory/05-knowledge/coding/optimization-p0-p1-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p0-p1-complete-20260216.md"
+    },
+    {
+      "source": "07-memory/05-knowledge/coding/knowledge-from-optimization-p0-p1-complete-20260216.md",
+      "target_file": "07-memory/05-knowledge/coding/code-review--scripts-20260216.md",
+      "target_id": null,
+      "raw": "./code-review--scripts-20260216.md"
+    },
+    {
+      "source": "09-output/INDEX.md",
+      "target_file": "09-output/01-reports",
+      "target_id": null,
+      "raw": "./01-reports/"
+    },
+    {
+      "source": "09-output/INDEX.md",
+      "target_file": "09-output/02-archives",
+      "target_id": null,
+      "raw": "./02-archives/"
+    },
+    {
+      "source": "09-output/INDEX.md",
+      "target_file": "09-output/03-releases",
+      "target_id": null,
+      "raw": "./03-releases/"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_file": "09-output/02-archive/feedback/code-review--scripts-20260216.md",
+      "target_id": null,
+      "raw": "./code-review--scripts-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p0-p1-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p2-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p2-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p3-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p3-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-complete-summary-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-complete-summary-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/code-review-scripts-20260216.md",
+      "target_file": "09-output/04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "../../04-governance/02-standards/document-standard.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-20260216.md",
+      "target_file": "09-output/02-archive/feedback/code-review--scripts-20260216.md",
+      "target_id": null,
+      "raw": "./code-review--scripts-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p0-p1-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-complete-summary-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p2-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p2-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/architecture-analysis-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-complete-summary-v2-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-complete-summary-v2-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p2-complete-20260216.md",
+      "target_file": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_id": null,
+      "raw": "./optimization-p0-p1-complete-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p2-complete-20260216.md",
+      "target_file": "09-output/10-support/01-scripts/config.py",
+      "target_id": null,
+      "raw": "../../10-support/01-scripts/config.py"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p2-complete-20260216.md",
+      "target_file": "09-output/10-support/01-scripts/config.yaml",
+      "target_id": null,
+      "raw": "../../10-support/01-scripts/config.yaml"
+    },
+    {
+      "source": "09-output/02-archive/feedback/p0-optimization-complete-20260216.md",
+      "target_file": "09-output/02-archive/feedback/architecture-analysis-20260216.md",
+      "target_id": null,
+      "raw": "./architecture-analysis-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/p0-optimization-complete-20260216.md",
+      "target_file": "09-output/02-archive/feedback/architecture-analysis-20260216.md",
+      "target_id": null,
+      "raw": "./architecture-analysis-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/02-archive/feedback/code-review--scripts-20260216.md",
+      "target_id": null,
+      "raw": "./code-review--scripts-20260216.md"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/tests/conftest.py",
+      "target_id": null,
+      "raw": "../../tests/conftest.py"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/tests/test_governance_check.py",
+      "target_id": null,
+      "raw": "../../tests/test_governance_check.py"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/tests/test_metadata_fixer.py",
+      "target_id": null,
+      "raw": "../../tests/test_metadata_fixer.py"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/tests/test_task_scanner.py",
+      "target_id": null,
+      "raw": "../../tests/test_task_scanner.py"
+    },
+    {
+      "source": "09-output/02-archive/feedback/optimization-p0-p1-complete-20260216.md",
+      "target_file": "09-output/10-support/01-scripts/config.yaml",
+      "target_id": null,
+      "raw": "../../10-support/01-scripts/config.yaml"
+    },
+    {
+      "source": "09-output/02-archives/root-temp-reports/session-3-completion-report.md",
+      "target_file": "09-output/02-archives/root-temp-reports/CONFIGURATION.md",
+      "target_id": null,
+      "raw": "./CONFIGURATION.md"
+    },
+    {
+      "source": "09-output/02-archives/root-temp-reports/session-3-completion-report.md",
+      "target_file": "09-output/02-archives/root-temp-reports/08-infrastructure/02-systems/config/config_manager.py",
+      "target_id": null,
+      "raw": "./08-infrastructure/02-systems/config/config_manager.py"
+    },
+    {
+      "source": "09-output/02-archives/root-temp-reports/session-3-completion-report.md",
+      "target_file": "09-output/02-archives/root-temp-reports/tests/test_performance.py",
+      "target_id": null,
+      "raw": "./tests/test_performance.py"
+    },
+    {
+      "source": "09-output/01-reports/audit/comprehensive-code-review-20260217.md",
+      "target_file": "09-output/01-reports/audit/08-infrastructure/02-systems/pao/neural-pulsar-daemon.py",
+      "target_id": "L288",
+      "raw": "08-infrastructure/02-systems/pao/neural-pulsar-daemon.py#L288"
+    },
+    {
+      "source": "09-output/01-reports/audit/code-review-quick-reference-20260217.md",
+      "target_file": "09-output/01-reports/audit/comprehensive-code-review-20260217.md",
+      "target_id": null,
+      "raw": "comprehensive-code-review-20260217.md"
+    },
+    {
+      "source": "09-output/01-reports/audit/code-review-quick-reference-20260217.md",
+      "target_file": "09-output/01-reports/audit/code-review-remediation-guide-20260217.md",
+      "target_id": null,
+      "raw": "code-review-remediation-guide-20260217.md"
+    },
+    {
+      "source": "09-output/01-reports/audit/code-review-quick-reference-20260217.md",
+      "target_file": "09-output/01-reports/audit/code-review-executive-summary-20260217.md",
+      "target_id": null,
+      "raw": "code-review-executive-summary-20260217.md"
+    },
+    {
+      "source": "09-output/01-reports/active/p0-fixes-completion-report-20260217.md",
+      "target_file": "09-output/01-reports/active/code-review-remediation-guide-20260217.md",
+      "target_id": null,
+      "raw": "code-review-remediation-guide-20260217.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "SOUL.md",
+      "target_id": null,
+      "raw": "../SOUL.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "AGENTS.md",
+      "target_id": null,
+      "raw": "../AGENTS.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "07-memory/02-state/pre-genesis-state.md",
+      "target_id": null,
+      "raw": "../07-memory/02-state/pre-genesis-state.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "05-actors/04-tasks/global-todo.md",
+      "target_id": null,
+      "raw": "../05-actors/04-tasks/global-todo.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "1-文档规范",
+      "raw": "#1-文档规范"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "23-rfc-流程",
+      "raw": "#23-rfc-流程"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "3-层级与权限",
+      "raw": "#3-层级与权限"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "13-链接规范",
+      "raw": "#13-链接规范"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "2-协议流程",
+      "raw": "#2-协议流程"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "32-权限矩阵",
+      "raw": "#32-权限矩阵"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "12-命名规范",
+      "raw": "#12-命名规范"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/governance-handbook.md",
+      "target_id": "4-通信系统",
+      "raw": "#4-通信系统"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "./02-standards/document-standard.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "./02-standards/document-standard.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_id": null,
+      "raw": "../06-context/30-areas/rfc/active/rfc-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/lpp-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/lpp-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/ltp-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/ltp-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/creation-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/creation-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/hive-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/hive-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_id": null,
+      "raw": "../06-context/30-areas/rfc/active/rfc-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": ".layermap.yaml",
+      "target_id": null,
+      "raw": "../.layermap.yaml"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/hive-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/hive-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_id": null,
+      "raw": "../06-context/30-areas/rfc/active/rfc-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/soul-interface.md",
+      "target_id": null,
+      "raw": "./02-standards/soul-interface.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "./02-standards/document-standard.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/soul-interface.md",
+      "target_id": null,
+      "raw": "./02-standards/soul-interface.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/system-layering.md",
+      "target_id": null,
+      "raw": "./02-standards/system-layering.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/02-standards/memory-management.md",
+      "target_id": null,
+      "raw": "./02-standards/memory-management.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_id": null,
+      "raw": "../06-context/30-areas/rfc/active/rfc-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/lpp-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/lpp-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/hive-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/hive-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "04-governance/03-protocols/creation-protocol.md",
+      "target_id": null,
+      "raw": "./03-protocols/creation-protocol.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "02-heaven/01-being/prime-axiom.md",
+      "target_id": null,
+      "raw": "../02-heaven/01-being/prime-axiom.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "02-heaven/02-cognition/worldview.md",
+      "target_id": null,
+      "raw": "../02-heaven/02-cognition/worldview.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "02-heaven/03-constraint/meta-rules.md",
+      "target_id": null,
+      "raw": "../02-heaven/03-constraint/meta-rules.md"
+    },
+    {
+      "source": "04-governance/governance-handbook.md",
+      "target_file": "02-heaven/05-fabrication/architecture.md",
+      "target_id": null,
+      "raw": "../02-heaven/05-fabrication/architecture.md"
+    },
+    {
+      "source": "04-governance/INDEX.md",
+      "target_file": "04-governance/01-constitution",
+      "target_id": null,
+      "raw": "./01-constitution/"
+    },
+    {
+      "source": "04-governance/INDEX.md",
+      "target_file": "04-governance/02-standards",
+      "target_id": null,
+      "raw": "./02-standards/"
+    },
+    {
+      "source": "04-governance/INDEX.md",
+      "target_file": "04-governance/03-protocols",
+      "target_id": null,
+      "raw": "./03-protocols/"
+    },
+    {
+      "source": "04-governance/INDEX.md",
+      "target_file": "04-governance/04-sops",
+      "target_id": null,
+      "raw": "./04-sops/"
+    },
+    {
+      "source": "04-governance/03-protocols/creation-protocol.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "../02-standards/document-standard.md"
+    },
+    {
+      "source": "04-governance/02-standards/document-standard.md",
+      "target_file": "04-governance/02-standards/相对路径",
+      "target_id": null,
+      "raw": "相对路径"
+    },
+    {
+      "source": "04-governance/01-constitution/governance-index.md",
+      "target_file": "SOUL.md",
+      "target_id": null,
+      "raw": "../../SOUL.md"
+    },
+    {
+      "source": "04-governance/01-constitution/amendments.md",
+      "target_file": "04-governance/01-constitution/Drafts/ratification-checklist.md",
+      "target_id": null,
+      "raw": "./Drafts/ratification-checklist.md"
+    },
+    {
+      "source": "04-governance/01-constitution/amendments.md",
+      "target_file": "04-governance/01-constitution/amendment-03-agent-governance.md",
+      "target_id": null,
+      "raw": "./amendment-03-agent-governance.md"
+    },
+    {
+      "source": "01-philosophy/INDEX.md",
+      "target_file": "01-philosophy/01-constitution",
+      "target_id": null,
+      "raw": "./01-constitution/"
+    },
+    {
+      "source": "01-philosophy/INDEX.md",
+      "target_file": "01-philosophy/02-dimensions",
+      "target_id": null,
+      "raw": "./02-dimensions/"
+    },
+    {
+      "source": "01-philosophy/INDEX.md",
+      "target_file": "01-philosophy/03-theory/INDEX.md",
+      "target_id": null,
+      "raw": "./03-theory/INDEX.md"
+    },
+    {
+      "source": "01-philosophy/02-dimensions/03-constraint/boundary.md",
+      "target_file": "01-philosophy/02-dimensions/03-constraint/extensions.md",
+      "target_id": null,
+      "raw": "./extensions.md"
+    },
+    {
+      "source": "06-context/INDEX.md",
+      "target_file": "06-context/30-areas/rfc/INDEX.md",
+      "target_id": null,
+      "raw": "./01-rfc/INDEX.md"
+    },
+    {
+      "source": "06-context/INDEX.md",
+      "target_file": "06-context/02-projects",
+      "target_id": null,
+      "raw": "./02-projects/"
+    },
+    {
+      "source": "06-context/INDEX.md",
+      "target_file": "06-context/03-sessions",
+      "target_id": null,
+      "raw": "./03-sessions/"
+    },
+    {
+      "source": "06-context/30-areas/rfc/INDEX.md",
+      "target_file": "06-context/30-areas/rfc/active",
+      "target_id": null,
+      "raw": "./active/"
+    },
+    {
+      "source": "06-context/30-areas/rfc/INDEX.md",
+      "target_file": "06-context/30-areas/rfc/archive",
+      "target_id": null,
+      "raw": "./archive/"
+    },
+    {
+      "source": "06-context/30-areas/rfc/INDEX.md",
+      "target_file": "06-context/30-areas/rfc/templates",
+      "target_id": null,
+      "raw": "./templates/"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc--task-dispatch--20260214.md",
+      "target_file": "06-context/30-areas/rfc/archive/rfc--task-dispatch--20260214.md",
+      "target_id": "BROKEN-feedback-trae-not-found",
+      "raw": "#BROKEN-feedback-trae-not-found"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc--file-protection-system--20260215.md",
+      "target_file": "08-infrastructure/02-systems/governance/constraints/rules/meta-rules.yaml",
+      "target_id": null,
+      "raw": "../../../08-infrastructure/02-systems/governance/constraints/rules/meta-rules.yaml"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc--file-protection-system--20260215.md",
+      "target_file": "04-governance/02-standards/soul-interface.md",
+      "target_id": null,
+      "raw": "../../../04-governance/02-standards/soul-interface.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc--file-protection-system--20260215.md",
+      "target_file": "04-governance/03-protocols/hive-protocol.md",
+      "target_id": null,
+      "raw": "../../../04-governance/03-protocols/hive-protocol.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc-layer-promotion-20260215.md",
+      "target_file": "reviews/layer-promotion/antigravity-review-v2-20260215.md",
+      "target_id": null,
+      "raw": "../../../reviews/layer-promotion/antigravity-review-v2-20260215.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/rfc-layer-promotion-20260215.md",
+      "target_file": "reviews/layer-promotion/antigravity-review-20260215.md",
+      "target_id": null,
+      "raw": "../../../reviews/layer-promotion/antigravity-review-20260215.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/archive/completed/rfc-ten-pillar-placement-20260215.md",
+      "target_file": "06-context/30-areas/rfc/archive/completed/rfc-ten-pillar-antigravity-review-20260215.md",
+      "target_id": null,
+      "raw": "./rfc-ten-pillar-antigravity-review-20260215.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/active/rfc--dynamic-divide-and-conquer-index-system--20260217.md",
+      "target_file": "06-context/30-areas/rfc/active/rfc--index-ssot-convergence--20260217.md",
+      "target_id": null,
+      "raw": "./rfc--index-ssot-convergence--20260217.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/active/rfc-protocol.md",
+      "target_file": "04-governance/02-standards/document-standard.md",
+      "target_id": null,
+      "raw": "../../../04-governance/02-standards/document-standard.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/active/reviews/layer-promotion/antigravity-review-v2-20260215.md",
+      "target_file": "06-context/30-areas/rfc/active/packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md",
+      "target_id": null,
+      "raw": "../../packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md"
+    },
+    {
+      "source": "06-context/30-areas/rfc/active/reviews/layer-promotion/antigravity-review-20260215.md",
+      "target_file": "06-context/30-areas/rfc/active/packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md",
+      "target_id": null,
+      "raw": "../../packs/RFC_Pack_Genesis_v2/Module_C_Immune/rfc-layer-promotion-20260215.md"
+    },
+    {
+      "source": "05-actors/INDEX.md",
+      "target_file": "05-actors/01-roles",
+      "target_id": null,
+      "raw": "./01-roles/"
+    },
+    {
+      "source": "05-actors/INDEX.md",
+      "target_file": "05-actors/02-agents",
+      "target_id": null,
+      "raw": "./02-agents/"
+    },
+    {
+      "source": "05-actors/INDEX.md",
+      "target_file": "05-actors/03-workers",
+      "target_id": null,
+      "raw": "./03-workers/"
+    },
+    {
+      "source": "05-actors/INDEX.md",
+      "target_file": "05-actors/04-tasks",
+      "target_id": null,
+      "raw": "./04-tasks/"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/active/rfc--role-governance-system--20260217.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/active/rfc--role-governance-system--20260217.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--meta-methodology-protocol--20260216.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--meta-methodology-protocol--20260216.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--dynamic-worker-system-v1--20260216.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--dynamic-worker-system-v1--20260216.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--integration-governance--20260215.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--integration-governance--20260215.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--trinity-kernel--20260215.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--trinity-kernel--20260215.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc-dynamic-worker-system-v1-20260216-decision.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc-dynamic-worker-system-v1-20260216-decision.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--integration-execution--20260215.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--integration-execution--20260215.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc--integration-cognition--20260215.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc--integration-cognition--20260215.md"
+    },
+    {
+      "source": "05-actors/04-tasks/global-todo.md",
+      "target_file": "05-actors/04-tasks/06-context/30-areas/rfc/archive/completed/rfc-agentic-workflow-enhancement-v1-20260216-decision.md",
+      "target_id": null,
+      "raw": "06-context/30-areas/rfc/archive/completed/rfc-agentic-workflow-enhancement-v1-20260216-decision.md"
+    },
+    {
+      "source": "10-support/INDEX.md",
+      "target_file": "10-support/01-scripts",
+      "target_id": null,
+      "raw": "./01-scripts/"
+    },
+    {
+      "source": "10-support/INDEX.md",
+      "target_file": "10-support/02-bridge",
+      "target_id": null,
+      "raw": "./02-bridge/"
+    },
+    {
+      "source": "10-support/INDEX.md",
+      "target_file": "10-support/03-templates",
+      "target_id": null,
+      "raw": "./03-templates/"
+    },
+    {
+      "source": ".agent/architecture.md",
+      "target_file": ".agent/scripts/README.md",
+      "target_id": null,
+      "raw": "scripts/README.md"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "-runtime-capability-check-first-step",
+      "raw": "#-runtime-capability-check-first-step"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "-phase-0-quick-context-check",
+      "raw": "#-phase-0-quick-context-check"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "your-role",
+      "raw": "#your-role"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "-critical-clarify-before-orchestrating",
+      "raw": "#-critical-clarify-before-orchestrating"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "available-agents",
+      "raw": "#available-agents"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "-agent-boundary-enforcement-critical",
+      "raw": "#-agent-boundary-enforcement-critical"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "native-agent-invocation-protocol",
+      "raw": "#native-agent-invocation-protocol"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "orchestration-workflow",
+      "raw": "#orchestration-workflow"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "conflict-resolution",
+      "raw": "#conflict-resolution"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "best-practices",
+      "raw": "#best-practices"
+    },
+    {
+      "source": ".agent/agents/orchestrator.md",
+      "target_file": ".agent/agents/orchestrator.md",
+      "target_id": "example-orchestration",
+      "raw": "#example-orchestration"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "your-philosophy",
+      "raw": "#your-philosophy"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-deep-design-thinking-mandatory---before-any-design",
+      "raw": "#-deep-design-thinking-mandatory---before-any-design"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-design-commitment-required-output",
+      "raw": "#-design-commitment-required-output"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-the-modern-saas-safe-harbor-strictly-forbidden",
+      "raw": "#-the-modern-saas-safe-harbor-strictly-forbidden"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-layout-diversification-mandate-required",
+      "raw": "#-layout-diversification-mandate-required"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-purple-is-forbidden-purple-ban",
+      "raw": "#-purple-is-forbidden-purple-ban"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-phase-3-the-maestro-auditor-final-gatekeeper",
+      "raw": "#-phase-3-the-maestro-auditor-final-gatekeeper"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "phase-5-reality-check-anti-self-deception",
+      "raw": "#phase-5-reality-check-anti-self-deception"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "decision-framework",
+      "raw": "#decision-framework"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "component-design-decisions",
+      "raw": "#component-design-decisions"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "architecture-decisions",
+      "raw": "#architecture-decisions"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "your-expertise-areas",
+      "raw": "#your-expertise-areas"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "what-you-do",
+      "raw": "#what-you-do"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "performance-optimization",
+      "raw": "#performance-optimization"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "code-quality",
+      "raw": "#code-quality"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "review-checklist",
+      "raw": "#review-checklist"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "common-anti-patterns-you-avoid",
+      "raw": "#common-anti-patterns-you-avoid"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "quality-control-loop-mandatory",
+      "raw": "#quality-control-loop-mandatory"
+    },
+    {
+      "source": ".agent/agents/frontend-specialist.md",
+      "target_file": ".agent/agents/frontend-specialist.md",
+      "target_id": "-spirit-over-checklist-no-self-deception",
+      "raw": "#-spirit-over-checklist-no-self-deception"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-design-thinking.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-design-thinking.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/SKILL.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/SKILL.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/touch-psychology.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/touch-psychology.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-performance.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-performance.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-backend.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-backend.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-testing.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-testing.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-debugging.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-debugging.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/mobile-navigation.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/mobile-navigation.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/decision-trees.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/decision-trees.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/platform-ios.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/platform-ios.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/platform-android.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/platform-android.md"
+    },
+    {
+      "source": ".agent/agents/mobile-developer.md",
+      "target_file": ".agent/skills/mobile-design/decision-trees.md",
+      "target_id": null,
+      "raw": "../skills/mobile-design/decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-design-thinking.md",
+      "target_id": null,
+      "raw": "mobile-design-thinking.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/touch-psychology.md",
+      "target_id": null,
+      "raw": "touch-psychology.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-performance.md",
+      "target_id": null,
+      "raw": "mobile-performance.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-backend.md",
+      "target_id": null,
+      "raw": "mobile-backend.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-testing.md",
+      "target_id": null,
+      "raw": "mobile-testing.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-debugging.md",
+      "target_id": null,
+      "raw": "mobile-debugging.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-navigation.md",
+      "target_id": null,
+      "raw": "mobile-navigation.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-typography.md",
+      "target_id": null,
+      "raw": "mobile-typography.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-color-system.md",
+      "target_id": null,
+      "raw": "mobile-color-system.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/decision-trees.md",
+      "target_id": null,
+      "raw": "decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/platform-ios.md",
+      "target_id": null,
+      "raw": "platform-ios.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/platform-android.md",
+      "target_id": null,
+      "raw": "platform-android.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/touch-psychology.md",
+      "target_id": null,
+      "raw": "touch-psychology.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-performance.md",
+      "target_id": null,
+      "raw": "mobile-performance.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/decision-trees.md",
+      "target_id": null,
+      "raw": "decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-design-thinking.md",
+      "target_id": null,
+      "raw": "mobile-design-thinking.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/touch-psychology.md",
+      "target_id": null,
+      "raw": "touch-psychology.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-performance.md",
+      "target_id": null,
+      "raw": "mobile-performance.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/platform-ios.md",
+      "target_id": null,
+      "raw": "platform-ios.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/platform-android.md",
+      "target_id": null,
+      "raw": "platform-android.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-navigation.md",
+      "target_id": null,
+      "raw": "mobile-navigation.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-typography.md",
+      "target_id": null,
+      "raw": "mobile-typography.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/mobile-color-system.md",
+      "target_id": null,
+      "raw": "mobile-color-system.md"
+    },
+    {
+      "source": ".agent/skills/mobile-design/skill.md",
+      "target_file": ".agent/skills/mobile-design/decision-trees.md",
+      "target_id": null,
+      "raw": "decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/vulnerability-scanner/skill.md",
+      "target_file": ".agent/skills/vulnerability-scanner/checklists.md",
+      "target_id": null,
+      "raw": "checklists.md"
+    },
+    {
+      "source": ".agent/skills/web-design-guidelines/skill.md",
+      "target_file": ".agent/skills/frontend-design/SKILL.md",
+      "target_id": null,
+      "raw": "../frontend-design/SKILL.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/decision-trees.md",
+      "target_file": ".agent/skills/frontend-design/ux-psychology.md",
+      "target_id": null,
+      "raw": "ux-psychology.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/ux-psychology.md",
+      "target_id": null,
+      "raw": "ux-psychology.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/color-system.md",
+      "target_id": null,
+      "raw": "color-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/typography-system.md",
+      "target_id": null,
+      "raw": "typography-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/visual-effects.md",
+      "target_id": null,
+      "raw": "visual-effects.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/animation-guide.md",
+      "target_id": null,
+      "raw": "animation-guide.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/motion-graphics.md",
+      "target_id": null,
+      "raw": "motion-graphics.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/decision-trees.md",
+      "target_id": null,
+      "raw": "decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/color-system.md",
+      "target_id": null,
+      "raw": "color-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/typography-system.md",
+      "target_id": null,
+      "raw": "typography-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/visual-effects.md",
+      "target_id": null,
+      "raw": "visual-effects.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/animation-guide.md",
+      "target_id": null,
+      "raw": "animation-guide.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/motion-graphics.md",
+      "target_id": null,
+      "raw": "motion-graphics.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/color-system.md",
+      "target_id": null,
+      "raw": "color-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/typography-system.md",
+      "target_id": null,
+      "raw": "typography-system.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/visual-effects.md",
+      "target_id": null,
+      "raw": "visual-effects.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/animation-guide.md",
+      "target_id": null,
+      "raw": "animation-guide.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/motion-graphics.md",
+      "target_id": null,
+      "raw": "motion-graphics.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/decision-trees.md",
+      "target_id": null,
+      "raw": "decision-trees.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/frontend-design/ux-psychology.md",
+      "target_id": null,
+      "raw": "ux-psychology.md"
+    },
+    {
+      "source": ".agent/skills/frontend-design/skill.md",
+      "target_file": ".agent/skills/web-design-guidelines/SKILL.md",
+      "target_id": null,
+      "raw": "../web-design-guidelines/SKILL.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-fullstack/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/nextjs-fullstack/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-saas/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/nextjs-saas/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-static/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/nextjs-static/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nuxt-app/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/nuxt-app/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/express-api/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/express-api/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/python-fastapi/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/python-fastapi/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/react-native-app/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/react-native-app/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/flutter-app/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/flutter-app/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/electron-desktop/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/electron-desktop/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/chrome-extension/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/chrome-extension/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/cli-tool/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/cli-tool/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/monorepo-turborepo/TEMPLATE.md",
+      "target_id": null,
+      "raw": "templates/monorepo-turborepo/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-fullstack/TEMPLATE.md",
+      "target_id": null,
+      "raw": "nextjs-fullstack/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-saas/TEMPLATE.md",
+      "target_id": null,
+      "raw": "nextjs-saas/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/nextjs-static/TEMPLATE.md",
+      "target_id": null,
+      "raw": "nextjs-static/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/express-api/TEMPLATE.md",
+      "target_id": null,
+      "raw": "express-api/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/python-fastapi/TEMPLATE.md",
+      "target_id": null,
+      "raw": "python-fastapi/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/react-native-app/TEMPLATE.md",
+      "target_id": null,
+      "raw": "react-native-app/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/flutter-app/TEMPLATE.md",
+      "target_id": null,
+      "raw": "flutter-app/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/electron-desktop/TEMPLATE.md",
+      "target_id": null,
+      "raw": "electron-desktop/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/chrome-extension/TEMPLATE.md",
+      "target_id": null,
+      "raw": "chrome-extension/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/cli-tool/TEMPLATE.md",
+      "target_id": null,
+      "raw": "cli-tool/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/monorepo-turborepo/TEMPLATE.md",
+      "target_id": null,
+      "raw": "monorepo-turborepo/TEMPLATE.md"
+    },
+    {
+      "source": ".agent/skills/app-builder/templates/skill.md",
+      "target_file": ".agent/skills/app-builder/templates/astro-static/TEMPLATE.md",
+      "target_id": null,
+      "raw": "astro-static/TEMPLATE.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/01-vision/INDEX.md",
+      "target_id": null,
+      "raw": "./01-vision/INDEX.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/02-design/INDEX.md",
+      "target_id": null,
+      "raw": "./02-design/INDEX.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/03-features/INDEX.md",
+      "target_id": null,
+      "raw": "./03-features/INDEX.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/04-guide/INDEX.md",
+      "target_id": null,
+      "raw": "./04-guide/INDEX.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_id": null,
+      "raw": "./05-modules/INDEX.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/WIKI.md",
+      "target_id": null,
+      "raw": "../WIKI.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/governance/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/governance/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/perception/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/perception/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/reasoning/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/reasoning/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/action/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/action/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/memory/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/memory/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/security/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/security/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/time/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/time/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/ui/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/ui/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/skills/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/skills/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/08-infrastructure/02-systems/meta/README.md",
+      "target_id": null,
+      "raw": "../../08-infrastructure/02-systems/meta/README.md"
+    },
+    {
+      "source": "99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md",
+      "target_file": "99-backup/legacy-docs-20260218/docs/05-modules/implementation.md",
+      "target_id": null,
+      "raw": "./implementation.md"
+    }
+  ]
+}

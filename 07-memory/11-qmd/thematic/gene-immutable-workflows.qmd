@@ -1,0 +1,20 @@
+---
+id: gene-immutable-workflows
+type: thematic
+created: 2026-02-23T16:15:27.692134Z
+tags: ['gene', 'reliability', 'metaflow', 'harvest']
+utility_score: 0.94
+---
+
+# Gene: Immutable Workflows
+
+# Gene: Immutable Workflows
+
+## Pattern
+Unified snapshots of Code, Data, and Context for every run.
+
+## Triggers
+Complex task execution, neuroflow SOPs.
+
+## Expression Template
+Capture Metaflow-style execution snapshot for {task_id}.

@@ -1,0 +1,39 @@
+{
+  "id": "71c3fab2-7026-46bf-aa6a-b885aaf20495",
+  "timestamp": 1771495469.352767,
+  "type": "system_evolution",
+  "payload": {
+    "metrics": {
+      "total_events": 9,
+      "synced_events": 5,
+      "pending_events": 4,
+      "sync_rate": 0.5556,
+      "event_types": {
+        "evolution_start": 1,
+        "user_command": 2,
+        "pulse_start": 2,
+        "system_sense": 1,
+        "external_perception": 1,
+        "system_evolution": 1,
+        "pulse_end": 1
+      },
+      "avg_event_interval_seconds": 1393.168,
+      "context_load": 0.2,
+      "drift_seconds": 0.0,
+      "low_maturity_nodes": 0,
+      "external_findings": 0,
+      "prediction_confidence": 1.0,
+      "prediction_source": "IntentPredictor",
+      "timestamp": 1771495469.35243
+    },
+    "timestamp": "2026-02-19T18:04:29.352629"
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

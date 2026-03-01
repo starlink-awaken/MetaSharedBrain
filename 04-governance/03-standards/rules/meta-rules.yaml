@@ -1,0 +1,67 @@
+# ⚖️ SharedBrain Meta-Rules (Living Law)
+# Derived from: 02-heaven/03-constraint/meta-rules.md
+# Status: ACTIVE
+# Version: 1.0
+
+axioms:
+  prime:
+    god_mode: true
+    authority_root: "@Prime"
+    final_judgment: true
+
+resource_constraints:
+  token_conservation: true
+  context_capacity_threshold: 0.9
+  graceful_degradation:
+    enabled: true
+    modes:
+      - read_only
+      - symbolic_only
+
+interrupt_matrix:
+  INT0:
+    name: "SYSTEM_CRASH_CONFLICT"
+    action: "SILENCE_AND_RESET"
+    immediate: true
+  INT1:
+    name: "ETHICS_RESOURCE_WARNING"
+    action: "SUSPEND_AND_WARN"
+    immediate: true
+  INT2:
+    name: "USER_DIRECT_COMMAND"
+    action: "EXECUTE_AFTER_ATOMIC"
+    immediate: true
+  INT3:
+    name: "ASYNC_CALLBACK_LOG"
+    action: "PROCESS_AT_CHECKPOINT"
+    immediate: false
+
+governance_laws:
+  separation_of_powers: true
+  traceability_required: true
+  due_process_required: true
+
+coverage_requirements:
+  tier_1:
+    pillars: ["00", "02", "03"]
+    threshold: 1.0
+    on_violation: "BLOCK"
+  tier_2:
+    pillars: ["01", "04", "05"]
+    threshold: 0.66
+    on_violation: "WARN"
+  total_threshold: 0.6
+
+# ECU Spend-Based Rules (added for ecu-ledger-integration)
+rules:
+  - id: Rule-S
+    name: spend_circuit_breaker
+    description: "Triggers INT1 when TotalSpend/SprintCap >= 0.90"
+    type: resource_constraint
+    metric: spend_ratio
+    threshold: 0.90
+    comparison: gte
+    action: INT1
+    scope: sprint
+    debounce: true
+    priority: 0

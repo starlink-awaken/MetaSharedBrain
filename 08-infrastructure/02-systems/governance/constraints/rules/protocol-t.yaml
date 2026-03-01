@@ -1,0 +1,16 @@
+id: protocol-t
+name: Protocol-T (Ten-Pillar Coverage)
+layer: L2
+status: ACTIVE
+enforcement: MANDATORY
+description: "重大变更需执行十柱分析 (Tier-1 100%, Total >= 60%)"
+rules:
+  - id: tier-1-coverage
+    description: "Tier-1 (Origin/Heaven/Vision) must be 100% covered"
+    severity: ERROR
+  - id: total-coverage
+    description: "Total coverage must be >= 60%"
+    severity: ERROR
+  - id: trigger-condition
+    description: "Must trigger on: New Idea, Strategic Decision, Arch Change"
+    severity: WARNING

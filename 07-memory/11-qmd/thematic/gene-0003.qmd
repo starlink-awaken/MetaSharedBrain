@@ -1,0 +1,25 @@
+---
+id: gene-0003
+type: thematic
+created: 2026-02-23T12:43:45.173490Z
+tags: ['gene', 'evolution', 'capability', 'gene_loggen']
+utility_score: 0.8300000000000001
+---
+
+# Gene: Gene_LogGen
+        
+## Pattern
+Create system_pulse.log
+
+## Triggers
+context_keywords:
+- loggen
+max_age_days: 30
+min_utility: 0.7
+
+
+## Expression Template
+Action: Create system_pulse.log for {query}
+
+## Sources
+exp-0008

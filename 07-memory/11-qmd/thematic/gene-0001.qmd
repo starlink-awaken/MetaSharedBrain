@@ -1,0 +1,26 @@
+---
+id: gene-0001
+type: thematic
+created: 2026-02-23T12:31:57.653675Z
+tags: ['gene', 'evolution', 'capability', 'gene_clean_css']
+utility_score: 0.81
+---
+
+# Gene: Gene_Clean_CSS
+        
+## Pattern
+npx purgecss --css site.css --content index.html
+
+## Triggers
+context_keywords:
+- clean
+- css
+max_age_days: 30
+min_utility: 0.7
+
+
+## Expression Template
+Action: npx purgecss --css site.css --content index.html for {query}
+
+## Sources
+exp-0003

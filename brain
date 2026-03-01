@@ -1,0 +1,63 @@
+#!/bin/bash
+
+# SharedBrain CLI Wrapper (Sovereign Bridge v2)
+# Prioritizes Bun/Deno for Zero-Footprint execution.
+# Auto-detects agent identity from PAI settings.json
+
+# Get the directory where this script is located (not cwd)
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+BRIDGE_TS="${SCRIPT_DIR}/10-support/03-bridge/brain.ts"
+
+# === Auto-detect Agent Identity ===
+_detect_identity() {
+    # Check PAI settings.json for daidentity.name
+    local settings_path="$HOME/.claude/settings.json"
+    if [ -f "$settings_path" ]; then
+        # Try to extract daidentity.name from settings.json
+        local agent_name
+        agent_name=$(grep -o '"name": *"[^"]*"' "$settings_path" 2>/dev/null | grep -v "principal" | head -1 | sed 's/.*"name": *"\([^"]*\)".*/\1/')
+        if [ -n "$agent_name" ]; then
+            echo "@$agent_name"
+            return
+        fi
+    fi
+
+    # Fallback: check environment variables or known CLI tools
+    if command -v ocode &> /dev/null; then
+        echo "@worker-opencode"
+        return
+    fi
+
+    if command -v cursor &> /dev/null; then
+        echo "@worker-cursor"
+        return
+    fi
+
+    if command -v windsurf &> /dev/null; then
+        echo "@worker-copilot"
+        return
+    fi
+
+    # Default
+    echo "@Unknown-Carrier"
+}
+
+# Set identity from detection (only if not already set)
+if [ -z "$SHAREDBRAIN_USER_ROLE" ]; then
+    export SHAREDBRAIN_USER_ROLE=$(_detect_identity)
+fi
+
+# Set security keys (development defaults)
+export SHAREDBRAIN_S4_SECRET="${SHAREDBRAIN_S4_SECRET:-test_secret_key_for_development_only_32chars}"
+export SHAREDBRAIN_SOVEREIGN_KEY="${SHAREDBRAIN_SOVEREIGN_KEY:-dev_sovereign_key_for_testing_32chars+}"
+
+# Execute brain bridge
+if [ -f "$(which bun)" ]; then
+    bun "$BRIDGE_TS" "$@"
+elif [ -f "$(which deno)" ]; then
+    deno run --allow-all "$BRIDGE_TS" "$@"
+else
+    # Fallback to python directly if no JS runtime exists
+    PYTHON_SCRIPT="${SCRIPT_DIR}/10-support/03-bridge/sharedbrain-interface.py"
+    python3 "$PYTHON_SCRIPT" "$@"
+fi

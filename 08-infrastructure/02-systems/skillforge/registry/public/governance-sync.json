@@ -1,0 +1,11 @@
+{
+  "id": "governance-sync",
+  "name": "Governance Rule Sync",
+  "version": "1.0.0",
+  "description": "Synchronizes local governance rules and standards with the latest SSOT.",
+  "spec": {
+    "runtime": "Python",
+    "entrypoint": "10-support/01-scripts/governance-sync.py",
+    "provides_capability": "rule-sync"
+  }
+}

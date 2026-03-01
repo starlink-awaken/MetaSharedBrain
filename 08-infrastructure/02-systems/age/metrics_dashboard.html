@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AGE Metrics Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0f1117;
+      --surface: #1a1d27;
+      --border: #2a2d3e;
+      --accent: #6c63ff;
+      --green: #22c55e;
+      --yellow: #f59e0b;
+      --red: #ef4444;
+      --text: #e2e8f0;
+      --muted: #64748b;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+    }
+
+    /* ── Header ─────────────────────────────────────────────── */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    header h1 { font-size: 1.2rem; font-weight: 700; }
+    header h1 span { color: var(--accent); }
+    .status-dot {
+      width: 10px; height: 10px;
+      border-radius: 50%;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .status-dot.live { background: var(--green); animation: pulse 2s infinite; }
+    .status-dot.error { background: var(--red); }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.4} }
+    .header-right { margin-left: auto; display: flex; align-items: center; gap: 1rem; font-size: 0.8rem; color: var(--muted); }
+    #last-update { font-variant-numeric: tabular-nums; }
+    label { display: flex; align-items: center; gap: 0.4rem; cursor: pointer; }
+    input[type=text] {
+      background: var(--bg); border: 1px solid var(--border);
+      color: var(--text); padding: 0.3rem 0.6rem; border-radius: var(--radius);
+      font-size: 0.8rem; width: 200px;
+    }
+
+    /* ── Main layout ─────────────────────────────────────────── */
+    main { padding: 2rem; max-width: 1400px; margin: 0 auto; }
+
+    /* ── Stat cards ──────────────────────────────────────────── */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .card .label {
+      font-size: 0.68rem; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted);
+    }
+    .card .value {
+      font-size: 2rem; font-weight: 700;
+      margin-top: 0.25rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .card .delta {
+      font-size: 0.7rem; color: var(--muted); margin-top: 0.25rem;
+    }
+    .card.accent { border-color: var(--accent); }
+
+    /* ── Charts ──────────────────────────────────────────────── */
+    .charts {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+      gap: 1.5rem;
+    }
+    .chart-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .chart-card h3 {
+      font-size: 0.75rem; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 1rem;
+    }
+    canvas { width: 100% !important; }
+
+    /* ── Error banner ────────────────────────────────────────── */
+    #error-banner {
+      display: none;
+      background: #7f1d1d;
+      color: #fca5a5;
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius);
+      font-size: 0.85rem;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="status-dot" id="dot"></div>
+  <h1>🤖 <span>AGE</span> Metrics</h1>
+  <div class="header-right">
+    <label>
+      API:
+      <input type="text" id="api-base" value="http://localhost:8080" placeholder="http://localhost:8080" />
+    </label>
+    <span>refresh every 30s · last: <span id="last-update">—</span></span>
+  </div>
+</header>
+
+<main>
+  <div id="error-banner"></div>
+
+  <div class="cards">
+    <div class="card accent">
+      <div class="label">Policies Loaded</div>
+      <div class="value" id="c-policies">—</div>
+      <div class="delta" id="d-policies">&nbsp;</div>
+    </div>
+    <div class="card">
+      <div class="label">Violations Found</div>
+      <div class="value" id="c-violations">—</div>
+      <div class="delta" id="d-violations">&nbsp;</div>
+    </div>
+    <div class="card">
+      <div class="label">Capabilities</div>
+      <div class="value" id="c-caps">—</div>
+    </div>
+    <div class="card">
+      <div class="label">Last Exec (ms)</div>
+      <div class="value" id="c-exec">—</div>
+    </div>
+    <div class="card">
+      <div class="label">Uptime</div>
+      <div class="value" id="c-uptime">—</div>
+      <div class="delta">seconds</div>
+    </div>
+    <div class="card">
+      <div class="label">Queue Size</div>
+      <div class="value" id="c-queue">—</div>
+    </div>
+  </div>
+
+  <div class="charts">
+    <div class="chart-card">
+      <h3>Policies Over Time</h3>
+      <canvas id="chart-policies" height="200"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Violations Over Time</h3>
+      <canvas id="chart-violations" height="200"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Last Execution Time (ms)</h3>
+      <canvas id="chart-exec" height="200"></canvas>
+    </div>
+  </div>
+</main>
+
+<script>
+  // ── Config ──────────────────────────────────────────────────
+  const MAX_POINTS = 60;  // keep 60 data points (30 min at 30s interval)
+
+  // ── History buffers ─────────────────────────────────────────
+  const history = {
+    labels:     [],
+    policies:   [],
+    violations: [],
+    execMs:     [],
+  };
+
+  // ── Chart defaults ───────────────────────────────────────────
+  Chart.defaults.color = '#64748b';
+  Chart.defaults.font.family = "Inter, system-ui, sans-serif";
+  Chart.defaults.font.size = 11;
+
+  const CHART_OPTS = {
+    responsive: true,
+    animation: { duration: 400 },
+    plugins: { legend: { display: false }, tooltip: { mode: 'index', intersect: false } },
+    scales: {
+      x: { grid: { color: '#2a2d3e' }, ticks: { maxTicksLimit: 8, maxRotation: 0 } },
+      y: { grid: { color: '#2a2d3e' }, beginAtZero: true },
+    },
+  };
+
+  function makeChart(id, color) {
+    return new Chart(document.getElementById(id).getContext('2d'), {
+      type: 'line',
+      data: {
+        labels: [],
+        datasets: [{
+          data: [],
+          borderColor: color,
+          backgroundColor: color + '22',
+          borderWidth: 2,
+          pointRadius: 2,
+          fill: true,
+          tension: 0.35,
+        }],
+      },
+      options: JSON.parse(JSON.stringify(CHART_OPTS)),
+    });
+  }
+
+  const charts = {
+    policies:   makeChart('chart-policies',   '#6c63ff'),
+    violations: makeChart('chart-violations', '#ef4444'),
+    exec:       makeChart('chart-exec',       '#f59e0b'),
+  };
+
+  function pushPoint(key, value) {
+    if (history[key].length >= MAX_POINTS) history[key].shift();
+    history[key].push(value);
+  }
+
+  function updateChart(chart, key) {
+    chart.data.labels = [...history.labels];
+    chart.data.datasets[0].data = [...history[key]];
+    chart.update('none');
+  }
+
+  // ── Prometheus parser ────────────────────────────────────────
+  function parseMetric(text, name) {
+    const re = new RegExp(`^${name}\\s+(\\S+)`, 'm');
+    const m = text.match(re);
+    return m ? parseFloat(m[1]) : null;
+  }
+
+  // ── Main fetch ───────────────────────────────────────────────
+  async function fetchMetrics() {
+    const base = document.getElementById('api-base').value.replace(/\/$/, '');
+    const dot = document.getElementById('dot');
+    const banner = document.getElementById('error-banner');
+
+    try {
+      const r = await fetch(base + '/metrics');
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const text = await r.text();
+
+      dot.className = 'status-dot live';
+      banner.style.display = 'none';
+
+      const now = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      document.getElementById('last-update').textContent = now;
+
+      // Parse individual metrics
+      const policies   = parseMetric(text, 'age_policies_total') ?? 0;
+      const violations = parseMetric(text, 'age_violations_found_total') ?? 0;
+      const uptime     = parseMetric(text, 'age_engine_uptime_seconds') ?? 0;
+      const execMs     = parseMetric(text, 'age_last_execution_duration_ms') ?? 0;
+      const caps       = parseMetric(text, 'age_capabilities_loaded') ?? 0;
+      const queue      = parseMetric(text, 'age_queue_size') ?? 0;
+
+      // Update stat cards
+      const prev = {
+        policies:   history.policies.at(-1),
+        violations: history.violations.at(-1),
+      };
+
+      document.getElementById('c-policies').textContent   = policies;
+      document.getElementById('c-violations').textContent = violations;
+      document.getElementById('c-caps').textContent       = caps;
+      document.getElementById('c-exec').textContent       = execMs;
+      document.getElementById('c-uptime').textContent     = uptime.toFixed(0);
+      document.getElementById('c-queue').textContent      = queue;
+
+      // Delta indicators
+      if (prev.policies !== undefined) {
+        const d = policies - prev.policies;
+        document.getElementById('d-policies').textContent = d > 0 ? `▲ +${d} since last` : '— no change';
+      }
+      if (prev.violations !== undefined) {
+        const d = violations - prev.violations;
+        document.getElementById('d-violations').textContent = d > 0 ? `▲ +${d} since last` : '— no change';
+      }
+
+      // Push to history
+      if (history.labels.length >= MAX_POINTS) history.labels.shift();
+      history.labels.push(now);
+      pushPoint('policies',   policies);
+      pushPoint('violations', violations);
+      pushPoint('execMs',     execMs);
+
+      updateChart(charts.policies,   'policies');
+      updateChart(charts.violations, 'violations');
+      updateChart(charts.exec,       'execMs');
+
+    } catch (err) {
+      dot.className = 'status-dot error';
+      banner.style.display = 'block';
+      banner.textContent = `⚠ Could not reach AGE metrics endpoint at ${base}/metrics — ${err.message}`;
+    }
+  }
+
+  // ── Kick off ─────────────────────────────────────────────────
+  fetchMetrics();
+  setInterval(fetchMetrics, 30_000);
+
+  // Allow changing API base without page reload
+  document.getElementById('api-base').addEventListener('change', fetchMetrics);
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "sharedbrain-workspace",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "sharp",
+      "unrs-resolver"
+    ],
+    "overrides": {
+      "hono": ">=4.12.2",
+      "glob": ">=10.5.0",
+      "minimatch": ">=9.0.7"
+    }
+  },
+  "scripts": {
+    "install:all": "pnpm install",
+    "clean:nodes": "find . -name 'node_modules' -type d -prune -exec rm -rf '{}' +"
+  }
+}

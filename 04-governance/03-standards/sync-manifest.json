@@ -1,0 +1,9 @@
+{
+  "critical_configs": [
+    "02-heaven/05-fabrication/file-rule.md",
+    "08-infrastructure/02-systems/matrix/semantic-mapping.yaml"
+  ],
+  "state_exports": [
+    "09-output/zeroclaw_physical_state.json"
+  ]
+}

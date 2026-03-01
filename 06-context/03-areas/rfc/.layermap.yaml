@@ -1,0 +1,9 @@
+# Layer Mapping for RFCs
+semantic_layer: "06-context/30-areas/rfc"
+layer: "L2"
+semantic_index:
+  purpose: "Requests for Comments (RFC) and Decision Records"
+  description: "系统所有重大变更的提案与审议记录。包含活跃提案、已归档提案以及提案模板。"
+  status: "ACTIVE"
+  maturity: 95
+  child_dirs: ["active", "archive", "templates"]

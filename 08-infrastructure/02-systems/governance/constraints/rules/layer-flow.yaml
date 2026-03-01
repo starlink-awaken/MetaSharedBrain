@@ -1,0 +1,132 @@
+# 层级流向约束配置
+
+version: "1.0"
+layer: "L2"
+description: "层级流向约束 - 禁止逆流、必经过渡"
+
+rules:
+  # ========== 禁止逆流 (低层级不能指向高层级) ==========
+  # 注意: 这些规则需要边数据中存在 L3->L0 这样的流向才会触发
+  # 当前图谱数据中，逆流存在于L4->L0的边
+
+  - id: "LF001"
+    name: "禁止L3依赖L0"
+    description: "运营层(L3)不能依赖公理层(L0)，只能被推导"
+    enabled: false  # 暂时禁用，当前图谱数据中无L3->L0的边
+    condition:
+      type: "layer_flow"
+      pattern: "L3→L0"
+      direction: "reverse"
+    severity: "critical"
+    action:
+      message: "运营层不能直接依赖公理层 (L3→L0 违规)"
+      block: true
+
+  - id: "LF002"
+    name: "禁止L4依赖L0"
+    description: "执行层(L4)不能依赖公理层(L0)"
+    enabled: false  # 暂时禁用，改用LF002b
+    condition:
+      type: "layer_flow"
+      pattern: "L4→L0"
+      direction: "reverse"
+    severity: "critical"
+    action:
+      message: "执行层不能直接依赖公理层 (L4→L0 违规)"
+      block: true
+
+  - id: "LF002b"
+    name: "禁止L4依赖L0(L-1/L-2)"
+    description: "执行层(L4)不能依赖高层级"
+    enabled: true
+    condition:
+      type: "layer_flow"
+      pattern: "L4→L-1"
+      direction: "reverse"
+    severity: "critical"
+    action:
+      message: "执行层不能直接依赖哲学层 (L4→L-1 违规)"
+      block: true
+    exemptions:
+      # METAX.md 作为系统推理框架，引用哲学层是合理的
+      - source: "METAX.md"
+      # Feedback 和 Reports 引用哲学层是合理的分析行为
+      - source_pattern: "07-memory/01-feedback/*"
+      - source_pattern: "09-output/01-09-output/01-reports/*"
+
+  - id: "LF002c"
+    name: "禁止L4依赖L-2"
+    description: "执行层(L4)不能依赖起源层(L-2)"
+    enabled: true
+    condition:
+      type: "layer_flow"
+      pattern: "L4→L-2"
+      direction: "reverse"
+    severity: "critical"
+    action:
+      message: "执行层不能直接依赖起源层 (L4→L-2 违规)"
+      block: true
+    exemptions:
+      # Feedback 和 Reports 引用起源层是合理的分析行为
+      - source_pattern: "07-memory/01-feedback/*"
+      - source_pattern: "09-output/01-09-output/01-reports/*"
+
+  - id: "LF003"
+    name: "禁止L3依赖L-1"
+    description: "运营层(L3)不能依赖哲学层(L-1)"
+    enabled: false  # 暂时禁用，哲学层可以衍生到运营层
+    condition:
+      type: "layer_flow"
+      pattern: "L3→L-1"
+      direction: "reverse"
+    severity: "critical"
+    action:
+      message: "运营层不能直接依赖哲学层"
+
+  # ========== 禁止跳层 (禁止跨越2层以上) ==========
+  - id: "LF010"
+    name: "禁止L0直接跳到L4"
+    description: "公理层(L0)不能直接指向执行层(L4)，必须经过L1-L3中间层"
+    enabled: false  # 暂时禁用，SOUL.md作为系统入口是正常的
+    condition:
+      type: "layer_jump"
+      pattern: "L0→L4"
+      max_gap: 3  # L0 到 L4 跨越 L1,L2,L3 三层
+    severity: "high"
+    action:
+      message: "禁止公理层直接跳到执行层 (L0→L4)，需要中间层过渡"
+      suggestion: "请通过 L1→L2→L3 进行渐进"
+
+  - id: "LF011"
+    name: "禁止L-1直接跳到L3"
+    description: "哲学层(L-1)不能直接指向运营层(L3)"
+    enabled: true
+    condition:
+      type: "layer_jump"
+      pattern: "L-1→L3"
+      max_gap: 2  # L-1 到 L3 跨越 L0,L1,L2 三层(超过2)
+    severity: "high"
+    action:
+      message: "禁止哲学层直接跳到运营层 (L-1→L3)"
+
+  # ========== 允许的正常流向 ==========
+  # SOUL.md 作为系统入口，引用各层文档是正常的
+  # L0 → L1/L2 是正常的推导方向
+  # L-1 → L0 是正常的衍生方向
+
+  # ========== 推导方向检查 (可选) ==========
+  - id: "LF030"
+    name: "推导必须从高层级到低层级"
+    description: "推导(⊢)关系应该是从高层级到低层级"
+    enabled: false  # 可选，暂时禁用
+    condition:
+      type: "derivation"
+      expression: "derives"
+    severity: "medium"
+    action:
+      message: "推导方向应该是: 高层级 → 低层级"
+
+# 层级顺序: L-2 → L-1 → L0 → L1 → L2 → L3 → L4
+# 正常推导: L-1 → L0 → L1 → L2 → L3 → L4
+# 禁止逆流: L3/L4 → L0/L-1/L-2
+# 禁止跳层: L0 → L4, L-1 → L3

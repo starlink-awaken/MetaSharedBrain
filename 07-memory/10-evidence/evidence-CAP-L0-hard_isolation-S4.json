@@ -1,0 +1,25 @@
+{
+  "gate_id": "G0-S4-ISOLATION-001",
+  "gate_level": "G0",
+  "intent_id": "INT-20260221-001",
+  "capability_id": "CAP-L0-hard_isolation-S4",
+  "collector": "verify_hard_isolation.py",
+  "collected_at": 1771669689.655879,
+  "evidence_items": [
+    {
+      "source": "auto",
+      "owner": "@Governor",
+      "type": "test_coverage",
+      "value": 1.0,
+      "detail": "6/6 scenarios passed (v2.0 Full Vector Interception)",
+      "timestamp": "2026-02-21T10:28:09.655727+00:00"
+    },
+    {
+      "source": "auto",
+      "owner": "@Governor",
+      "type": "constitutional_alignment",
+      "value": 1.0,
+      "detail": "Verified against .layermap.yaml v4.0.0"
+    }
+  ]
+}

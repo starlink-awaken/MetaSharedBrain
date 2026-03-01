@@ -1,0 +1,27 @@
+id: meta-rules
+name: L0 Meta-Rules
+layer: L0
+status: ACTIVE
+enforcement: MANDATORY
+description: "L0 层级文件不可修改 (SEALED by @Prime)"
+rules:
+  - id: l0-sealed
+    description: "Files in 02-heaven/ cannot be modified without INT-0 authorization"
+    path_pattern: "^02-heaven/.*"
+    severity: critical
+  - id: rule-r-context
+    description: "Resource Conservation: context_load > 90% must trigger Compact"
+    condition:
+      type: "metric_threshold"
+      metric: "context_load"
+      threshold: 0.90
+    severity: critical
+  - id: rule-i-priority
+    description: "Interrupt Priority: All interrupts must be in {INT0..INT3}"
+    condition:
+      type: "pattern"
+      pattern: "^INT[0-3]$"
+    severity: high
+  - id: graceful-degradation
+    description: "Graceful Degradation: System must not crash on RC3"
+    severity: critical

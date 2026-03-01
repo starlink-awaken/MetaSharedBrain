@@ -1,0 +1,830 @@
+{
+  "07-memory/05-knowledge/governance-models-for-multi-level-organizations--20260217.md": {
+    "mtime": 1771566430.287758,
+    "hash": "9712c768567ee038f3319e49fcd15e75b8415b1a00c7e4a6792c36a3af828fa9"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-124909.md": {
+    "mtime": 1771566430.288378,
+    "hash": "b63ee0c73910033efdb7d6b45d44113697c0d83feb70ad27f5de6307cd7c440e"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123833.md": {
+    "mtime": 1771566430.28892,
+    "hash": "433ffda3d6243ef1fb4586c71c7e16f9d58d398b41355ecf5599bceb998e8d30"
+  },
+  "07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123505.md": {
+    "mtime": 1771566430.289449,
+    "hash": "a84a98232b87f9b30889795dec35dc8a10d571e2456689a7822889af9f978248"
+  },
+  "07-memory/05-knowledge/personal/role-capabilities-report.md": {
+    "mtime": 1771566430.290018,
+    "hash": "66c8338393a267782a6d25cd5c7e4fae3f077ab1d5b98ce675f19bffd4e46276"
+  },
+  "07-memory/05-knowledge/personal/prime-capabilities-report.md": {
+    "mtime": 1771566430.2905717,
+    "hash": "cb36fa8c29b28151f55caa524582f2daeaa8513a42e05551ac10b25426efe83f"
+  },
+  "07-memory/05-knowledge/archive/research-help-20260211-132355.md": {
+    "mtime": 1771566430.2910388,
+    "hash": "0c6ebf4b9d4150ca315acfe5f7ef3b97fa8978b01308d92d1011bf31a760f8a8"
+  },
+  "07-memory/05-knowledge/archive/research-help-20260211-230129.md": {
+    "mtime": 1771566430.2914758,
+    "hash": "fbf9311c4045b40a9fed1bddd8c3d83bf5360bf96fbcdeda8ffa12ddaa49235c"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-https-example-com.md": {
+    "mtime": 1771566430.2921512,
+    "hash": "746ce0db137cae1256f28429b433d3e520edba5dad9f00855987fc1828a1cf2f"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-path-to-doc-pdf.md": {
+    "mtime": 1771566430.2928061,
+    "hash": "4e6bb53a93bd34d258348f2daa049fca5bbd892bf20fc41daf759627e77f4154"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162445-https-example-com.md": {
+    "mtime": 1771566430.2934272,
+    "hash": "237f27a6f9eba0f6d337d7575377cce8e5e1e9c0a42f0a983416331b213405a0"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-162539-path-to-doc-pdf.md": {
+    "mtime": 1771566430.294009,
+    "hash": "96546ccdac8c7b9f3df31c37695ae33feb1053ed7523de469ae26678b45c507f"
+  },
+  "07-memory/05-knowledge/sensor_data/knowledge-20260216-165523-what-is-the-secret-code.md": {
+    "mtime": 1771566430.2946262,
+    "hash": "ce15b2de0e0aa6a684ab8fa38365ad55aac77ac7b2c57ad39208ea011d63e980"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123505.md": {
+    "mtime": 1771566430.2952538,
+    "hash": "1364630e42113830f7293ac1c64c2db77744969d2e028ae6a54cd88ec51b5626"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123833.md": {
+    "mtime": 1771566430.2958004,
+    "hash": "82106799a589e0349c77603518ce3217aa4f912def4c415c09e2d73f622ab59b"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-124909.md": {
+    "mtime": 1771566430.2963367,
+    "hash": "d2582d1d7650bc7400de1c2c1e10476bca081b092fcfa12fcb50824339d8419e"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123505.md": {
+    "mtime": 1771566430.296865,
+    "hash": "bff245714cac38f65514b12f38cc154336bfb5b2350743bcc71a43e30d50d572"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123833.md": {
+    "mtime": 1771566430.2973855,
+    "hash": "3bef0c9ae24e88bff5004c9047cc8e53caa610aa5a7457ef6298b09449e440aa"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-124909.md": {
+    "mtime": 1771566430.2979043,
+    "hash": "bccc75e3f7c22f33ce497bec0f5252d244a3c87e8faef3c69bcd47f6846d71df"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123833.md": {
+    "mtime": 1771566430.2984478,
+    "hash": "f64e9932b49feaad498bf1d1772818cc6c93e21edb4313edebf5c01f962ad170"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123833.md": {
+    "mtime": 1771566430.2989886,
+    "hash": "2925b93a6c3c3e2dd1446e4e9f50ed15091d108d2d974042ed0b85f267983915"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-124909.md": {
+    "mtime": 1771566430.2995155,
+    "hash": "31330466d2b9daae05c12837fdb3532c6e082fc1e6f6df13de8a90f1e460475a"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3000412,
+    "hash": "d55d6f3f25742b680ada7f944c9b131b1064ed8242dfe3be3fc4551f56dc90dd"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3005676,
+    "hash": "f066e10cb69ca8bbd2c84c47a8b4755fb2e02bafad09e06582cfe43a4a7b285c"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3010933,
+    "hash": "f702739304e4e29598e3c2b2629931137f1603cef372c0b07e16ad8f45c1017a"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3016124,
+    "hash": "dcef5b5d001a11c4e8f05b71b7bfbaac505c0985b9800d687a1179ab67a1f66b"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123505.md": {
+    "mtime": 1771566430.3021522,
+    "hash": "56bf99f778749e9e726a5cbca004bdceb57232bde28b31f6b19c060d6bfed50b"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3026934,
+    "hash": "2d713438f99db873e6a6d19fb580bc98941b5a52d29d42b5ec86837c3ca9b6c1"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123505.md": {
+    "mtime": 1771566430.303222,
+    "hash": "0d809dcb72db2ca58f37556cce10d5ba6383ee6cec85906cff7fa99b1d7c9a71"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3037524,
+    "hash": "7921352ce09403ccc38b581a41d0de3d07dee9d27ae61c3e9d4aefebe8d9f2ff"
+  },
+  "07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3043094,
+    "hash": "7a3916bf572a0f40768a0ce5433cb72537f08ce02c2d55fa01c3dbc07a1cb3c8"
+  },
+  "07-memory/05-knowledge/world/20260216-total-unification-strategy.md": {
+    "mtime": 1771566430.3052065,
+    "hash": "d766a811c43e7d40fde85d5999ab4cbc35864418ddd9c369e6cc3eca1acdcc86"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-gh-3-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.305756,
+    "hash": "c427670090d4142ea95f1095892120d46a2b19e3b219a86997c2729300d62347"
+  },
+  "07-memory/05-knowledge/world/startup-solo-evolution-logic-20260211.md": {
+    "mtime": 1771566430.3062067,
+    "hash": "177f8a65a76230e6b6560776771065741363a70e31659a57abed5b70e39d6d16"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-hc-1-delivery-worker-antigravity.md": {
+    "mtime": 1771566329.7611957,
+    "hash": "fd4615432c9c0e94f34d4d1e067ce255e21cc247bdf3e054ca2321198a34ea77"
+  },
+  "07-memory/05-knowledge/world/ai-framework-trends-20260216.md": {
+    "mtime": 1771566430.3149197,
+    "hash": "d01b108028e92a4fe56bd38f9d46960c86921589cd37b7bbcf54fc1d7acd784d"
+  },
+  "07-memory/05-knowledge/world/untitled-memory.md": {
+    "mtime": 1771566430.3155134,
+    "hash": "a2fe0282c358af5f38b9eac9c3831378a444eba706afe04e044cf4a362f31b8d"
+  },
+  "07-memory/05-knowledge/world/ai-infrastructure-survey.md": {
+    "mtime": 1771566430.316286,
+    "hash": "46ac38b2102aac1fcf8ce5eb775c21224b7048ba22c472c7e4eb1374ed8af807"
+  },
+  "07-memory/05-knowledge/world/20260216-external-articles-analysis.md": {
+    "mtime": 1771566430.3169382,
+    "hash": "a51b0ef85b896922b16c0d3339f6f8ec3975e140f4b09d9f901a5f065068ed70"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-nl-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.317467,
+    "hash": "fac6023b57ef2ba55bec7c6fb8a9c84445ff78f5fa004ecf0e83b309155c068c"
+  },
+  "07-memory/05-knowledge/world/multi-agent-compatibility-report.md": {
+    "mtime": 1771566430.317987,
+    "hash": "efe49e2df73dba15131a6924dc5cb4539ecf75754778350e2008da3ae34f044c"
+  },
+  "07-memory/05-knowledge/world/external-analysis-ai4se-20260216.md": {
+    "mtime": 1771489628.0,
+    "hash": "af6d5d795d8339a2fc2b7dfed7f2f14dacdcb0f05b879ffbe727f52673e65451"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-pa-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3189902,
+    "hash": "12c40035ba295796632fa69c3d116c09270d6a3d3a5a90c2fd619f4c3b8375e9"
+  },
+  "07-memory/05-knowledge/world/ai-agent-design-patterns-20260216.md": {
+    "mtime": 1771566430.3194547,
+    "hash": "6af8adc7beb851e84321198d787fae47ac5261f3a7086fb613ca924255d9aa2f"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-20260216.md": {
+    "mtime": 1771566430.3199368,
+    "hash": "893331b02e8102ea802dbf7127564397c71361e92ada3db168078661fcca3db9"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-si-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3204377,
+    "hash": "d6c1a899e60a5ffb89fdf1bae85c94ff39518b4f4077383dbb9ad72fdaf4e75d"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-hc-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.320948,
+    "hash": "27c86b1ca80c7f1c27f419a199aa68c230e164f434251f0b79f0df716b5e35f8"
+  },
+  "07-memory/05-knowledge/world/sharedbrain-knowledge-system.md": {
+    "mtime": 1771566430.3214307,
+    "hash": "a27a2a80aeda656b6fcdd0d4ed54e677f2aa60debe53695b7b352ba2dc47ed3c"
+  },
+  "07-memory/05-knowledge/world/llm-platforms-research-20260216.md": {
+    "mtime": 1771566430.3218985,
+    "hash": "3fd32c3e1c3d1c6a228a6340aba3c620350693a32d5667e74857cba82e1773e4"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-ar-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.32244,
+    "hash": "14301eb8e29482cc345506c9dd4da110719c7890b605d10a4f7a045893dc81c4"
+  },
+  "07-memory/05-knowledge/world/knowledge-from-mn-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3229458,
+    "hash": "e1e7e68d598c34efe54b423675806689a9775fefd42b22593159991d5d5ce4d2"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3251092,
+    "hash": "77dbf1a7780f14a681dea9eb502b3146fe988a6978327d4259b923902efb79a5"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3256302,
+    "hash": "6778d6aa02c64499f946e5d31ec140a519e9200f8c7455a0eb2378880973eaa4"
+  },
+  "07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3261623,
+    "hash": "9a6171259b1acd755ab8868f1100e95789d5e5b5c4f57c7d2951925e24644007"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123505.md": {
+    "mtime": 1771566430.326719,
+    "hash": "50d007cf8eb2040624d5790f2ccf3ca1a22c2cd732db94f6d79c280a4f74bdb6"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123505.md": {
+    "mtime": 1771566430.3273504,
+    "hash": "f38d7b60cfdf2536378a6f94df96905fe18a15fcd70378721b64d82ae3325d7c"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-124909.md": {
+    "mtime": 1771566430.3278663,
+    "hash": "4ad451b7c25e8874e8f019ceb63325c076b4e9e2db4ee715f48f1cb35bb462b8"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123833.md": {
+    "mtime": 1771566430.328377,
+    "hash": "bf2f0babb6ad5a07d4783127febb97de4af84ee4f55bf7586ef75e520b6a32a7"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3289082,
+    "hash": "5e1525a54c528025d184207307daf48ce71685b10c46fdc9f2a0f9bc5cb42430"
+  },
+  "07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3294334,
+    "hash": "63b543e2004cbb3c5b58a0de18607f4f956db52f81a0b3f9b580d861622d3096"
+  },
+  "07-memory/05-knowledge/governance/p0-governance-remediation-plan-20260216.md": {
+    "mtime": 1771566430.3300178,
+    "hash": "0c9e6d6d01bc8855701ec08698c8be8b97c63397d85296b800075dd122fd47d6"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-rfc-governance-sync-20260215-review.md": {
+    "mtime": 1771566430.330503,
+    "hash": "245a67108683ceb78383540f713204f7b1110af7b940cdfcd40d6d515733ad88"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cx-7-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.331008,
+    "hash": "dd04590325f6ee1f2082ff49da58de27554624315737a2428d55d793535d7dbe"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-governance-remediation-phase0-completion-20260216.md": {
+    "mtime": 1771566329.783099,
+    "hash": "8d8ab979c660d4792fdb7d97fbf62cd10ed3cdd99fc201e8e58d2500ad9864b8"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-session-delivery-worker-antigravity.md": {
+    "mtime": 1771566329.78374,
+    "hash": "d31249c979edae9ee1baea74fa78d0504b5b49e204bbc341889a43230c75c531"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-restoration-worker-antigravity-20260215.md": {
+    "mtime": 1771566430.3322873,
+    "hash": "d0696331f23f65c466be96e3438a2bb87332aad6daac9c02476402d4d4380b91"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-feedback-copilot-role-runtime-delivery-20260214.md": {
+    "mtime": 1771566430.3328285,
+    "hash": "24b227beee8956a2f83bb92f01053ba2aabd67c741609ae45191b371358a1748"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-0-b-0-worker-claude-keeper-delivery.md": {
+    "mtime": 1771566430.3331757,
+    "hash": "f1ff85d44a7d4379104e199cc3e6ad8948cfd25868f8631e07c338aefa1c361b"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-v0-validation-worker-copilot-delivery-20260213.md": {
+    "mtime": 1771566430.333509,
+    "hash": "c676d1d514328503ff0ad521c42da3d64202114dd1854807da58d2bd4196d623"
+  },
+  "07-memory/05-knowledge/governance/20260216-rfc-executive-summary.md": {
+    "mtime": 1771566430.3339915,
+    "hash": "8ecd6fe92b198f30e1a72ab64c09b7a2e3b6e939f405215469d42641b658810a"
+  },
+  "07-memory/05-knowledge/governance/governance-context-audit-20260216.md": {
+    "mtime": 1771489628.0,
+    "hash": "70fc2c15a1eed7ccea7a53005b3d1605cf34d34486aa11f2f5aa903a1ced09bc"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-rfc-theory-20260215-01-review.md": {
+    "mtime": 1771566430.3349943,
+    "hash": "1ae7bebfb83ebf11f9d7addad69ffca8a91b3604874b399c00984552113e1d3b"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cx-9-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3355265,
+    "hash": "6544f8ad7fbbfc6ba6c281bee9ffcb4f4e3f47b6a3bbe5fd62778d6644ba14b4"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-research-phase-2-autopoietic-ai-delivery.md": {
+    "mtime": 1771566329.788947,
+    "hash": "361b36c2b00d96e0902b8dac770cd605e814039f1627b60f2e8829623cc331a1"
+  },
+  "07-memory/05-knowledge/governance/retro-issue-resolution-status.md": {
+    "mtime": 1771566430.3364289,
+    "hash": "96ca304118b5c8176ec84b148380c36e85f7c4d082108b6d285dcad03debbf09"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-cap-review-20260212-worker-claude.md": {
+    "mtime": 1771566430.3369436,
+    "hash": "edd0ba98fa5ec68793523baa59f6e2467f8020b89bec45a1f92f9c9bb230a97d"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-assessment-trinity-os-implementation-20260215.md": {
+    "mtime": 1771566430.3374572,
+    "hash": "9f236fe3da38b393697fa2999cf1b9dd014027978349c2542000eaa9f6f28476"
+  },
+  "07-memory/05-knowledge/governance/knowledge-from-20260216-compile-comprehensive-analysis-report-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3379703,
+    "hash": "f2ab6c08bdacfd9852de322df5171c8ace3f39d97a5682ff711b7cf7fc552cf3"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-coverage-analysis.md": {
+    "mtime": 1771566430.3385756,
+    "hash": "5be61b3c6885984ec591d4492a2b9e128631d0ff70457efec4ade662b7640477"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-1-r-2-worker-claude-review-20260213.md": {
+    "mtime": 1771566430.3389091,
+    "hash": "9b078555049affda69e087995479d6e7581e54cdf9dae92d21233a1b1b495aca"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-b-0-worker-claude-delivery.md": {
+    "mtime": 1771566430.339264,
+    "hash": "ee45a443467212b6368eb8ad3dc31841b522b3bac4f6b973fedc4a39f8a777de"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r1-worker-kiro-review.md": {
+    "mtime": 1771566430.3395884,
+    "hash": "ee3eefc25457a458b5862029319346c8b59dcd814e1ae6d3264e6069ae78521d"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-trae-report-gov-exec-20260214.md": {
+    "mtime": 1771566430.3400939,
+    "hash": "0c5119acf00634af3fa8546adf0c60df4d303d42afdfc04a49bf79b4966a588b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3406522,
+    "hash": "3c2a2b0cf47bd9b94c07f34f4f616c011c3590a4fe6de85b5ce609ce7eb4bbe4"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-upgrade-20260214.md": {
+    "mtime": 1771566430.3411603,
+    "hash": "f78788f7485c2d288b9996e5efca218f11f42144bbaba43628411f3a3ee21eb7"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-8-worker-open-code-delivery.md": {
+    "mtime": 1771566430.3414903,
+    "hash": "4724e35a28ce4283c3d8155f0c4dd6afc9a91b87cb94fa8c230db241fd8b1dd7"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3420334,
+    "hash": "eac4553907cd44b9f7fc3bac42ecb5dc980112213871d279e82bcafd53c5449a"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-retest-20260213.md": {
+    "mtime": 1771566430.3425229,
+    "hash": "90826667fa2cbdd6a7910daa4f838e06e61f7711d40965c1753ca32f350de852"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-retrospective-20260214.md": {
+    "mtime": 1771566430.3430161,
+    "hash": "483b4a786ca13fb9d84ea85a13cf4cd942f4d7f4e97fb4eb0e5e35f7428cfb2b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-digital-life-simulation-delivery.md": {
+    "mtime": 1771566430.3435209,
+    "hash": "38c35497ae1014dcab32e6cbf6f228980f3f07c8ae7498560480a0b49d4d6dfc"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3440378,
+    "hash": "fa6b4fc828eaeb73e6b09f64c44a039ca6bd9571f1768d1c25602cc062c7fd1f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-20260216.md": {
+    "mtime": 1771566329.8011065,
+    "hash": "465fa1b321819a8a1111e47e37a7a0f7437261165aff53fbb33065234bd92660"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-v2-worker-vs-code-delivery.md": {
+    "mtime": 1771566430.3449433,
+    "hash": "b83ff4cfd8951a0a0916cedf3b5351836463414bc972e4037d3860020fef0c12"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p3-complete-20260216.md": {
+    "mtime": 1771566329.8024988,
+    "hash": "b33b1643e6e31d9496d04d6b1de7a2fbbd8d48cc6798ba64eab0caf9c7fbe1fe"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-daa-worker-claude-review-20260213.md": {
+    "mtime": 1771566430.3456616,
+    "hash": "507ab694e215607290b755937c61dc2411a58a2a225e31e3be0000698063ae82"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-4-agent-integration-design-20260214.md": {
+    "mtime": 1771566430.3461988,
+    "hash": "e7e16865e924904771f6af1ae50b6ff1f85e7a37a7cdb0cc23c5ada1fc34b4b1"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-si-7-1-20260213.md": {
+    "mtime": 1771566430.3467605,
+    "hash": "76ced038e539e1e77d9aac9c1d767891f87d8d248b99675b049c6feb3cb16292"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-1-raci-matrix-20260214.md": {
+    "mtime": 1771566430.3472648,
+    "hash": "ea7f480f617321da35349b88a19cc281f2f7f9cde99b04590ba14e7124167bed"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-g7-hive-rfc-check-worker-codex-20260215.md": {
+    "mtime": 1771566430.3476593,
+    "hash": "78798fe3271d146c8249203f8308d3f0fd63e8f25e0adc46f44bd9709ead7681"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-sg-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.348155,
+    "hash": "ed160db36e2f0a715f4dee976227e45311b9d9b8fa6aff939e481adaaba17d38"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-pm-framework-worker-claude-review-20260214.md": {
+    "mtime": 1771566430.3484812,
+    "hash": "a8851fad1ed1cfe78fd6b6e2eaba17d37e1ba8a0ffa7d99463c298d95d0fc26b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-task-0-a-8-obo-codex-20260213.md": {
+    "mtime": 1771566430.3489733,
+    "hash": "4b9beba09b7452f9439a5176c93c1149376e1f3e4a8dc2844fe642607028d657"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-m5-m6-m7-acceptance-worker-claude-20260214.md": {
+    "mtime": 1771566430.3492975,
+    "hash": "bccc02ab220098b772e48c080f06f1108eff3b8c441b86616d9e008415f0503f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-2-opa-rego-policy-engine-20260214.md": {
+    "mtime": 1771566430.349784,
+    "hash": "da597b9302633f7d9b96be066afe7acff375708d8a10f5c742907d9fa691d738"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-4-worker-kiro-delivery.md": {
+    "mtime": 1771566430.3501322,
+    "hash": "a7a1f141fef95fc5d09cc774751ff7a2ce23a02027ad7abfe88a87a20df70e09"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3506587,
+    "hash": "82f8326062b66fe3d2396d90fa9b46298d92fc684a72326f814c97381050624e"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retrospective-trinity-kernel-phase-0-c-20260215.md": {
+    "mtime": 1771566430.3511431,
+    "hash": "441c5d42c71d81c351afcb6c8d5d6958965186d35bf6d8ef112689c0ba55a0f2"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-b-4-protocol-review-worker-claude.md": {
+    "mtime": 1771566430.351538,
+    "hash": "f73dc7b6fc6cfa6153910c1fbf91248068a5bc1555efca9def0b39f67ef48f1f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc4-integration-test-20260213.md": {
+    "mtime": 1771566430.3520286,
+    "hash": "5735f2ee11369f8bde9e634d0a56501c62f412477189ed2933544cc30521534a"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-agents.md": {
+    "mtime": 1771566430.3525233,
+    "hash": "bb54a1e3fb852a903c61393b63344299c222dd7694258494ad314b185fbfc6ba"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3530436,
+    "hash": "f3697433dcf81fd41e6c922917c0cdad36fc50a314374b051db02b17879296b6"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-bulletin-optimization-worker-kiro-evaluation.md": {
+    "mtime": 1771566430.3535767,
+    "hash": "16ef916b047af3c5a449f3cec7016e40646b058704135b0963beabc67523d89d"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-003-delivery-20260214.md": {
+    "mtime": 1771566430.3540745,
+    "hash": "ea7a7b471e55db4c977f682c56372abc5a373f8609bb96176303966d280bdb7d"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-code-review-scripts-20260216.md": {
+    "mtime": 1771566329.8135922,
+    "hash": "76f7dd62cf5b0e929532f2556c3c18674cd96e1797e7d71351c9d586d49a089f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-6-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3549013,
+    "hash": "0f0141d19563c17f5bf8eb99f3175fd9661c2731abc0b9cdc037a77a2211baa9"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-phase0-b-closure-worker-claude-20260214.md": {
+    "mtime": 1771566430.3552232,
+    "hash": "d36c620002ec6381b6e1d78581431da25cbc497a3bec7a20bfaf6c92cc25cb1f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-phase0-b-integration-review-worker-claude-20260214.md": {
+    "mtime": 1771566430.3555455,
+    "hash": "f7dee00540dfff79ba42fead3d9e9a2be783532d2e843c54277d8b4e68697cce"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-epoch-1-review-worker-antigravity.md": {
+    "mtime": 1771566430.3560393,
+    "hash": "aea6e1df65f2f7fd11ecd6ba895f40755bf576a1f9049fc8ddc8669a51d1f744"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-p0-optimization-complete-20260216.md": {
+    "mtime": 1771566329.8162901,
+    "hash": "421bec9d22dd40bdece797b99ecf8fbd91f5864c650d4d10ee2d0dbc2b801475"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-7-worker-qwen-delivery.md": {
+    "mtime": 1771566430.3567615,
+    "hash": "9ac8c9167c1f31259c7491f1c9d753659938d0d3f1f987104bf270dd32b95c58"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-trae-cn-phase0-a-retro.md": {
+    "mtime": 1771566430.357273,
+    "hash": "c94149dd0e6269628c8752f6021c462af298e776070d362cca5424763d364bc8"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-claude-phase0-a-retro.md": {
+    "mtime": 1771566430.3576093,
+    "hash": "67b594f9ae395b4b27a09367168c47ffa6406d139c656f2ba478324f815cd00a"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-summary-p0-p3-20260216.md": {
+    "mtime": 1771566329.8183541,
+    "hash": "d8303eddc844d66b0f25bbd19ca592eb71e9e8019c11b56b7776c7cb2a158888"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-da-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3585312,
+    "hash": "991ce623415104d649686b7850b606a9bf2695ce5d4055e1486ae3a73931207a"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rp-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3590443,
+    "hash": "da3ccd14e0dc195defccc8b0e5f3514e096ec9b1d0a058af050b807ff37a4c81"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-0-a-7-obo-claude-20260213.md": {
+    "mtime": 1771566430.3595576,
+    "hash": "2abe07a47502fe2ad6070ab4bfd079e709524649c30005190983ff795a591362"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p2-complete-20260216.md": {
+    "mtime": 1771566329.8207633,
+    "hash": "f67462cb19d396ddfa5b73ebce6bcf42eb58f4bdd5a58833a8e54875403e2744"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-5-event-sourcing-20260214.md": {
+    "mtime": 1771566430.3604443,
+    "hash": "300436c5f0df94940669e684a1337edb07de91ff2d8ad683c15f5509d00d463f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-tds-worker-antigravity-review-20260214.md": {
+    "mtime": 1771566430.3608377,
+    "hash": "70fa79e5cfb4dc28c6eb9e4db5d5cea0b36e5f0c91c8107fe5850e5df0f1e90c"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-p0-p1-complete-20260216.md": {
+    "mtime": 1771566329.8224528,
+    "hash": "34b4638c2a386d49ff8a158580879d5f6bc158b97ba88021d38293020081b7f5"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l-1-philosophy-upgrade-20260214.md": {
+    "mtime": 1771566430.3617344,
+    "hash": "75df22ffd07f397ee9d8e19ad9947d5a4125afb4c01defc3dd8021e6d73a301c"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-4-qw-5-qw-6-worker-qwen-delivery.md": {
+    "mtime": 1771566430.3620598,
+    "hash": "007b6f878a0fad4090049c99e401b982778e7b54712570c9a487676aa4b1c1b2"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-antigravity-pccp-implementation-20260215.md": {
+    "mtime": 1771566430.3625553,
+    "hash": "540d880d96861d1e655944d7fe7c82c84eb366717432b0bcf3e3d00eec86962b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-m8-worker-vs-code-delivery-20260214.md": {
+    "mtime": 1771566430.3630567,
+    "hash": "68e69067233608375e2d3947cfa887523530eae55b1b0b36721f6ca8a913869d"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-architecture-analysis-20260216.md": {
+    "mtime": 1771566329.825356,
+    "hash": "d98da456aa87e181d7cf31c0447a3a3170dd8b43f4cc66ba62b302947ddd18e7"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-v2-worker-kiro-acceptance.md": {
+    "mtime": 1771566430.3637764,
+    "hash": "8f16d5dbda9aeeba0a5e6d89cfdf9cb2645ab1dd4b1123e2277afe8128d43c61"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-k-1-worker-kiro-delivery.md": {
+    "mtime": 1771566430.3640976,
+    "hash": "664a134b6f7273de13630c63f4f3a0a68ce6ee136561392c2f85441dc48ae587"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-mm-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3646007,
+    "hash": "a159e18c0bb3ed15f9a4d645ae58249ebb89f5e894017143a05d860eaaaff4ab"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-gh-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.365091,
+    "hash": "e0bb839c170a90c8210424d4a86f13341d434cae108e4e518f9cd5436a54b6d8"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-opencode-20260215.md": {
+    "mtime": 1771566430.3656118,
+    "hash": "46cdb69f9897c3110b22c2820e4dd2ae1be7f61e6e2a16ba2070aaf54a24857f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-m7-3-consistency-mapping-20260214.md": {
+    "mtime": 1771566430.366113,
+    "hash": "c844f8cf95aa890ade63909a3084c7652dd8b9ba22b23b02ce8d19c280761cda"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-vs-code-phase0-a-retro.md": {
+    "mtime": 1771566430.3666074,
+    "hash": "dfb858d54f0cc1476e3cdc92fb796e2365ad7d84de7b948c14ef8a387e2b2d1e"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-dg-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3670971,
+    "hash": "a2280d08465f6d67415853b8e61f6b1f22a7a2d6c61f8d55dda3f395cdbc2ca6"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-claude-20260215.md": {
+    "mtime": 1771566430.367592,
+    "hash": "f1816e08a3f153340139df51c172a3323ca733843c7d954f3c4bdf5c51f8654e"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-open-code-synapse-v1-delivery-20260212.md": {
+    "mtime": 1771566430.36808,
+    "hash": "46ee0ea230e52ab51a217eb2b307f847c63142d2277b813136e384c73c7fa360"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-sprint-worker-vs-code-delivery-20260213.md": {
+    "mtime": 1771566430.368595,
+    "hash": "cd4847944ff504d12bf2bcf6d7cd082639df097159e7af9953bbe4fea2aada4b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-retro-phase1-final-worker-glm-20260215.md": {
+    "mtime": 1771566430.3690953,
+    "hash": "421cb12dcee79f2c4411f7cd213b18292503bd2d7a8c3ddee94ebb3f94c90972"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-placement-review.md": {
+    "mtime": 1771566430.3695865,
+    "hash": "361441dfe0fa90a735bd94781e5c2cd9becfe281f4f5a4185ef90605cb3490b5"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3701186,
+    "hash": "23fa83f97c38b1f8a5b09d5eb7cb8b121a9c9ca4f8d2e675d46f7475ba830aef"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-nf-1-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3706322,
+    "hash": "f1d97c852e6cb0fb90ce8fe43370e5e126f042a1a0652d76d363b19b8ff3641b"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-claude-011-acceptance-worker-kiro-20260214.md": {
+    "mtime": 1771566430.370959,
+    "hash": "4e792705ef0f0e936a0fbc3a685b6312f65c5bf54aabb3f003dc3f164dfbc09f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-daa-rfc-20260213.md": {
+    "mtime": 1771566430.371351,
+    "hash": "d2c549abdf9a80a28ddcd78b171af071a4788e1944e9bf1b8c2491cebebd794f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-kiro-task-v1-obo-open-code-20260213.md": {
+    "mtime": 1771566430.3718574,
+    "hash": "9ac69528443c3e1d1d912e55adb9272b5ca23bed5a68ccb5b8900f7435d1adcf"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-124909.md": {
+    "mtime": 1771566430.3723872,
+    "hash": "165768a68b69ca084c748dac6f13fbdf0dd4d035e3d4aa0ca618d40cce630792"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc2-standards-verification-20260213.md": {
+    "mtime": 1771566430.3728867,
+    "hash": "efe45fca07c35878718f70c5f0949a7c334fd665c1cc074d58f250082ef0c606"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-2-worker-open-code-delivery.md": {
+    "mtime": 1771566430.3732104,
+    "hash": "57ffb51aee764c31b0347bbdff0d07660e50e7a818267d5bfb718b0dc8665fc5"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-protocol-abc-audit-20260213.md": {
+    "mtime": 1771566430.373609,
+    "hash": "fbee0dd725773bc1afeafaf1b0d384fa3d57ad7b64e20d73e74c18e8c31936c2"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-feedback-claude-report-gov-review-20260214.md": {
+    "mtime": 1771566430.3741126,
+    "hash": "eb2647453dd216af8eff5e55b22bd32b331a067b87f8bd7cc992506584038499"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-qw-1-qw-2-worker-qwen-delivery.md": {
+    "mtime": 1771566430.374438,
+    "hash": "ae80499b89661f51a47e73914e863a85da46332d09faf6d8d1fb59a430b3c206"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123833.md": {
+    "mtime": 1771566430.3749576,
+    "hash": "e97ef45195e93b8dc2fce67223609a1fbca2f163a6e9c2c290d0faa9f4ef2743"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-kiro-l0-philosophy-20260214.md": {
+    "mtime": 1771566430.3754642,
+    "hash": "4f86c9fc614789a6205758ec1669ffead3f438443b3f34dac6b8689850d6c130"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-delivery-open-code-oc3-boundary-markers-20260213.md": {
+    "mtime": 1771566430.3759584,
+    "hash": "dc98fb86be04e3025c065bac9fc99b4e8c88edfa9a18250bde06ab26fc491019"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-8-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3764591,
+    "hash": "b9169e774234db335dad42f68d2e2118393f4ce38028c7e111358fc511550435"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-cx-10-worker-antigravity-delivery.md": {
+    "mtime": 1771566430.3770123,
+    "hash": "79336f746d79f704767aeed3039c276d872610514f36a1eaa039d68814c4fe50"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-tpa-protocol-t-implementation-20260215.md": {
+    "mtime": 1771566430.3774166,
+    "hash": "52348a7d75c3e29a52fb470c107503e7c895c26b47be35cf157322431de6b68c"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-pgp-worker-antigravity-review-20260213.md": {
+    "mtime": 1771566430.3778248,
+    "hash": "9ee628e60f70a83712a9288d3df7308b5a01d29a9eceb889e8106bd285eb6b27"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-gcr-01--worker-kiro-delivery-20260216.md": {
+    "mtime": 1771566329.8438926,
+    "hash": "f5f91a7f4ac8489a70dda6f2a740d9d7e29788edd13dd5a9225d0e4391d52e36"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-code-review--scripts-20260216.md": {
+    "mtime": 1771566329.8445075,
+    "hash": "4cf99f77386b9349d3c2c7ec503146cdcd1ae10840d67ce1537b9ae258acd080"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-optimization-complete-summary-v2-20260216.md": {
+    "mtime": 1771566329.8451533,
+    "hash": "7f6a1dce01bc5ee0d3f0babd325acd46dc1e9407e2efa0d0cc5c9c8bdefe0452"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-trae-phase0-a-retro.md": {
+    "mtime": 1771566430.3792198,
+    "hash": "a14cf7a82993f7d79f7ee57ae48586dee61a6cb913e6e61d75e26c470847de79"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123505.md": {
+    "mtime": 1771566430.3797557,
+    "hash": "a36825b36dcf8c58400bd2317616808248e6ba54db2163f9b2f744e2c5050357"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-g-7-hive-rfc-check-worker-codex-20260215.md": {
+    "mtime": 1771566430.3800917,
+    "hash": "52a7269d793f7312a5fbfa09aa9f6f89cf46f81b23aa03689c5c2c3572f067ec"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-ten-pillar-layer-constraint-analysis.md": {
+    "mtime": 1771566430.3805966,
+    "hash": "ed5d57732d10b186c6225774f8b4f75a30c3d1205e2f4b0a323c0c170cba5f5f"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-kiro-phase0-a-retro.md": {
+    "mtime": 1771566430.380941,
+    "hash": "cbe401028c6f20a074279dfd51f1a86a1030f2831aa96a1a4311ae068f956d80"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-worker-antigravity-phase0-a-retro.md": {
+    "mtime": 1771566430.3814378,
+    "hash": "78c260df4563e7536013254ce3545567cb47fca4c94c820c51ab2fe7767d2939"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-0-a-5-worker-kiro-delivery.md": {
+    "mtime": 1771566430.3817596,
+    "hash": "940157d01294a7e318c2a664208d02376e9bdc2a86b27fcfd41c2c6bbdf8db9c"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-document-optimization-analysis.md": {
+    "mtime": 1771566430.3822558,
+    "hash": "adfa59ccc886b500ac94997835f37924f94769871a16aee2f86958c49d89d2e6"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-rfc-2026-0215-review.md": {
+    "mtime": 1771566430.3827002,
+    "hash": "5a3d25a95851d8b6dbad5c8678ad16cc4d4e4c91f611a6d6d9fa028b427950e2"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-hc-2-delivery-worker-antigravity.md": {
+    "mtime": 1771566329.8507411,
+    "hash": "fe44b1a94a2141f78a0689e82eefd1bfe3eab3c719e15723d88425b864982fad"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-inb-trae-cn-002-delivery-20260213.md": {
+    "mtime": 1771566430.3836448,
+    "hash": "147513f088b95ebde0a9af30ff89d6c0d0e21cfc58babb3937a3fcdf0636dab5"
+  },
+  "07-memory/05-knowledge/coding/knowledge-from-r-1-worker-open-code-delivery.md": {
+    "mtime": 1771566430.383981,
+    "hash": "7cb67a3839785199990f0a3a3cc942ebb7814b054c5d527bd9cb6e393d74b9a5"
+  },
+  "07-memory/05-knowledge/events/2026-02-20-daily-brief.md": {
+    "mtime": 1771566430.384441,
+    "hash": "7c741d5f447ecab6fe1a8d9ba9fced35e3476825c2b7af7a117daf4503f9e797"
+  },
+  "07-memory/05-knowledge/events/2026-02-18-daily-brief.md": {
+    "mtime": 1771566430.3847682,
+    "hash": "a24f326871bec7eade5430912547325404375e88417c52659d0d366d3f25b6ca"
+  },
+  "07-memory/05-knowledge/events/2026-02-19-daily-brief.md": {
+    "mtime": 1771566430.3851647,
+    "hash": "9f0a62e980e8a4d86a138dc89df293c26d4fa829f1c245eeb72f344dd94fd737"
+  },
+  "07-memory/05-knowledge/world/trends/2026-workflow-optimization-analysis.md": {
+    "mtime": 1771566430.3235564,
+    "hash": "857b742b3f7d89cbb3ba3b01b2faeecaa2a864d64d216a095be8bdf639c5e580"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md": {
+    "mtime": 1771566329.7726479,
+    "hash": "4015262129d3ebc23afe01a70829b2b82ca4d2160832f8ed2d33c13164d63380"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-18-daily-brief.md": {
+    "mtime": 1771566430.3242648,
+    "hash": "c02b0559850f8c6d1a8f467bbc06231d7edfd8abacdac5feaca01ee2e21a1757"
+  },
+  "07-memory/05-knowledge/world/summaries/2026-02-19-daily-brief.md": {
+    "mtime": 1771550493.3916237,
+    "hash": "d65c2466ee64e9adc775e5b5aa7aea989ec860131dece60aa3f3a6b8b2025886"
+  },
+  "01-philosophy/03-theory/INDEX.md": {
+    "mtime": 1771566430.5108912,
+    "hash": "3403dd215773fbe1fe408692336671aa1cbd0950c935a239200a8aa17ba30dda"
+  },
+  "01-philosophy/03-theory/AGENTS.md": {
+    "mtime": 1771566430.5113401,
+    "hash": "21f4738348e55715252d332496ef9728998fa26ce65aa5739dd5558dc57d6b00"
+  },
+  "01-philosophy/03-theory/01-cognition/reasoning.md": {
+    "mtime": 1771566430.5119107,
+    "hash": "e333314f4709d9a24a4a4f88ff5306b86a7e235f3c962bea3d05a69773732aca"
+  },
+  "01-philosophy/03-theory/01-cognition/memory-system.md": {
+    "mtime": 1771566430.512599,
+    "hash": "bbb9a04875f978652b3cc384a23041500fb0630527eaab7fbc56db28ad838080"
+  },
+  "01-philosophy/03-theory/04-verification/verification-suite.md": {
+    "mtime": 1771566430.5130963,
+    "hash": "bfc0712b9e14ce56f4a5a5574d1538390b54fef5b272b27ec6df0591cac753d1"
+  },
+  "01-philosophy/03-theory/04-verification/derivation-logic.md": {
+    "mtime": 1771566430.513726,
+    "hash": "bca1863ad9b630587985e7ecc4c6155398469ff5017ffd3904e8aa16b9e9d1cc"
+  },
+  "01-philosophy/03-theory/04-verification/limitations.md": {
+    "mtime": 1771566430.514277,
+    "hash": "7b0258e1a4e0f0e83d568e2c1823d8214e090da787b0091e9cd2ff3bf29401b1"
+  },
+  "01-philosophy/03-theory/04-verification/self-derivation.md": {
+    "mtime": 1771566430.514944,
+    "hash": "e7487c09502fa5d879ff5baa3ef83403f41ea6d526d1403383d59167a90b4908"
+  },
+  "01-philosophy/03-theory/04-verification/derivation.md": {
+    "mtime": 1771566430.5157182,
+    "hash": "63bd189d709204e4e021718462c43fa4362f64896bef500a88a4a23c2a52ee86"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-mechanism.md": {
+    "mtime": 1771566430.5163786,
+    "hash": "4e923d98eeda36e780ec68d1bf6293372e57a00bb5c1ee8d1ff0ec456670d49d"
+  },
+  "01-philosophy/03-theory/03-architecture/agent-patterns.md": {
+    "mtime": 1771566430.5170467,
+    "hash": "bccd4517dcc2044ddc98050fc42d751cb067b983748ed3007f55b32fe4ceeb43"
+  },
+  "01-philosophy/03-theory/03-architecture/uml-relation-mapping.md": {
+    "mtime": 1771566430.51765,
+    "hash": "b0107c076dd8504118007e87fb60890f52bfae56138d0afeffdc9e0f02d96055"
+  },
+  "01-philosophy/03-theory/03-architecture/cloud-edge.md": {
+    "mtime": 1771566430.518246,
+    "hash": "3c03eb3f02caa4710f62fe0b30f76ae098be3c888ea132b540b21ebc5236b2b4"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-analysis.md": {
+    "mtime": 1771566430.5188015,
+    "hash": "5fe6d57cb9612e1bdf26c9f0a0403208306783ee34b16dc5af3b72a881a8790d"
+  },
+  "01-philosophy/03-theory/03-architecture/relation-network.md": {
+    "mtime": 1771566430.519354,
+    "hash": "463fb65950ed1069ab68e95139129070d11ced4a83b5bde200679aae2a8c3824"
+  },
+  "01-philosophy/03-theory/02-modeling/rule.md": {
+    "mtime": 1771566430.5198455,
+    "hash": "e3b71eff6c516028ae27d6d328e9d1d08270d1595cc3bd6a015727b91dac8fb6"
+  },
+  "01-philosophy/03-theory/02-modeling/object.md": {
+    "mtime": 1771566430.5203044,
+    "hash": "9052119d6232fee336cde67fccbd12de59ad0f48a0ab35cebd74fbbf7b997bc0"
+  },
+  "01-philosophy/03-theory/02-modeling/action.md": {
+    "mtime": 1771566430.520763,
+    "hash": "4da34c70afa7f490d4524c53eec5c23f07b4e164fbfbddea8ffe3055dd4e05db"
+  },
+  "00-origin/01-meta-vision/meta-vision.md": {
+    "mtime": 1771566430.1062527,
+    "hash": "bb3c9a4805663acc96bae89cfc07d3a29be3c916d74d9286ece0985e21afb8e0"
+  }
+}

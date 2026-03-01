@@ -1,0 +1,13 @@
+Layer: "L4"
+SemanticLayer: "09-output"
+semantic_index:
+  purpose: "Output Layer - Reports and Archives"
+  description: "SharedBrain 的输出归档层。存储自动生成的审计报告、项目快照以及对外发布的文档。"
+  maturity: 75
+  status: "ACTIVE"
+  child_dirs:
+    - "01-reports"
+    - "02-archive"
+    - "03-releases"
+    - "04-visuals"
+    - "05-gateways"

@@ -1,0 +1,13 @@
+{
+  "id": "e8ba2595-c0ea-4774-bc6d-2cc87506648c",
+  "timestamp": 1771284131.6717281,
+  "type": "user_command",
+  "payload": {
+    "query": "Audit the system",
+    "timestamp": 1771284131.671595
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  }
+}

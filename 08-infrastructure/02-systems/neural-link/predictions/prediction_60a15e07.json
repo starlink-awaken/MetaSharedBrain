@@ -1,0 +1,9 @@
+{
+  "id": "60a15e07-6cde-47c0-a86a-5593ad3917d2",
+  "context_id": "382d96f0-4467-4c6a-bc08-404764e4752b",
+  "intent": "create_rfc",
+  "confidence": 0.9,
+  "reasoning": "Matched 4 keyword(s) for create_rfc",
+  "suggestion": "create_rfc_draft",
+  "timestamp": "2026-02-25T00:40:08.354836"
+}

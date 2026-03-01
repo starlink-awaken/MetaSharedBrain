@@ -1,0 +1,24 @@
+---
+id: ep-track1-001
+type: episodic
+created: 2026-02-28T15:28:07.851817Z
+tags: ['track1', 'memory', 'design']
+utility_score: 0.9
+---
+
+# Track 1 认知记忆设计
+
+## 背景
+qmd 存储系统旨在实现 90% token reduction。
+
+## 技术方案
+采用 mnemon 风格：
+- YAML frontmatter
+- Markdown 内容
+- Section 级别检索
+
+## 实现
+Segment-level retrieval 减少加载内容。
+
+## 验证
+测试 token reduction 效果。

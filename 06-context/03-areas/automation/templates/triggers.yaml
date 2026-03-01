@@ -1,0 +1,79 @@
+settings:
+  execution_mode: "on_demand"
+  stale_todo_days: 14
+  # RFC Execution Rate Optimization (P1-4)
+  execution_rate_threshold: 30
+  auto_execute_enabled: true
+
+triggers:
+  # P1-4: RFC Execution Triggers
+  rfc_approved:
+    type: execution_task
+    source: "06-context/30-areas/rfc/active/rfc--*.md"
+    condition: "Status changed to APPROVED"
+    todo_template: "RFC执行: {rfc_name}"
+    due_days: 3
+    assign: "rfc_specialist"
+    significance_threshold: "high"
+    auto_trigger: true
+
+  rfc_pending_execution:
+    type: stale_execution_reminder
+    source: "06-context/30-areas/rfc/active/rfc--*.md"
+    condition: "Status APPROVED for > 7 days"
+    todo_template: "待执行RFC提醒: {rfc_name}"
+    due_days: 1
+    assign: "rfc_specialist"
+    significance_threshold: "medium"
+    auto_trigger: true
+
+  rfc_enacted:
+    type: implementation_tracking
+    source: "06-context/30-areas/rfc/active/rfc--*.md"
+    condition: "Status changed to ENACTED"
+    todo_template: "RFC实施跟踪: {rfc_name}"
+    due_days: 14
+    assign: "implementation_lead"
+    significance_threshold: "high"
+    auto_trigger: true
+  rfc_implemented:
+    type: effectiveness_review
+    source: "06-context/30-areas/rfc/active/*.md"
+    condition: "Status changed to IMPLEMENTED"
+    todo_template: "RFC效果评估: {rfc_name}"
+    due_days: 7
+    assign: "skill_match"
+    significance_threshold: "high"
+
+  graph_updated:
+    type: impact_review
+    source: ".brain/graph.json"
+    condition: "File modified"
+    todo_template: "图谱扩散审查"
+    due_days: 3
+    assign: "round_robin"
+    significance_threshold: "medium"
+
+  tool_created:
+    type: usage_verification
+    source: "10-support/01-scripts/*.py, 06-context/30-areas/automation/post_change_trigger.py"
+    condition: "New file created"
+    todo_template: "新工具使用验证: {tool_name}"
+    due_days: 7
+    assign: "author"
+
+  rule_changed:
+    type: execution_verification
+    source: "04-governance/04-constraints/rules/*.yaml"
+    condition: "File modified"
+    todo_template: "规则执行验证: {rule_name}"
+    due_days: 3
+    assign: "constraint_keeper"
+
+  fix_completed:
+    type: regression_verification
+    source: "**/FIXME.md, **/TODO.md"
+    condition: "Issue marked resolved"
+    todo_template: "修复回归验证: {issue_description}"
+    due_days: 1
+    assign: "original_reporter"

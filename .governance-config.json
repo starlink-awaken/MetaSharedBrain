@@ -1,0 +1,11 @@
+{
+  "ignored_dirs": [
+    ".git", ".venv", "venv", "node_modules", "__pycache__",
+    ".brain", ".claude", ".conductor", ".omc", ".obsidian",
+    ".vscode", ".idea", ".pytest_cache", ".ruff_cache",
+    ".agent", ".gemini", ".serena", ".sisyphus", ".smart-env",
+    ".synapse", "09-output", "99-backup", "Archive", "backups",
+    ".runtime", ".venv_ppt", "terminology-reports", "06-feedback",
+    "02-heaven/test-shield.md"
+  ]
+}

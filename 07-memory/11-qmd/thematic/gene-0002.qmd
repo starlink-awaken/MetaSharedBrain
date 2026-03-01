@@ -1,0 +1,26 @@
+---
+id: gene-0002
+type: thematic
+created: 2026-02-23T12:38:29.128265Z
+tags: ['gene', 'evolution', 'capability', 'gene_refactor_memory']
+utility_score: 0.8300000000000001
+---
+
+# Gene: Gene_Refactor_Memory
+        
+## Pattern
+Created CognitiveModule with symmetry
+
+## Triggers
+context_keywords:
+- refactor
+- memory
+max_age_days: 30
+min_utility: 0.7
+
+
+## Expression Template
+Action: Created CognitiveModule with symmetry for {query}
+
+## Sources
+exp-0005

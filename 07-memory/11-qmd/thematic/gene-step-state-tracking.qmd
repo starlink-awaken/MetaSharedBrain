@@ -1,0 +1,20 @@
+---
+id: gene-step-state-tracking
+type: thematic
+created: 2026-02-23T16:29:45.267169Z
+tags: ['gene', 'verification', 'ils', 'harvest']
+utility_score: 0.95
+---
+
+# Gene: Step-by-Step State Tracking
+
+# Gene: Step-by-Step State Tracking
+
+## Pattern
+Mandatory precondition check + manual state derivation during critique process.
+
+## Triggers
+Verification of complex command sequences, ILS S3/S4 audits.
+
+## Expression Template
+Verify preconditions and derive next state for action sequence in {task}.

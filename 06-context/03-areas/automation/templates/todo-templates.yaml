@@ -1,0 +1,114 @@
+templates:
+  effectiveness_review:
+    title: "TODO: RFC 效果评估 ({rfc_name})"
+    content: |
+      ## TODO: RFC 效果评估
+
+      **类型**: 效果评估
+      **关联**: {rfc_name}
+      **分配给**: {worker_name}
+      **截止**: {due_date}
+      **触发来源**: rfc_implemented
+
+      ### 评估清单
+
+      - [ ] 实施文件已创建
+      - [ ] 脚本/工具可运行测试
+      - [ ] 使用频率统计
+      - [ ] 问题/反馈收集
+      - [ ] 实施报告已生成
+
+      ### 验收标准
+
+      - [ ] 评估报告已发布到 Feedback
+      - [ ] 问题已记录到 Issue Tracker
+      - [ ] 下一步行动已明确
+
+  impact_review:
+    title: "TODO: 图谱扩散审查"
+    content: |
+      ## TODO: 图谱扩散审查
+
+      **类型**: 扩散审查
+      **关联**: {file_name} 变更
+      **分配给**: {worker_name}
+      **截止**: {due_date}
+      **触发来源**: graph_updated
+
+      ### 审查清单
+
+      - [ ] 断链已修复验证
+      - [ ] 引用已更新验证
+      - [ ] 层级一致性检查
+      - [ ] 无新断链产生
+
+      ### 验收标准
+
+      - [ ] 图谱完整性验证通过 (synapse.py validate)
+      - [ ] 无新增问题
+      - [ ] 审查报告已记录
+
+  usage_verification:
+    title: "TODO: 新工具使用验证 ({tool_name})"
+    content: |
+      ## TODO: 新工具使用验证
+
+      **类型**: 使用验证
+      **关联**: {tool_name}
+      **分配给**: {worker_name}
+      **截止**: {due_date}
+      **触发来源**: tool_created
+
+      ### 验证清单
+
+      - [ ] 帮助文档 (--help) 完整
+      - [ ] 示例可运行
+      - [ ] 无明显 Bug
+
+      ### 验收标准
+
+      - [ ] 验证通过
+      - [ ] 示例代码已验证
+
+  execution_verification:
+    title: "TODO: 规则执行验证 ({rule_name})"
+    content: |
+      ## TODO: 规则执行验证
+
+      **类型**: 执行验证
+      **关联**: {rule_name}
+      **分配给**: {worker_name}
+      **截止**: {due_date}
+      **触发来源**: rule_changed
+
+      ### 验证清单
+
+      - [ ] 规则逻辑正确
+      - [ ] 不会对现有流程造成阻断
+      - [ ] 冲突检测通过
+
+      ### 验收标准
+
+      - [ ] 验证通过
+
+  regression_verification:
+    title: "TODO: 修复回归验证 ({issue_description})"
+    content: |
+      ## TODO: 修复回归验证
+
+      **类型**: 回归验证
+      **关联**: {issue_description}
+      **分配给**: {worker_name}
+      **截止**: {due_date}
+      **触发来源**: fix_completed
+
+      ### 验证清单
+
+      - [ ] 修复已测试
+      - [ ] 无回归问题
+      - [ ] 相关文档已更新
+
+      ### 验收标准
+
+      - [ ] 测试通过
+      - [ ] 无新问题引入

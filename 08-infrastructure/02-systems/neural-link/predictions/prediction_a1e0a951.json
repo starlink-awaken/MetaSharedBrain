@@ -1,0 +1,9 @@
+{
+  "id": "a1e0a951-a67e-49d3-af57-f6eeb00a6568",
+  "context_id": "423780e7-8651-4e6c-ad82-17ed8e1a4325",
+  "intent": "code_assist",
+  "confidence": 0.75,
+  "reasoning": "Code content detected",
+  "suggestion": "Review code and suggest improvements",
+  "timestamp": "2026-02-25T00:42:25.416141"
+}

@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "id": "3d6c173d",
+    "name": "Code Review Automation",
+    "version": "0.1.0-draft",
+    "namespace": "qa/code-review",
+    "author": "@EvolutionEngine",
+    "organization": "SharedBrain",
+    "created_at": "2026-02-18T04:25:46.925704+00:00",
+    "updated_at": "2026-02-18T04:25:46.925861+00:00"
+  },
+  "description": "Auto-generated hypothesis by EvolutionEngine (Epoch 3).\n\nDetected 3 occurrences of this pattern in system feedback:\n\n- Need better code review automation for PRs\n- Implement code-review-automation skill\n\n**Status:** DRAFT - Requires design review and implementation.\n**Next Steps:** \n1. Validate pattern relevance with system Board\n2. Design Skill interface and implementation\n3. Integrate with existing capabilities\n4. Move to REVIEW status when ready\n",
+  "keywords": [
+    "code_review_automation"
+  ],
+  "spec": {
+    "runtime": "Python",
+    "version": "3.9+",
+    "dependencies": [],
+    "entrypoint": "handle_code_review_automation",
+    "provides_capability": {
+      "id": "57fb4cf9-41bf-4ba4-8951-121a59fe60c0",
+      "name": "code-review-automation",
+      "version": "0.1.0-draft"
+    }
+  },
+  "metrics": {
+    "frequency_in_feedback": 3,
+    "evidence_count": 3
+  },
+  "marketplace": {
+    "registry": "community",
+    "visibility": "unlisted",
+    "featured": false,
+    "status": "DRAFT"
+  },
+  "security": {
+    "sandbox_level": "STRICT",
+    "code_review": {
+      "status": "PENDING",
+      "reviewer": null,
+      "review_date": null
+    }
+  },
+  "evidence": [
+    {
+      "source": "delivery-2026-02-18-session1.json",
+      "evidence": "Need better code review automation for PRs"
+    },
+    {
+      "source": "delivery-2026-02-18-session1.json",
+      "evidence": "Implement code-review-automation skill"
+    },
+    {
+      "source": "delivery-2026-02-18-session2.json",
+      "evidence": "Code review automation would accelerate development"
+    }
+  ]
+}

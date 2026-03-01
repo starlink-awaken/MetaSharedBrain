@@ -1,0 +1,10 @@
+---
+id: test-legit-draft
+type: episodic
+created: 2026-02-23T12:28:35.521615Z
+tags: ['legit_draft.tmp', '03-vision/legit_draft.tmp']
+utility_score: 0.95
+---
+
+# Legit Draft Intent
+This file is for testing the Cognitive Guardian exemption.

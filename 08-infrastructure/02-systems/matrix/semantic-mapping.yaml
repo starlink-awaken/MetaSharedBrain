@@ -1,0 +1,104 @@
+patterns:
+  HierarchyEmergence:
+    name: Hierarchy Emergence
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "matrix.matrix:MatrixEngine"
+        binding_type: instantiation
+        confidence: 0.95
+      - impl_node_id: "cortex.cortex:Cortex"
+        binding_type: orchestrator
+        confidence: 0.9
+
+  RelationPrimitive:
+    name: Relation Primitive
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "matrix.matrix:Edge"
+        binding_type: instantiation
+        confidence: 1.0
+
+  ConstraintPropagation:
+    name: Constraint Propagation
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "matrix.law_parser:LawParser"
+        binding_type: instantiation
+        confidence: 0.95
+      - impl_node_id: "matrix.judge:Judge"
+        binding_type: validator
+        confidence: 0.95
+
+  BootstrapVerification:
+    name: Bootstrap Verification
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "matrix.matrix:MatrixEngine.scan_reality"
+        binding_type: instantiation
+        confidence: 0.95
+      - impl_node_id: "matrix.matrix:MatrixEngine.load_semantic_mappings"
+        binding_type: orchestrator
+        confidence: 0.95
+
+  TriadicStructure:
+    name: Triadic Structure
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "cortex.cortex:Cortex"
+        binding_type: instantiation
+        confidence: 1.0
+
+  BoundaryCognition:
+    name: Boundary Cognition
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "antibody.bots:ComplianceOfficer"
+        binding_type: validator
+        confidence: 1.0
+
+  EvolutionaryOpenness:
+    name: Evolutionary Openness
+    layer: L-2
+    source_file: 00-origin/02-meta-arch/core/-patterns.md
+    bindings:
+      - impl_node_id: "skillforge:SkillForge"
+        binding_type: instantiation
+        confidence: 0.95
+      - impl_node_id: "cortex.egmp:EGMPEngine"
+        binding_type: instantiation
+        confidence: 0.95
+
+implementation_nodes:
+  matrix.matrix:
+    - id: "matrix.matrix:MatrixEngine"
+      file_path: "08-infrastructure/02-systems/matrix/matrix.py"
+    - id: "matrix.matrix:Edge"
+      file_path: "08-infrastructure/02-systems/matrix/matrix.py"
+    - id: "matrix.matrix:MatrixEngine.scan_reality"
+      file_path: "08-infrastructure/02-systems/matrix/matrix.py"
+    - id: "matrix.matrix:MatrixEngine.load_semantic_mappings"
+      file_path: "08-infrastructure/02-systems/matrix/matrix.py"
+  cortex.cortex:
+    - id: "cortex.cortex:Cortex"
+      file_path: "08-infrastructure/02-systems/cortex/cortex.py"
+  matrix.law_parser:
+    - id: "matrix.law_parser:LawParser"
+      file_path: "08-infrastructure/02-systems/matrix/law_parser.py"
+  matrix.judge:
+    - id: "matrix.judge:Judge"
+      file_path: "08-infrastructure/02-systems/matrix/judge.py"
+  antibody.bots:
+    - id: "antibody.bots:ComplianceOfficer"
+      file_path: "08-infrastructure/02-systems/antibody/bots/compliance_officer.py"
+  cortex.egmp:
+    - id: "cortex.egmp:EGMPEngine"
+      file_path: "08-infrastructure/02-systems/cortex/egmp.py"
+  skillforge:
+    - id: "skillforge:SkillForge"
+      file_path: "08-infrastructure/02-systems/skillforge/skillforge.py"

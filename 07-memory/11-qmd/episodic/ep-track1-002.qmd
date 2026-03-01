@@ -1,0 +1,16 @@
+---
+id: ep-track1-002
+type: episodic
+created: 2026-02-28T15:28:07.853474Z
+tags: ['track2', 'precision', 'gbnf']
+links: ['ep-track1-001']
+utility_score: 0.85
+---
+
+# Track 2 精度交互
+
+## GBNF
+扩展 grammar 支持复杂 JSON。
+
+## Symbol API
+支持多语言符号检索。

@@ -1,0 +1,28 @@
+# =============================================================================
+# SharedBrain Development Dependencies
+# =============================================================================
+# 本文件包含开发、测试和 CI/CD 所需的额外依赖
+# 安装: pip install -r requirements-dev.txt
+# =============================================================================
+
+# Testing
+pytest>=7.0
+pytest-cov>=4.0
+pytest-asyncio>=0.21
+pytest-xdist>=3.0
+
+# Code Quality
+ruff>=0.1.0
+mypy>=1.0
+
+# Security Scanning
+safety>=2.0
+bandit>=1.7
+
+# Documentation
+sphinx>=7.0
+sphinx-rtd-theme>=2.0
+
+# Development Tools
+ipython>=8.0
+jupyter>=1.0

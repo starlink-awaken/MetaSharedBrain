@@ -1,0 +1,515 @@
+# AGE Policy Configuration
+# Version: 1.0
+# Layer: L0 (Heaven Layer)
+# 
+# This file defines all governance policies for the AGE system.
+# Policies are declarative and describe "what" not "how".
+
+version: "1.0"
+
+policies:
+  # Example policy for demonstration
+  - name: example-policy
+    description: "Example policy for testing AGE system"
+    layer: L4
+    capability: example_capability
+    
+    triggers:
+      - type: manual
+        command: "age example"
+    
+    constraints:
+      max_duration: 60  # seconds
+      priority: low
+      conflict_resolution: skip
+      resource_limits:
+        cpu_percent: 1
+        memory_mb: 50
+        concurrent: 1
+    
+    actions:
+      on_success:
+        - log_message:
+            message: "Example policy executed successfully"
+      on_failure:
+        - log_message:
+            message: "Example policy failed"
+    
+    feedback:
+      learn_from: []
+      adapt: []
+      metrics:
+        - execution_time
+        - success_rate
+
+  # Terminology consistency check (migrated from TerminologyPulseSubscriber)
+  - name: terminology-consistency-l1
+    description: "Quick terminology check (recent 1h files)"
+    layer: L4
+    capability: terminology_checker
+    
+    triggers:
+      - type: pulse
+        interval: 3
+        levels: [1]  # L1: 15min
+      - type: event
+        pattern: "file.edited:*.md"
+      - type: manual
+        command: "age terminology"
+    
+    constraints:
+      max_duration: 300  # 5 minutes
+      priority: medium
+      conflict_resolution: skip
+      resource_limits:
+        cpu_percent: 5
+        memory_mb: 100
+        concurrent: 1
+    
+    actions:
+      on_violation:
+        - generate_report:
+            path: "07-memory/06-feedback/terminology-reports/"
+        - emit_event:
+            type: "terminology.violation"
+      on_success:
+        - log_message:
+            message: "Terminology check passed"
+    
+    feedback:
+      learn_from:
+        - violation_patterns
+      adapt:
+        - scan_frequency
+      metrics:
+        - violation_count
+        - scan_duration
+        - files_scanned
+
+  - name: terminology-consistency-l2
+    description: "Medium terminology check (recent 6h files)"
+    layer: L4
+    capability: terminology_checker
+    
+    triggers:
+      - type: pulse
+        interval: 12  # Every 12 pulses (~1 hour)
+        levels: [2]
+    
+    constraints:
+      max_duration: 600  # 10 minutes
+      priority: medium
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 5
+        memory_mb: 150
+        concurrent: 1
+    
+    actions:
+      on_violation:
+        - generate_report:
+            path: "07-memory/06-feedback/terminology-reports/"
+        - emit_event:
+            type: "terminology.violation"
+    
+    feedback:
+      learn_from:
+        - violation_patterns
+      adapt:
+        - scan_frequency
+      metrics:
+        - violation_count
+        - scan_duration
+
+  - name: terminology-consistency-l3
+    description: "Full terminology check (all documentation)"
+    layer: L4
+    capability: terminology_checker
+    
+    triggers:
+      - type: pulse
+        interval: 36  # Every 36 pulses (~3 hours)
+        levels: [3]
+      - type: manual
+        command: "age terminology --full"
+    
+    constraints:
+      max_duration: 1800  # 30 minutes
+      priority: low
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 10
+        memory_mb: 200
+        concurrent: 1
+    
+    actions:
+      on_violation:
+        - generate_report:
+            path: "07-memory/06-feedback/terminology-reports/"
+        - emit_event:
+            type: "terminology.violation"
+        - notify_if:
+            condition: "count > 50"
+            channel: "log"
+    
+    feedback:
+      learn_from:
+        - violation_patterns
+        - false_positives
+      adapt:
+        - scan_frequency
+        - thresholds
+      metrics:
+        - violation_count
+        - scan_duration
+        - terms_affected
+
+  # Health monitoring (migrated from HealthSubscriber)
+  - name: health-load-check
+    description: "Monitor CPU load and system resources"
+    layer: L4
+    capability: health_checker
+    
+    triggers:
+      - type: pulse
+        interval: 2  # Ring 2 (~10 minutes)
+      - type: manual
+        command: "age health"
+    
+    constraints:
+      max_duration: 30  # 30 seconds
+      priority: high
+      conflict_resolution: skip
+      resource_limits:
+        cpu_percent: 2
+        memory_mb: 50
+        concurrent: 1
+    
+    actions:
+      on_warning:
+        - emit_event:
+            type: "health.resource_warning"
+        - log_message:
+            message: "Resource warning detected"
+      on_success:
+        - log_message:
+            message: "System health nominal"
+    
+    feedback:
+      learn_from:
+        - load_patterns
+      adapt:
+        - check_frequency
+      metrics:
+        - load_percent
+        - warning_count
+
+  - name: health-entropy-radar
+    description: "Entropy Radar: Detect high-IO noise directories (RFC-029)"
+    layer: L4
+    capability: health_checker
+    
+    triggers:
+      - type: pulse
+        interval: 20  # Every 20 pulses (~100 minutes)
+      - type: manual
+        command: "age health --entropy"
+    
+    constraints:
+      max_duration: 120  # 2 minutes
+      priority: medium
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 5
+        memory_mb: 100
+        concurrent: 1
+    
+    actions:
+      on_hotspot:
+        - emit_event:
+            type: "health.hygiene_suggestion"
+        - log_message:
+            message: "High entropy detected"
+      on_success:
+        - log_message:
+            message: "Entropy scan complete"
+    
+    feedback:
+      learn_from:
+        - entropy_patterns
+      adapt:
+        - scan_frequency
+        - threshold
+      metrics:
+        - hotspot_count
+        - total_io
+
+  - name: health-full-check
+    description: "Full health check: Load + Entropy Radar"
+    layer: L4
+    capability: health_checker
+    
+    triggers:
+      - type: pulse
+        interval: 10  # Every 10 pulses (~50 minutes)
+      - type: manual
+        command: "age health --full"
+    
+    constraints:
+      max_duration: 180  # 3 minutes
+      priority: medium
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 5
+        memory_mb: 100
+        concurrent: 1
+    
+    actions:
+      on_warning:
+        - emit_event:
+            type: "health.system_warning"
+        - generate_report:
+            path: "07-memory/06-feedback/health-reports/"
+      on_success:
+        - log_message:
+            message: "Full health check passed"
+    
+    feedback:
+      learn_from:
+        - health_patterns
+      adapt:
+        - check_frequency
+        - thresholds
+      metrics:
+        - warning_count
+        - load_percent
+        - hotspot_count
+
+  # Evolution monitoring (migrated from EvolutionSubscriber)
+  - name: evolution-maturation
+    description: "Monitor and update matrix maturation (RFC-026)"
+    layer: L4
+    capability: evolution_tracker
+    
+    triggers:
+      - type: pulse
+        interval: 2  # Ring 2 (~10 minutes)
+      - type: manual
+        command: "age evolution"
+    
+    constraints:
+      max_duration: 60  # 1 minute
+      priority: medium
+      conflict_resolution: skip
+      resource_limits:
+        cpu_percent: 3
+        memory_mb: 100
+        concurrent: 1
+    
+    actions:
+      on_success:
+        - log_message:
+            message: "Matrix maturation updated"
+      on_failure:
+        - log_message:
+            message: "Maturation cycle failed"
+    
+    feedback:
+      learn_from:
+        - maturation_patterns
+      adapt:
+        - evolution_frequency
+      metrics:
+        - maturation_delta
+        - sync_rate
+
+  - name: evolution-self-heal
+    description: "Self-healing diagnostics and emergency patching (RFC-012)"
+    layer: L2
+    capability: evolution_tracker
+    
+    triggers:
+      - type: pulse
+        interval: 5  # Every 5 pulses (~25 minutes)
+      - type: manual
+        command: "age evolution --heal"
+    
+    constraints:
+      max_duration: 180  # 3 minutes
+      priority: high
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 10
+        memory_mb: 200
+        concurrent: 1
+    
+    actions:
+      on_threat:
+        - emit_event:
+            type: "evolution.threat_detected"
+        - apply_patch:
+            auto: true
+      on_success:
+        - log_message:
+            message: "Self-healing diagnostics complete"
+    
+    feedback:
+      learn_from:
+        - threat_patterns
+        - patch_effectiveness
+      adapt:
+        - threat_thresholds
+      metrics:
+        - threats_detected
+        - patches_applied
+
+  - name: evolution-reflection
+    description: "Meta-reflection and back-propagation (RFC-030)"
+    layer: L0
+    capability: evolution_tracker
+    
+    triggers:
+      - type: pulse
+        interval: 100  # Every 100 pulses (resonance frequency)
+      - type: manual
+        command: "age evolution --reflect"
+    
+    constraints:
+      max_duration: 600  # 10 minutes
+      priority: low
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 15
+        memory_mb: 300
+        concurrent: 1
+    
+    actions:
+      on_success:
+        - emit_event:
+            type: "evolution.reflection_complete"
+        - generate_report:
+            path: "07-memory/06-feedback/evolution-reports/"
+      on_failure:
+        - log_message:
+            message: "Meta-reflection failed"
+    
+    feedback:
+      learn_from:
+        - reflection_insights
+      adapt:
+        - resonance_frequency
+      metrics:
+        - reflection_count
+        - insights_generated
+
+  # Welfare management (migrated from WelfareSubscriber)
+  - name: welfare-grant
+    description: "Periodic metabolic welfare grant distribution"
+    layer: L4
+    capability: welfare_manager
+    
+    triggers:
+      - type: pulse
+        interval: 10  # Every 10 pulses (~50 minutes)
+      - type: manual
+        command: "age welfare"
+    
+    constraints:
+      max_duration: 30  # 30 seconds
+      priority: medium
+      conflict_resolution: skip
+      resource_limits:
+        cpu_percent: 1
+        memory_mb: 50
+        concurrent: 1
+    
+    actions:
+      on_success:
+        - emit_event:
+            type: "welfare.grant_distributed"
+        - log_message:
+            message: "Welfare grant distributed"
+      on_failure:
+        - log_message:
+            message: "Welfare grant failed"
+    
+    feedback:
+      learn_from:
+        - grant_patterns
+      adapt:
+        - grant_frequency
+        - grant_amount
+      metrics:
+        - total_granted
+        - grant_count
+
+  # Economy management (migrated from EconomySubscriber)
+  - name: economy-task-finalization
+    description: "Process task finalization and royalty distribution (RFC-015)"
+    layer: L2
+    capability: economy_manager
+    
+    triggers:
+      - type: event
+        pattern: "task.finalized"
+      - type: manual
+        command: "age economy --finalize"
+    
+    constraints:
+      max_duration: 60  # 1 minute
+      priority: high
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 3
+        memory_mb: 100
+        concurrent: 2
+    
+    actions:
+      on_success:
+        - emit_event:
+            type: "economy.royalty_processed"
+        - log_message:
+            message: "Task finalization complete"
+      on_failure:
+        - log_message:
+            message: "Task finalization failed"
+    
+    feedback:
+      learn_from:
+        - royalty_patterns
+      adapt:
+        - royalty_percentage
+      metrics:
+        - tasks_processed
+        - total_royalties
+
+  - name: economy-hygiene-logging
+    description: "Log hygiene suggestions for system maintenance (RFC-029)"
+    layer: L4
+    capability: economy_manager
+    
+    triggers:
+      - type: event
+        pattern: "hygiene.suggestion"
+      - type: manual
+        command: "age economy --hygiene"
+    
+    constraints:
+      max_duration: 30  # 30 seconds
+      priority: low
+      conflict_resolution: queue
+      resource_limits:
+        cpu_percent: 1
+        memory_mb: 50
+        concurrent: 1
+    
+    actions:
+      on_success:
+        - log_message:
+            message: "Hygiene suggestion logged"
+    
+    feedback:
+      metrics:
+        - hygiene_logged
+
+# End of AGE policies

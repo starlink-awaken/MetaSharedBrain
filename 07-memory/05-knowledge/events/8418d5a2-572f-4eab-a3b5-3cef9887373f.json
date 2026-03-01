@@ -1,0 +1,42 @@
+{
+  "id": "8418d5a2-572f-4eab-a3b5-3cef9887373f",
+  "timestamp": 1771495427.901768,
+  "type": "system_sense",
+  "payload": {
+    "timestamp": 1771495427.901689,
+    "drift_seconds": 0.0,
+    "context_load": 0.3,
+    "resource": {
+      "load_avg_1m": 10.374,
+      "event_db_size_bytes": 12288
+    },
+    "memory": {
+      "total_events": 3,
+      "pending_events": 2,
+      "synced_events": 1,
+      "sync_rate": 0.3333,
+      "event_types": {
+        "evolution_start": 1,
+        "user_command": 1,
+        "pulse_start": 1
+      },
+      "avg_event_interval_seconds": 5555.628,
+      "db_size_bytes": 12288
+    },
+    "matrix": {
+      "total_nodes": 0,
+      "total_relations": 0,
+      "low_maturity_count": 0,
+      "low_maturity_nodes": []
+    },
+    "bulletin_last_activity": 1771495427.0
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

@@ -1,0 +1,180 @@
+# SharedBrain 系统配置文件
+# 集中管理系统参数，避免硬编码
+# Authority: 04-governance/03-standards/configuration-management.md
+
+# ========================================
+# 神经脉冲守护进程配置
+# ========================================
+pulsar:
+  # 脉冲周期（秒）
+  interval: 300 # 5 minutes
+
+  # 最大脉冲超时（秒）
+  timeout: 60
+
+  # 路径配置
+  paths:
+    event_db: "07-memory/02-state/event_log.db"
+    matrix_data: "08-infrastructure/02-systems/matrix/matrix_data.json"
+    bulletin: "08-infrastructure/01-hive/Bulletin.md"
+    archive_dir: "07-memory/12-archive"
+    interrupt_queue: "07-memory/02-state/interrupt_queue.json"
+
+  # 任务扫描器触发频率（每 N 个周期）
+  task_scanner_frequency: 5
+
+  # 漂移阈值（秒）- 超过此阈值触发 INT2 中断
+  drift_threshold: 30
+
+# ========================================
+# 治理系统配置
+# ========================================
+governor:
+  # 最大退化级别（0-5）
+  max_degradation_level: 3
+
+  # 上下文负载阈值
+  context_load_threshold: 0.8
+
+  # Rule-R 配置
+  rule_r:
+    # 可逆性检查开关
+    enabled: true
+    # 必须可逆的层级
+    require_reversibility_for_layers: [0, 1, 2]
+
+  # Rule-T 配置
+  rule_t:
+    # 可追溯性检查开关
+    enabled: true
+    # 追溯深度
+    trace_depth: 3
+
+  # Rule-I 配置
+  rule_i:
+    # 中断优先级阈值（1-5，越小优先级越高）
+    interrupt_priority_threshold: 2
+
+  # 备份配置
+  backup:
+    enabled: true
+    backup_dir: "07-memory/12-archive/backups"
+    max_backup_age_days: 30
+
+# ========================================
+# 健康管理器配置
+# ========================================
+health:
+  # 事件数据库路径
+  db_path: "07-memory/02-state/event_log.db"
+
+  # 归档目录
+  archive_dir: "07-memory/12-archive"
+
+  # 数据库大小阈值（MB）
+  db_size_threshold_mb: 100
+
+  # 待处理事件比例阈值
+  pending_event_ratio_threshold: 0.45
+
+  # 退化级别映射
+  degradation_levels:
+    0: "healthy" # load < 0.3
+    1: "caution" # load < 0.6
+    2: "degraded" # load < 0.8
+    3: "critical" # load < 0.95
+    4: "emergency" # load >= 0.95
+
+# ========================================
+# 日志配置
+# ========================================
+logging:
+  # 日志级别: DEBUG, INFO, WARNING, ERROR, CRITICAL
+  level: "INFO"
+
+  # 日志输出
+  outputs:
+    console: true
+    file: true
+
+  # 日志文件配置
+  file:
+    path: "07-memory/02-state/system.log"
+    max_size_mb: 10
+    backup_count: 5
+
+  # 日志格式
+  format: "[%(asctime)s] [%(levelname)8s] [%(name)s] %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+# ========================================
+# 内存系统配置
+# ========================================
+memory:
+  # 事件数据库路径
+  event_db: "07-memory/02-state/event_log.db"
+
+  # 同步间隔（秒）
+  sync_interval: 5
+
+  # 批量提交大小
+  batch_size: 100
+
+  # 压缩配置
+  consolidation:
+    enabled: true
+    # 压缩触发阈值（事件数）
+    threshold: 10000
+    # 保留天数
+    retention_days: 90
+
+# ========================================
+# 矩阵系统配置
+# ========================================
+matrix:
+  # 矩阵数据文件
+  data_file: "08-infrastructure/02-systems/matrix/matrix_data.json"
+
+  # 成熟度计算
+  maturity:
+    # 基础分数
+    base_score: 30
+    # 每个度数的分数增量
+    degree_multiplier: 5
+    # 最大度数贡献
+    max_degree_contribution: 20
+
+  # 低成熟度阈值
+  low_maturity_threshold: 50
+
+# ========================================
+# 性能配置
+# ========================================
+performance:
+  # 最大并发任务数
+  max_concurrent_tasks: 5
+
+  # 任务超时（秒）
+  task_timeout: 30
+
+  # 重试配置
+  retry:
+    max_attempts: 3
+    backoff_factor: 2
+    initial_delay: 1
+
+# ========================================
+# 开发与调试配置
+# ========================================
+development:
+  # 开发模式开关
+  debug_mode: false
+
+  # 详细日志
+  verbose_logging: false
+
+  # 性能分析
+  profiling_enabled: false
+
+  # 测试数据
+  use_test_data: false

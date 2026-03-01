@@ -1,0 +1,15 @@
+id: naming-convention
+name: Naming Convention
+layer: L4
+status: ACTIVE
+enforcement: MANDATORY
+description: "文件和目录命名必须遵循 kebab-case (小写短横线)"
+rules:
+  - id: file-naming
+    description: "Files must use kebab-case (e.g., my-file.md)"
+    pattern: "^[a-z0-9-]+\\.[a-z]+$"
+    severity: ERROR
+  - id: dir-naming
+    description: "Directories must use kebab-case (e.g., my-dir/)"
+    pattern: "^[a-z0-9-]+$"
+    severity: ERROR

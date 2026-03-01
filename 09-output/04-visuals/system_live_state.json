@@ -1,0 +1,62 @@
+{
+  "timestamp": 1771948431.8627808,
+  "realms": {
+    "god": {
+      "sovereignty": {
+        "verified": true,
+        "fingerprint": "1bad925cbcb1",
+        "timestamp": 1771948431.873877
+      },
+      "compliance_score": 1.0
+    },
+    "system": {
+      "pulsar": {
+        "timestamp": 1771552659.582376,
+        "drift_seconds": 0.269,
+        "context_load": 0.0079,
+        "resource": {
+          "load_avg_1m": 5.479,
+          "event_db_size_bytes": 2379776
+        },
+        "memory": {
+          "total_events": 4620,
+          "pending_events": 0,
+          "synced_events": 4616,
+          "sync_rate": 0.9991,
+          "event_types": {
+            "evolution_start": 1,
+            "user_command": 2,
+            "pulse_start": 1362,
+            "system_sense": 1361,
+            "external_perception": 95,
+            "system_evolution": 26,
+            "pulse_end": 26,
+            "intent_prediction": 389,
+            "memory_sync_skipped": 23,
+            "pulse_preempted": 1335
+          },
+          "avg_event_interval_seconds": 9.506,
+          "db_size_bytes": 2379776
+        },
+        "matrix": {
+          "total_nodes": 6,
+          "total_relations": 4,
+          "low_maturity_count": 0,
+          "low_maturity_nodes": []
+        },
+        "bulletin_last_activity": 1771495461.0
+      },
+      "hive": {
+        "event_bus": "ACTIVE"
+      }
+    },
+    "user": {
+      "economy": {
+        "agent_id": "@Worker-GeminiCLI",
+        "eu_balance": 94.6,
+        "resonance_mode": "TOOL",
+        "tokens": 8.0
+      }
+    }
+  }
+}

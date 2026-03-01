@@ -1,0 +1,11 @@
+{
+  "id": "path-self-heal",
+  "name": "Path Self-Healing Engine",
+  "version": "1.0.0",
+  "description": "Automatically repairs hardcoded path references after structural changes.",
+  "spec": {
+    "runtime": "Python",
+    "entrypoint": "10-support/01-scripts/path-self-heal.py",
+    "provides_capability": "self-healing"
+  }
+}

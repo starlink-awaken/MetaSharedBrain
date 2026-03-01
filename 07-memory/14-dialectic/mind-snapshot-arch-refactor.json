@@ -1,0 +1,14 @@
+{
+  "task_id": "arch-refactor",
+  "timestamp": "2026-02-21T21:58:31.122967",
+  "actor": "@Worker-Kiro",
+  "mind_map": {
+    "hypothesis": "Transition from 3PC to Event Sourcing for lower latency",
+    "risks": [
+      "Potential inconsistency during split-brain scenarios"
+    ],
+    "next_steps": [
+      "Audit event_log.py for causality tracking"
+    ]
+  }
+}

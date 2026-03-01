@@ -1,0 +1,33 @@
+# Claude 平台覆盖配置
+
+# 身份属性
+platform_type: "CLI"
+carrier: "Claude Code"
+trust_score: 60
+
+# 能力矩阵
+capabilities:
+  深度推理: 5
+  架构设计: 5
+  文档重构: 5
+  代码生成: 4
+  多语言: 5
+
+# 角色映射
+archetype: "深度思考者"
+reports_to: "@CTO"
+
+# 任务支持
+supported_tasks:
+  - "ANALYSIS"
+  - "ARCH"
+  - "CODE"
+  - "DOC"
+  - "REVIEW"
+
+# 交付标准
+quality_level: "V-2"
+delivery_format: "Markdown"
+
+# 约束
+protocol_t_level: "Tier-1"

@@ -1,0 +1,14 @@
+Layer: "L0"
+SemanticLayer: "02-heaven"
+semantic_index:
+  purpose: "Heaven Layer - Universal Meta-Rules and Laws"
+  description: "L0 天道层是 SharedBrain 的逻辑内核，定义了系统存在的公理、运行的元规则以及核心价值观。"
+  maturity: 100
+  status: "ACTIVE"
+  child_dirs:
+    - "01-being"
+    - "02-cognition"
+    - "03-constraint"
+    - "04-dynamics"
+    - "05-fabrication"
+    - "06-mnemosyne"

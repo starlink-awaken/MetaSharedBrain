@@ -1,0 +1,11 @@
+Layer: "L-1"
+SemanticLayer: "01-philosophy"
+semantic_index:
+  purpose: "Philosophy Layer - Meta-Meta Model and Methodology"
+  description: "01-philosophy 是 SharedBrain 的方法论层，定义了系统的“怎么做”。它包含 12 维度哲学框架、形式化验证逻辑以及约束标签系统。"
+  maturity: 100
+  status: "ACTIVE"
+  child_dirs:
+    - "01-constitution"
+    - "02-dimensions"
+    - "03-theory"

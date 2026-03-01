@@ -1,0 +1,9 @@
+
+# DEPRECATED - 已废弃
+# 此文件已被根目录 requirements.txt 整合
+# 请使用: pip install -r ../../../../../../requirements.txt
+
+requests
+google-generativeai
+anthropic
+ollama

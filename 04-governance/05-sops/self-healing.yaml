@@ -1,0 +1,36 @@
+
+name: self-healing
+version: 1.0.0
+type: infrastructure
+metadata:
+  owner: Worker-Antigravity
+  created: 2026-02-16
+  updated: 2026-02-16
+  description: Autonomous self-healing process using ZeroClaw.
+  tags: [self-healing, zeroclaw, maintenance]
+
+context:
+  required_skills: [zeroclaw]
+  required_context: [violations]
+
+steps:
+  - name: scan-violations
+    type: automated
+    priority: critical
+    execute_on: always
+    description: Scan for compliance violations.
+    action:
+      tool: zeroclaw
+      method: scan
+    outputs:
+      artifacts: [violations_report]
+
+  - name: heal-violations
+    type: automated
+    priority: critical
+    execute_on: success
+    description: Attempt to fix detected violations.
+    action:
+      tool: zeroclaw
+      method: heal
+    dependencies: [scan-violations]

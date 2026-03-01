@@ -1,0 +1,714 @@
+graph TD
+    %% Styles
+    classDef rule fill:#f9f,stroke:#333,stroke-width:2px;
+    classDef violation stroke:#ff0000,stroke-width:2px,stroke-dasharray: 5 5;
+    classDef fracture stroke:#ff9900,stroke-width:2px,stroke-dasharray: 5 5;
+    classDef stable fill:#9f9,stroke:#333,stroke-width:1px;
+
+    L_3(L-3)
+    L_2(L-2)
+    L_1(L-1)
+    L0(L0)
+    L1(L1)
+    L2(L2)
+    L3(L3)
+    L4(L4)
+    00_origin(00-origin)
+    01_philosophy(01-philosophy)
+    02_heaven(02-heaven)
+    03_vision(03-vision)
+    04_governance(04-governance)
+    05_actors(05-actors)
+    06_context(06-context)
+    07_memory(07-memory)
+    08_infrastructure(08-infrastructure)
+    09_output(09-output)
+    10_support(10-support)
+    08_infrastructure_02_systems_zeroclaw(08-infrastructure/02-systems/zeroclaw)
+    08_infrastructure_02_systems_memex(08-infrastructure/02-systems/memex)
+    08_infrastructure_02_systems_genesis_cortex(08-infrastructure/02-systems/genesis-cortex)
+    HierarchyEmergence(HierarchyEmergence)
+    08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine(08-infrastructure/02-systems/matrix/matrix.py:MatrixEngine)
+    08_infrastructure_02_systems_cortex_cortex_py_Cortex(08-infrastructure/02-systems/cortex/cortex.py:Cortex)
+    RelationPrimitive(RelationPrimitive)
+    08_infrastructure_02_systems_matrix_matrix_py_Edge(08-infrastructure/02-systems/matrix/matrix.py:Edge)
+    ConstraintPropagation(ConstraintPropagation)
+    08_infrastructure_02_systems_matrix_law_parser_py_LawParser(08-infrastructure/02-systems/matrix/law_parser.py:LawParser)
+    08_infrastructure_02_systems_matrix_judge_py_Judge(08-infrastructure/02-systems/matrix/judge.py:Judge)
+    BootstrapVerification(BootstrapVerification)
+    08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_scan_reality(08-infrastructure/02-systems/matrix/matrix.py:MatrixEngine.scan_reality)
+    08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_load_semantic_mappings(08-infrastructure/02-systems/matrix/matrix.py:MatrixEngine.load_semantic_mappings)
+    TriadicStructure(TriadicStructure)
+    BoundaryCognition(BoundaryCognition)
+    08_infrastructure_02_systems_antibody_bots_compliance_officer_py_ComplianceOfficer(08-infrastructure/02-systems/antibody/bots/compliance_officer.py:ComplianceOfficer)
+    EvolutionaryOpenness(EvolutionaryOpenness)
+    08_infrastructure_02_systems_skillforge_skillforge_py_SkillForge(08-infrastructure/02-systems/skillforge/skillforge.py:SkillForge)
+    08_infrastructure_02_systems_cortex_egmp_py_EGMPEngine(08-infrastructure/02-systems/cortex/egmp.py:EGMPEngine)
+    R1{R1}:::rule
+    R2{R2}:::rule
+    R3{R3}:::rule
+    R4{R4}:::rule
+    INDEX(INDEX)
+    AGENTS(AGENTS)
+    goals_system(goals-system)
+    north_star(north-star)
+    development_blueprint(development-blueprint)
+    vision_manifesto(vision-manifesto)
+    meta_vision(meta-vision)
+    physics(physics)
+    biology(biology)
+    0(0)
+    7(7)
+    patterns(patterns)
+    primitives(primitives)
+    test_suite(test-suite)
+    axioms(axioms)
+    external_anchor(external-anchor)
+    generation(generation)
+    operators(operators)
+    legacy_mechanism(legacy-mechanism)
+    identity_definition(identity-definition)
+    value_anchors(value-anchors)
+    03_vision_INDEX_md(03-vision/INDEX.md)
+    08_infrastructure_INDEX_md(08-infrastructure/INDEX.md)
+    08_infrastructure_02_systems_zeroclaw_INDEX_md(08-infrastructure/02-systems/zeroclaw/INDEX.md)
+    08_infrastructure_02_systems_governance_constraints__init__md(08-infrastructure/02-systems/governance/constraints/-init-.md)
+    08_infrastructure_02_systems_memex_INDEX_md(08-infrastructure/02-systems/memex/INDEX.md)
+    00_origin_INDEX_md(00-origin/INDEX.md)
+    00_origin_01_declarations_INDEX_md(00-origin/01-declarations/INDEX.md)
+    02_heaven_INDEX_md(02-heaven/INDEX.md)
+    07_memory_INDEX_md(07-memory/INDEX.md)
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_124909_md(07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-124909.md)
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_123833_md(07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123833.md)
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_123505_md(07-memory/05-knowledge/research/knowledge-from-research-nl-1-neural-link-protocol-20260216-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-124909.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-124909.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-124909.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-124909.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-neuroflow-20260216-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-comprehensive-20260216-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-124909.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-20260211-meta-cognition-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-ui-1-20260216-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_123505_md(07-memory/05-knowledge/general/knowledge-from-20260211-legacy-20260218-123505.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_123833_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-123833.md)
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_124909_md(07-memory/05-knowledge/general/knowledge-from-capability-gap-meta-methodology-20260216-20260218-124909.md)
+    07_memory_05_knowledge_world_summaries_2026_02_17_daily_brief_md(07-memory/05-knowledge/world/summaries/2026-02-17-daily-brief.md)
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_123505_md(07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123505.md)
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_124909_md(07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-124909.md)
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_123833_md(07-memory/05-knowledge/architecture/knowledge-from-architecture-hc-1-hybrid-cortex-20260216-20260218-123833.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_123505_md(07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123505.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_123505_md(07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123505.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_124909_md(07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-124909.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_123833_md(07-memory/05-knowledge/knowledge/knowledge-from-20260211-implicit-knowledge-20260218-123833.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_124909_md(07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-124909.md)
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_123833_md(07-memory/05-knowledge/knowledge/knowledge-from-knowledge-from-20260216-20260218-123833.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_123833_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123833.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_124909_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-124909.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_123505_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123505.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_123833_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123833.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_124909_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-124909.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_123505_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-coherence-convergence-20260216-20260218-123505.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_124909_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-124909.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_123833_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-neuroflow-sop-engine-20260216-20260218-123833.md)
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_123505_md(07-memory/05-knowledge/coding/knowledge-from-algorithm-sigma-decision-authorization-20260216-20260218-123505.md)
+    04_governance_INDEX_md(04-governance/INDEX.md)
+    01_philosophy_INDEX_md(01-philosophy/INDEX.md)
+    06_context_INDEX_md(06-context/INDEX.md)
+    06_context_01_rfc_active_todo_scan_report_md(06-context/01-rfc/active/todo-scan-report.md)
+    06_context_01_rfc_active_rfc_013_blocking_spec_archival_integrity_md(06-context/01-rfc/active/rfc-013-blocking-spec-archival-integrity.md)
+    06_context_01_rfc_active_todo_progress_md(06-context/01-rfc/active/todo-progress.md)
+    06_context_01_rfc_active_type_safety_review_md(06-context/01-rfc/active/type-safety-review.md)
+    06_context_01_rfc_active_test_status_md(06-context/01-rfc/active/test-status.md)
+    06_context_01_rfc_active_reviews_comprehensive_audit_system_review_20260217_md(06-context/01-rfc/active/reviews/comprehensive-audit-system-review-20260217.md)
+    06_context_01_rfc_active_reviews_rfc__technical_debt_governance__multi_role_review__20260217_md(06-context/01-rfc/active/reviews/rfc--technical-debt-governance--multi-role-review--20260217.md)
+    06_context_01_rfc_active_reviews_rfc_009_aiworker_review__20260217_md(06-context/01-rfc/active/reviews/rfc-009-aiworker-review--20260217.md)
+    06_context_01_rfc_active_reviews_governance_comprehensive_remediation_kiro_self_review_20260216_md(06-context/01-rfc/active/reviews/governance-comprehensive-remediation/kiro-self-review-20260216.md)
+    06_context_01_rfc_active_reviews_architecture_review_remediation_package_codex_self_review_20260217_md(06-context/01-rfc/active/reviews/architecture-review-remediation-package/codex-self-review-20260217.md)
+    06_context_01_rfc_active_reviews_architecture_review_remediation_package_codex_self_review__architecture_governance_hardening__20260217_md(06-context/01-rfc/active/reviews/architecture-review-remediation-package/codex-self-review--architecture-governance-hardening--20260217.md)
+    06_context_01_rfc_active_reviews_unfinished_proposals_status_reconciliation_codex_self_review_20260217_md(06-context/01-rfc/active/reviews/unfinished-proposals-status-reconciliation/codex-self-review-20260217.md)
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_20260217_md(06-context/01-rfc/active/reviews/self-check-hardening/codex-self-review-20260217.md)
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_p1_p2_20260217_md(06-context/01-rfc/active/reviews/self-check-hardening/codex-self-review-p1-p2-20260217.md)
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_residual_hygiene_legacy_links_20260217_md(06-context/01-rfc/active/reviews/self-check-hardening/codex-self-review-residual-hygiene-legacy-links-20260217.md)
+    05_actors_INDEX_md(05-actors/INDEX.md)
+    10_support_INDEX_md(10-support/INDEX.md)
+    _venv_lib_python3_14_site_packages_pyparsing_ai_best_practices_md(.venv/lib/python3.14/site-packages/pyparsing/ai/best-practices.md)
+    _venv_lib_python3_14_site_packages_anthropic_lib_foundry_md(.venv/lib/python3.14/site-packages/anthropic/lib/foundry.md)
+    _agent_architecture_md(.agent/architecture.md)
+    _agent_mcp_config_json(.agent/mcp-config.json)
+    _agent__shared_ui_ux_pro_max_scripts_design_system_py(.agent/.shared/ui-ux-pro-max/scripts/design_system.py)
+    _agent__shared_ui_ux_pro_max_scripts_core_py(.agent/.shared/ui-ux-pro-max/scripts/core.py)
+    _agent__shared_ui_ux_pro_max_scripts_search_py(.agent/.shared/ui-ux-pro-max/scripts/search.py)
+    _agent__shared_ui_ux_pro_max_data_products_csv(.agent/.shared/ui-ux-pro-max/data/products.csv)
+    _agent__shared_ui_ux_pro_max_data_web_interface_csv(.agent/.shared/ui-ux-pro-max/data/web-interface.csv)
+    _agent__shared_ui_ux_pro_max_data_icons_csv(.agent/.shared/ui-ux-pro-max/data/icons.csv)
+    _agent__shared_ui_ux_pro_max_data_landing_csv(.agent/.shared/ui-ux-pro-max/data/landing.csv)
+    _agent__shared_ui_ux_pro_max_data_ux_guidelines_csv(.agent/.shared/ui-ux-pro-max/data/ux-guidelines.csv)
+    _agent__shared_ui_ux_pro_max_data_typography_csv(.agent/.shared/ui-ux-pro-max/data/typography.csv)
+    _agent__shared_ui_ux_pro_max_data_prompts_csv(.agent/.shared/ui-ux-pro-max/data/prompts.csv)
+    _agent__shared_ui_ux_pro_max_data_styles_csv(.agent/.shared/ui-ux-pro-max/data/styles.csv)
+    _agent__shared_ui_ux_pro_max_data_charts_csv(.agent/.shared/ui-ux-pro-max/data/charts.csv)
+    _agent__shared_ui_ux_pro_max_data_colors_csv(.agent/.shared/ui-ux-pro-max/data/colors.csv)
+    _agent__shared_ui_ux_pro_max_data_react_performance_csv(.agent/.shared/ui-ux-pro-max/data/react-performance.csv)
+    _agent__shared_ui_ux_pro_max_data_ui_reasoning_csv(.agent/.shared/ui-ux-pro-max/data/ui-reasoning.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_swiftui_csv(.agent/.shared/ui-ux-pro-max/data/stacks/swiftui.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_nuxtjs_csv(.agent/.shared/ui-ux-pro-max/data/stacks/nuxtjs.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_svelte_csv(.agent/.shared/ui-ux-pro-max/data/stacks/svelte.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_jetpack_compose_csv(.agent/.shared/ui-ux-pro-max/data/stacks/jetpack-compose.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_react_csv(.agent/.shared/ui-ux-pro-max/data/stacks/react.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_react_native_csv(.agent/.shared/ui-ux-pro-max/data/stacks/react-native.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_vue_csv(.agent/.shared/ui-ux-pro-max/data/stacks/vue.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_html_tailwind_csv(.agent/.shared/ui-ux-pro-max/data/stacks/html-tailwind.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_nextjs_csv(.agent/.shared/ui-ux-pro-max/data/stacks/nextjs.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_nuxt_ui_csv(.agent/.shared/ui-ux-pro-max/data/stacks/nuxt-ui.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_flutter_csv(.agent/.shared/ui-ux-pro-max/data/stacks/flutter.csv)
+    _agent__shared_ui_ux_pro_max_data_stacks_shadcn_csv(.agent/.shared/ui-ux-pro-max/data/stacks/shadcn.csv)
+    _agent_workflows_debug_md(.agent/workflows/debug.md)
+    _agent_workflows_status_md(.agent/workflows/status.md)
+    _agent_workflows_deploy_md(.agent/workflows/deploy.md)
+    _agent_workflows_ui_ux_pro_max_md(.agent/workflows/ui-ux-pro-max.md)
+    _agent_workflows_create_md(.agent/workflows/create.md)
+    _agent_workflows_preview_md(.agent/workflows/preview.md)
+    _agent_workflows_plan_md(.agent/workflows/plan.md)
+    _agent_workflows_orchestrate_md(.agent/workflows/orchestrate.md)
+    _agent_workflows_test_md(.agent/workflows/test.md)
+    _agent_workflows_brainstorm_md(.agent/workflows/brainstorm.md)
+    _agent_workflows_enhance_md(.agent/workflows/enhance.md)
+    _agent_agents_orchestrator_md(.agent/agents/orchestrator.md)
+    _agent_agents_test_engineer_md(.agent/agents/test-engineer.md)
+    _agent_agents_game_developer_md(.agent/agents/game-developer.md)
+    _agent_agents_explorer_agent_md(.agent/agents/explorer-agent.md)
+    _agent_agents_debugger_md(.agent/agents/debugger.md)
+    _agent_agents_seo_specialist_md(.agent/agents/seo-specialist.md)
+    _agent_agents_database_architect_md(.agent/agents/database-architect.md)
+    _agent_agents_code_archaeologist_md(.agent/agents/code-archaeologist.md)
+    _agent_agents_devops_engineer_md(.agent/agents/devops-engineer.md)
+    _agent_agents_project_planner_md(.agent/agents/project-planner.md)
+    _agent_agents_product_manager_md(.agent/agents/product-manager.md)
+    _agent_agents_security_auditor_md(.agent/agents/security-auditor.md)
+    _agent_agents_frontend_specialist_md(.agent/agents/frontend-specialist.md)
+    _agent_agents_product_owner_md(.agent/agents/product-owner.md)
+    _agent_agents_performance_optimizer_md(.agent/agents/performance-optimizer.md)
+    _agent_agents_documentation_writer_md(.agent/agents/documentation-writer.md)
+    _agent_agents_qa_automation_engineer_md(.agent/agents/qa-automation-engineer.md)
+    _agent_agents_penetration_tester_md(.agent/agents/penetration-tester.md)
+    _agent_agents_backend_specialist_md(.agent/agents/backend-specialist.md)
+    _agent_agents_mobile_developer_md(.agent/agents/mobile-developer.md)
+    _agent_scripts_checklist_py(.agent/scripts/checklist.py)
+    _agent_scripts_session_manager_py(.agent/scripts/session_manager.py)
+    _agent_scripts_auto_preview_py(.agent/scripts/auto_preview.py)
+    _agent_scripts_verify_all_py(.agent/scripts/verify_all.py)
+    _agent_rules_gemini_md(.agent/rules/gemini.md)
+    _agent_skills_doc_md(.agent/skills/doc.md)
+    _agent_skills_mobile_design_mobile_design_thinking_md(.agent/skills/mobile-design/mobile-design-thinking.md)
+    _agent_skills_mobile_design_mobile_typography_md(.agent/skills/mobile-design/mobile-typography.md)
+    _agent_skills_mobile_design_mobile_performance_md(.agent/skills/mobile-design/mobile-performance.md)
+    _agent_skills_mobile_design_touch_psychology_md(.agent/skills/mobile-design/touch-psychology.md)
+    _agent_skills_mobile_design_decision_trees_md(.agent/skills/mobile-design/decision-trees.md)
+    _agent_skills_mobile_design_mobile_debugging_md(.agent/skills/mobile-design/mobile-debugging.md)
+    _agent_skills_mobile_design_platform_android_md(.agent/skills/mobile-design/platform-android.md)
+    _agent_skills_mobile_design_mobile_backend_md(.agent/skills/mobile-design/mobile-backend.md)
+    _agent_skills_mobile_design_platform_ios_md(.agent/skills/mobile-design/platform-ios.md)
+    _agent_skills_mobile_design_mobile_testing_md(.agent/skills/mobile-design/mobile-testing.md)
+    _agent_skills_mobile_design_mobile_color_system_md(.agent/skills/mobile-design/mobile-color-system.md)
+    _agent_skills_mobile_design_skill_md(.agent/skills/mobile-design/skill.md)
+    _agent_skills_mobile_design_mobile_navigation_md(.agent/skills/mobile-design/mobile-navigation.md)
+    _agent_skills_mobile_design_scripts_mobile_audit_py(.agent/skills/mobile-design/scripts/mobile_audit.py)
+    _agent_skills_seo_fundamentals_skill_md(.agent/skills/seo-fundamentals/skill.md)
+    _agent_skills_seo_fundamentals_scripts_seo_checker_py(.agent/skills/seo-fundamentals/scripts/seo_checker.py)
+    _agent_skills_vulnerability_scanner_checklists_md(.agent/skills/vulnerability-scanner/checklists.md)
+    _agent_skills_vulnerability_scanner_skill_md(.agent/skills/vulnerability-scanner/skill.md)
+    _agent_skills_vulnerability_scanner_scripts_security_scan_py(.agent/skills/vulnerability-scanner/scripts/security_scan.py)
+    _agent_skills_clean_code_skill_md(.agent/skills/clean-code/skill.md)
+    _agent_skills_server_management_skill_md(.agent/skills/server-management/skill.md)
+    _agent_skills_database_design_database_selection_md(.agent/skills/database-design/database-selection.md)
+    _agent_skills_database_design_migrations_md(.agent/skills/database-design/migrations.md)
+    _agent_skills_database_design_indexing_md(.agent/skills/database-design/indexing.md)
+    _agent_skills_database_design_skill_md(.agent/skills/database-design/skill.md)
+    _agent_skills_database_design_schema_design_md(.agent/skills/database-design/schema-design.md)
+    _agent_skills_database_design_orm_selection_md(.agent/skills/database-design/orm-selection.md)
+    _agent_skills_database_design_optimization_md(.agent/skills/database-design/optimization.md)
+    _agent_skills_database_design_scripts_schema_validator_py(.agent/skills/database-design/scripts/schema_validator.py)
+    _agent_skills_systematic_debugging_skill_md(.agent/skills/systematic-debugging/skill.md)
+    _agent_skills_web_design_guidelines_skill_md(.agent/skills/web-design-guidelines/skill.md)
+    _agent_skills_behavioral_modes_skill_md(.agent/skills/behavioral-modes/skill.md)
+    _agent_skills_powershell_windows_skill_md(.agent/skills/powershell-windows/skill.md)
+    _agent_skills_documentation_templates_skill_md(.agent/skills/documentation-templates/skill.md)
+    _agent_skills_i18n_localization_skill_md(.agent/skills/i18n-localization/skill.md)
+    _agent_skills_i18n_localization_scripts_i18n_checker_py(.agent/skills/i18n-localization/scripts/i18n_checker.py)
+    _agent_skills_testing_patterns_skill_md(.agent/skills/testing-patterns/skill.md)
+    _agent_skills_testing_patterns_scripts_test_runner_py(.agent/skills/testing-patterns/scripts/test_runner.py)
+    _agent_skills_plan_writing_skill_md(.agent/skills/plan-writing/skill.md)
+    _agent_skills_deployment_procedures_skill_md(.agent/skills/deployment-procedures/skill.md)
+    _agent_skills_performance_profiling_skill_md(.agent/skills/performance-profiling/skill.md)
+    _agent_skills_performance_profiling_scripts_lighthouse_audit_py(.agent/skills/performance-profiling/scripts/lighthouse_audit.py)
+    _agent_skills_architecture_examples_md(.agent/skills/architecture/examples.md)
+    _agent_skills_architecture_context_discovery_md(.agent/skills/architecture/context-discovery.md)
+    _agent_skills_architecture_pattern_selection_md(.agent/skills/architecture/pattern-selection.md)
+    _agent_skills_architecture_trade_off_analysis_md(.agent/skills/architecture/trade-off-analysis.md)
+    _agent_skills_architecture_skill_md(.agent/skills/architecture/skill.md)
+    _agent_skills_architecture_patterns_reference_md(.agent/skills/architecture/patterns-reference.md)
+    _agent_skills_brainstorming_dynamic_questioning_md(.agent/skills/brainstorming/dynamic-questioning.md)
+    _agent_skills_brainstorming_skill_md(.agent/skills/brainstorming/skill.md)
+    _agent_skills_tdd_workflow_skill_md(.agent/skills/tdd-workflow/skill.md)
+    _agent_skills_webapp_testing_skill_md(.agent/skills/webapp-testing/skill.md)
+    _agent_skills_webapp_testing_scripts_playwright_runner_py(.agent/skills/webapp-testing/scripts/playwright_runner.py)
+    _agent_skills_intelligent_routing_skill_md(.agent/skills/intelligent-routing/skill.md)
+    _agent_skills_code_review_checklist_skill_md(.agent/skills/code-review-checklist/skill.md)
+    _agent_skills_nextjs_react_expert_4_client_client_side_data_fetching_md(.agent/skills/nextjs-react-expert/4-client-client-side-data-fetching.md)
+    _agent_skills_nextjs_react_expert_7_js_javascript_performance_md(.agent/skills/nextjs-react-expert/7-js-javascript-performance.md)
+    _agent_skills_nextjs_react_expert_1_async_eliminating_waterfalls_md(.agent/skills/nextjs-react-expert/1-async-eliminating-waterfalls.md)
+    _agent_skills_nextjs_react_expert_5_rerender_re_render_optimization_md(.agent/skills/nextjs-react-expert/5-rerender-re-render-optimization.md)
+    _agent_skills_nextjs_react_expert_6_rendering_rendering_performance_md(.agent/skills/nextjs-react-expert/6-rendering-rendering-performance.md)
+    _agent_skills_nextjs_react_expert_3_server_server_side_performance_md(.agent/skills/nextjs-react-expert/3-server-server-side-performance.md)
+    _agent_skills_nextjs_react_expert_skill_md(.agent/skills/nextjs-react-expert/skill.md)
+    _agent_skills_nextjs_react_expert_2_bundle_bundle_size_optimization_md(.agent/skills/nextjs-react-expert/2-bundle-bundle-size-optimization.md)
+    _agent_skills_nextjs_react_expert_8_advanced_advanced_patterns_md(.agent/skills/nextjs-react-expert/8-advanced-advanced-patterns.md)
+    _agent_skills_nextjs_react_expert_scripts_convert_rules_py(.agent/skills/nextjs-react-expert/scripts/convert_rules.py)
+    _agent_skills_nextjs_react_expert_scripts_react_performance_checker_py(.agent/skills/nextjs-react-expert/scripts/react_performance_checker.py)
+    _agent_skills_frontend_design_color_system_md(.agent/skills/frontend-design/color-system.md)
+    _agent_skills_frontend_design_decision_trees_md(.agent/skills/frontend-design/decision-trees.md)
+    _agent_skills_frontend_design_typography_system_md(.agent/skills/frontend-design/typography-system.md)
+    _agent_skills_frontend_design_motion_graphics_md(.agent/skills/frontend-design/motion-graphics.md)
+    _agent_skills_frontend_design_skill_md(.agent/skills/frontend-design/skill.md)
+    _agent_skills_frontend_design_animation_guide_md(.agent/skills/frontend-design/animation-guide.md)
+    _agent_skills_frontend_design_ux_psychology_md(.agent/skills/frontend-design/ux-psychology.md)
+    _agent_skills_frontend_design_visual_effects_md(.agent/skills/frontend-design/visual-effects.md)
+    _agent_skills_frontend_design_scripts_ux_audit_py(.agent/skills/frontend-design/scripts/ux_audit.py)
+    _agent_skills_frontend_design_scripts_accessibility_checker_py(.agent/skills/frontend-design/scripts/accessibility_checker.py)
+    _agent_skills_tailwind_patterns_skill_md(.agent/skills/tailwind-patterns/skill.md)
+    _agent_skills_api_patterns_versioning_md(.agent/skills/api-patterns/versioning.md)
+    _agent_skills_api_patterns_trpc_md(.agent/skills/api-patterns/trpc.md)
+    _agent_skills_api_patterns_rate_limiting_md(.agent/skills/api-patterns/rate-limiting.md)
+    _agent_skills_api_patterns_api_style_md(.agent/skills/api-patterns/api-style.md)
+    _agent_skills_api_patterns_auth_md(.agent/skills/api-patterns/auth.md)
+    _agent_skills_api_patterns_skill_md(.agent/skills/api-patterns/skill.md)
+    _agent_skills_api_patterns_graphql_md(.agent/skills/api-patterns/graphql.md)
+    _agent_skills_api_patterns_documentation_md(.agent/skills/api-patterns/documentation.md)
+    _agent_skills_api_patterns_response_md(.agent/skills/api-patterns/response.md)
+    _agent_skills_api_patterns_rest_md(.agent/skills/api-patterns/rest.md)
+    _agent_skills_api_patterns_security_testing_md(.agent/skills/api-patterns/security-testing.md)
+    _agent_skills_api_patterns_scripts_api_validator_py(.agent/skills/api-patterns/scripts/api_validator.py)
+    _agent_skills_game_development_skill_md(.agent/skills/game-development/skill.md)
+    _agent_skills_game_development_mobile_games_skill_md(.agent/skills/game-development/mobile-games/skill.md)
+    _agent_skills_game_development_web_games_skill_md(.agent/skills/game-development/web-games/skill.md)
+    _agent_skills_game_development_vr_ar_skill_md(.agent/skills/game-development/vr-ar/skill.md)
+    _agent_skills_game_development_2d_games_skill_md(.agent/skills/game-development/2d-games/skill.md)
+    _agent_skills_game_development_pc_games_skill_md(.agent/skills/game-development/pc-games/skill.md)
+    _agent_skills_game_development_game_design_skill_md(.agent/skills/game-development/game-design/skill.md)
+    _agent_skills_game_development_3d_games_skill_md(.agent/skills/game-development/3d-games/skill.md)
+    _agent_skills_game_development_multiplayer_skill_md(.agent/skills/game-development/multiplayer/skill.md)
+    _agent_skills_game_development_game_audio_skill_md(.agent/skills/game-development/game-audio/skill.md)
+    _agent_skills_game_development_game_art_skill_md(.agent/skills/game-development/game-art/skill.md)
+    _agent_skills_red_team_tactics_skill_md(.agent/skills/red-team-tactics/skill.md)
+    _agent_skills_mcp_builder_skill_md(.agent/skills/mcp-builder/skill.md)
+    _agent_skills_nodejs_best_practices_skill_md(.agent/skills/nodejs-best-practices/skill.md)
+    _agent_skills_rust_pro_skill_md(.agent/skills/rust-pro/skill.md)
+    _agent_skills_python_patterns_skill_md(.agent/skills/python-patterns/skill.md)
+    _agent_skills_geo_fundamentals_skill_md(.agent/skills/geo-fundamentals/skill.md)
+    _agent_skills_geo_fundamentals_scripts_geo_checker_py(.agent/skills/geo-fundamentals/scripts/geo_checker.py)
+    _agent_skills_parallel_agents_skill_md(.agent/skills/parallel-agents/skill.md)
+    _agent_skills_bash_linux_skill_md(.agent/skills/bash-linux/skill.md)
+    _agent_skills_lint_and_validate_skill_md(.agent/skills/lint-and-validate/skill.md)
+    _agent_skills_lint_and_validate_scripts_lint_runner_py(.agent/skills/lint-and-validate/scripts/lint_runner.py)
+    _agent_skills_lint_and_validate_scripts_type_coverage_py(.agent/skills/lint-and-validate/scripts/type_coverage.py)
+    _agent_skills_app_builder_project_detection_md(.agent/skills/app-builder/project-detection.md)
+    _agent_skills_app_builder_feature_building_md(.agent/skills/app-builder/feature-building.md)
+    _agent_skills_app_builder_tech_stack_md(.agent/skills/app-builder/tech-stack.md)
+    _agent_skills_app_builder_skill_md(.agent/skills/app-builder/skill.md)
+    _agent_skills_app_builder_agent_coordination_md(.agent/skills/app-builder/agent-coordination.md)
+    _agent_skills_app_builder_scaffolding_md(.agent/skills/app-builder/scaffolding.md)
+    _agent_skills_app_builder_templates_skill_md(.agent/skills/app-builder/templates/skill.md)
+    _agent_skills_app_builder_templates_cli_tool_template_md(.agent/skills/app-builder/templates/cli-tool/template.md)
+    _agent_skills_app_builder_templates_monorepo_turborepo_template_md(.agent/skills/app-builder/templates/monorepo-turborepo/template.md)
+    _agent_skills_app_builder_templates_electron_desktop_template_md(.agent/skills/app-builder/templates/electron-desktop/template.md)
+    _agent_skills_app_builder_templates_nextjs_static_template_md(.agent/skills/app-builder/templates/nextjs-static/template.md)
+    _agent_skills_app_builder_templates_python_fastapi_template_md(.agent/skills/app-builder/templates/python-fastapi/template.md)
+    _agent_skills_app_builder_templates_astro_static_template_md(.agent/skills/app-builder/templates/astro-static/template.md)
+    _agent_skills_app_builder_templates_nextjs_saas_template_md(.agent/skills/app-builder/templates/nextjs-saas/template.md)
+    _agent_skills_app_builder_templates_chrome_extension_template_md(.agent/skills/app-builder/templates/chrome-extension/template.md)
+    _agent_skills_app_builder_templates_express_api_template_md(.agent/skills/app-builder/templates/express-api/template.md)
+    _agent_skills_app_builder_templates_flutter_app_template_md(.agent/skills/app-builder/templates/flutter-app/template.md)
+    _agent_skills_app_builder_templates_nextjs_fullstack_template_md(.agent/skills/app-builder/templates/nextjs-fullstack/template.md)
+    _agent_skills_app_builder_templates_react_native_app_template_md(.agent/skills/app-builder/templates/react-native-app/template.md)
+    _agent_skills_app_builder_templates_nuxt_app_template_md(.agent/skills/app-builder/templates/nuxt-app/template.md)
+    mkdocs_mkdocs_yml(mkdocs/mkdocs.yml)
+    _brain_audit_py(_brain/audit.py)
+    _brain_maintenance_py(_brain/maintenance.py)
+    _brain_rbac_py(_brain/rbac.py)
+    _brain_cedar_py(_brain/cedar.py)
+    99_backup_legacy_docs_20260218_docs_INDEX_md(99-backup/legacy-docs-20260218/docs/INDEX.md)
+    99_backup_legacy_docs_20260218_docs_04_guide_INDEX_md(99-backup/legacy-docs-20260218/docs/04-guide/INDEX.md)
+    99_backup_legacy_docs_20260218_docs_05_modules_implementation_md(99-backup/legacy-docs-20260218/docs/05-modules/implementation.md)
+    99_backup_legacy_docs_20260218_docs_05_modules_INDEX_md(99-backup/legacy-docs-20260218/docs/05-modules/INDEX.md)
+    99_backup_legacy_docs_20260218_docs_01_vision_INDEX_md(99-backup/legacy-docs-20260218/docs/01-vision/INDEX.md)
+    99_backup_legacy_docs_20260218_docs_03_features_INDEX_md(99-backup/legacy-docs-20260218/docs/03-features/INDEX.md)
+    99_backup_legacy_docs_20260218_docs_02_design_INDEX_md(99-backup/legacy-docs-20260218/docs/02-design/INDEX.md)
+    L_3 --> L_2
+    L_2 --> L_1
+    L_1 --> L0
+    L0 --> L1
+    L1 --> L2
+    L2 --> L3
+    L3 --> L4
+    L_2 --> 00_origin
+    L_1 --> 01_philosophy
+    L0 --> 02_heaven
+    L1 --> 03_vision
+    L2 --> 04_governance
+    L3 --> 05_actors
+    L3 --> 06_context
+    L3 --> 07_memory
+    L4 --> 08_infrastructure
+    L4 --> 09_output
+    L4 --> 10_support
+    08_infrastructure --> 08_infrastructure_02_systems_zeroclaw
+    08_infrastructure --> 08_infrastructure_02_systems_memex
+    08_infrastructure --> 08_infrastructure_02_systems_genesis_cortex
+    02_heaven --> 04_governance
+    02_heaven --> 05_actors
+    04_governance --> 05_actors
+    HierarchyEmergence --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine
+    HierarchyEmergence --> 08_infrastructure_02_systems_cortex_cortex_py_Cortex
+    RelationPrimitive --> 08_infrastructure_02_systems_matrix_matrix_py_Edge
+    ConstraintPropagation --> 08_infrastructure_02_systems_matrix_law_parser_py_LawParser
+    ConstraintPropagation --> 08_infrastructure_02_systems_matrix_judge_py_Judge
+    BootstrapVerification --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_scan_reality
+    BootstrapVerification --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_load_semantic_mappings
+    TriadicStructure --> 08_infrastructure_02_systems_cortex_cortex_py_Cortex
+    BoundaryCognition --> 08_infrastructure_02_systems_antibody_bots_compliance_officer_py_ComplianceOfficer
+    EvolutionaryOpenness --> 08_infrastructure_02_systems_skillforge_skillforge_py_SkillForge
+    EvolutionaryOpenness --> 08_infrastructure_02_systems_cortex_egmp_py_EGMPEngine
+    02_heaven --> R1
+    02_heaven --> R2
+    02_heaven --> R3
+    02_heaven --> R4
+    00_origin --> INDEX
+    00_origin --> AGENTS
+    00_origin --> goals_system
+    00_origin --> north_star
+    00_origin --> development_blueprint
+    00_origin --> vision_manifesto
+    00_origin --> meta_vision
+    00_origin --> physics
+    00_origin --> biology
+    00_origin --> 0
+    00_origin --> 7
+    00_origin --> patterns
+    00_origin --> primitives
+    00_origin --> test_suite
+    00_origin --> axioms
+    00_origin --> external_anchor
+    00_origin --> generation
+    00_origin --> operators
+    00_origin --> legacy_mechanism
+    00_origin --> identity_definition
+    00_origin --> value_anchors
+    03_vision_INDEX_md -.->|Violates| R4
+    08_infrastructure_INDEX_md -.->|Violates| R4
+    08_infrastructure_02_systems_zeroclaw_INDEX_md -.->|Violates| R4
+    08_infrastructure_02_systems_governance_constraints__init__md -.->|Violates| R4
+    08_infrastructure_02_systems_memex_INDEX_md -.->|Violates| R4
+    00_origin_INDEX_md -.->|Violates| R4
+    00_origin_01_declarations_INDEX_md -.->|Violates| R4
+    02_heaven_INDEX_md -.->|Violates| R4
+    07_memory_INDEX_md -.->|Violates| R4
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_research_knowledge_from_research_nl_1_neural_link_protocol_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_neuroflow_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_comprehensive_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_meta_cognition_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_ui_1_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_20260211_legacy_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_general_knowledge_from_capability_gap_meta_methodology_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_world_summaries_2026_02_17_daily_brief_md -.->|Violates| R4
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_architecture_knowledge_from_architecture_hc_1_hybrid_cortex_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_20260211_implicit_knowledge_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_knowledge_knowledge_from_knowledge_from_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_coherence_convergence_20260216_20260218_123505_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_124909_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_neuroflow_sop_engine_20260216_20260218_123833_md -.->|Violates| R4
+    07_memory_05_knowledge_coding_knowledge_from_algorithm_sigma_decision_authorization_20260216_20260218_123505_md -.->|Violates| R4
+    04_governance_INDEX_md -.->|Violates| R4
+    01_philosophy_INDEX_md -.->|Violates| R4
+    06_context_INDEX_md -.->|Violates| R4
+    06_context_01_rfc_active_todo_scan_report_md -.->|Violates| R4
+    06_context_01_rfc_active_rfc_013_blocking_spec_archival_integrity_md -.->|Violates| R4
+    06_context_01_rfc_active_todo_progress_md -.->|Violates| R4
+    06_context_01_rfc_active_type_safety_review_md -.->|Violates| R4
+    06_context_01_rfc_active_test_status_md -.->|Violates| R4
+    06_context_01_rfc_active_reviews_comprehensive_audit_system_review_20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_rfc__technical_debt_governance__multi_role_review__20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_rfc_009_aiworker_review__20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_governance_comprehensive_remediation_kiro_self_review_20260216_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_architecture_review_remediation_package_codex_self_review_20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_architecture_review_remediation_package_codex_self_review__architecture_governance_hardening__20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_unfinished_proposals_status_reconciliation_codex_self_review_20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_p1_p2_20260217_md -.->|Violates| R2
+    06_context_01_rfc_active_reviews_self_check_hardening_codex_self_review_residual_hygiene_legacy_links_20260217_md -.->|Violates| R2
+    05_actors_INDEX_md -.->|Violates| R4
+    10_support_INDEX_md -.->|Violates| R4
+    _venv_lib_python3_14_site_packages_pyparsing_ai_best_practices_md -.->|Violates| R2
+    _venv_lib_python3_14_site_packages_pyparsing_ai_best_practices_md -.->|Violates| R4
+    _venv_lib_python3_14_site_packages_anthropic_lib_foundry_md -.->|Violates| R2
+    _venv_lib_python3_14_site_packages_anthropic_lib_foundry_md -.->|Violates| R4
+    _agent_architecture_md -.->|Violates| R3
+    _agent_mcp_config_json -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_scripts_design_system_py -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_scripts_core_py -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_scripts_search_py -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_products_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_web_interface_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_icons_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_landing_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_ux_guidelines_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_typography_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_prompts_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_styles_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_charts_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_colors_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_react_performance_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_ui_reasoning_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_swiftui_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_nuxtjs_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_svelte_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_jetpack_compose_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_react_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_react_native_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_vue_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_html_tailwind_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_nextjs_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_nuxt_ui_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_flutter_csv -.->|Violates| R3
+    _agent__shared_ui_ux_pro_max_data_stacks_shadcn_csv -.->|Violates| R3
+    _agent_workflows_debug_md -.->|Violates| R3
+    _agent_workflows_status_md -.->|Violates| R3
+    _agent_workflows_deploy_md -.->|Violates| R3
+    _agent_workflows_ui_ux_pro_max_md -.->|Violates| R3
+    _agent_workflows_create_md -.->|Violates| R3
+    _agent_workflows_preview_md -.->|Violates| R3
+    _agent_workflows_plan_md -.->|Violates| R3
+    _agent_workflows_orchestrate_md -.->|Violates| R3
+    _agent_workflows_test_md -.->|Violates| R3
+    _agent_workflows_brainstorm_md -.->|Violates| R3
+    _agent_workflows_enhance_md -.->|Violates| R3
+    _agent_agents_orchestrator_md -.->|Violates| R3
+    _agent_agents_test_engineer_md -.->|Violates| R3
+    _agent_agents_game_developer_md -.->|Violates| R3
+    _agent_agents_explorer_agent_md -.->|Violates| R3
+    _agent_agents_debugger_md -.->|Violates| R3
+    _agent_agents_seo_specialist_md -.->|Violates| R3
+    _agent_agents_database_architect_md -.->|Violates| R3
+    _agent_agents_code_archaeologist_md -.->|Violates| R3
+    _agent_agents_devops_engineer_md -.->|Violates| R3
+    _agent_agents_project_planner_md -.->|Violates| R3
+    _agent_agents_product_manager_md -.->|Violates| R3
+    _agent_agents_security_auditor_md -.->|Violates| R3
+    _agent_agents_frontend_specialist_md -.->|Violates| R3
+    _agent_agents_product_owner_md -.->|Violates| R3
+    _agent_agents_performance_optimizer_md -.->|Violates| R3
+    _agent_agents_documentation_writer_md -.->|Violates| R3
+    _agent_agents_qa_automation_engineer_md -.->|Violates| R3
+    _agent_agents_penetration_tester_md -.->|Violates| R3
+    _agent_agents_backend_specialist_md -.->|Violates| R3
+    _agent_agents_mobile_developer_md -.->|Violates| R3
+    _agent_scripts_checklist_py -.->|Violates| R3
+    _agent_scripts_session_manager_py -.->|Violates| R3
+    _agent_scripts_auto_preview_py -.->|Violates| R3
+    _agent_scripts_verify_all_py -.->|Violates| R3
+    _agent_rules_gemini_md -.->|Violates| R3
+    _agent_skills_doc_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_design_thinking_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_typography_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_performance_md -.->|Violates| R3
+    _agent_skills_mobile_design_touch_psychology_md -.->|Violates| R3
+    _agent_skills_mobile_design_decision_trees_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_debugging_md -.->|Violates| R3
+    _agent_skills_mobile_design_platform_android_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_backend_md -.->|Violates| R3
+    _agent_skills_mobile_design_platform_ios_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_testing_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_color_system_md -.->|Violates| R3
+    _agent_skills_mobile_design_skill_md -.->|Violates| R3
+    _agent_skills_mobile_design_mobile_navigation_md -.->|Violates| R3
+    _agent_skills_mobile_design_scripts_mobile_audit_py -.->|Violates| R3
+    _agent_skills_seo_fundamentals_skill_md -.->|Violates| R3
+    _agent_skills_seo_fundamentals_scripts_seo_checker_py -.->|Violates| R3
+    _agent_skills_vulnerability_scanner_checklists_md -.->|Violates| R3
+    _agent_skills_vulnerability_scanner_skill_md -.->|Violates| R3
+    _agent_skills_vulnerability_scanner_scripts_security_scan_py -.->|Violates| R3
+    _agent_skills_clean_code_skill_md -.->|Violates| R3
+    _agent_skills_server_management_skill_md -.->|Violates| R3
+    _agent_skills_database_design_database_selection_md -.->|Violates| R3
+    _agent_skills_database_design_migrations_md -.->|Violates| R3
+    _agent_skills_database_design_indexing_md -.->|Violates| R3
+    _agent_skills_database_design_skill_md -.->|Violates| R3
+    _agent_skills_database_design_schema_design_md -.->|Violates| R3
+    _agent_skills_database_design_orm_selection_md -.->|Violates| R3
+    _agent_skills_database_design_optimization_md -.->|Violates| R3
+    _agent_skills_database_design_scripts_schema_validator_py -.->|Violates| R3
+    _agent_skills_systematic_debugging_skill_md -.->|Violates| R3
+    _agent_skills_web_design_guidelines_skill_md -.->|Violates| R3
+    _agent_skills_behavioral_modes_skill_md -.->|Violates| R3
+    _agent_skills_powershell_windows_skill_md -.->|Violates| R3
+    _agent_skills_documentation_templates_skill_md -.->|Violates| R3
+    _agent_skills_i18n_localization_skill_md -.->|Violates| R3
+    _agent_skills_i18n_localization_scripts_i18n_checker_py -.->|Violates| R3
+    _agent_skills_testing_patterns_skill_md -.->|Violates| R3
+    _agent_skills_testing_patterns_scripts_test_runner_py -.->|Violates| R3
+    _agent_skills_plan_writing_skill_md -.->|Violates| R3
+    _agent_skills_deployment_procedures_skill_md -.->|Violates| R3
+    _agent_skills_performance_profiling_skill_md -.->|Violates| R3
+    _agent_skills_performance_profiling_scripts_lighthouse_audit_py -.->|Violates| R3
+    _agent_skills_architecture_examples_md -.->|Violates| R3
+    _agent_skills_architecture_context_discovery_md -.->|Violates| R3
+    _agent_skills_architecture_pattern_selection_md -.->|Violates| R3
+    _agent_skills_architecture_trade_off_analysis_md -.->|Violates| R3
+    _agent_skills_architecture_skill_md -.->|Violates| R3
+    _agent_skills_architecture_patterns_reference_md -.->|Violates| R3
+    _agent_skills_brainstorming_dynamic_questioning_md -.->|Violates| R3
+    _agent_skills_brainstorming_skill_md -.->|Violates| R3
+    _agent_skills_tdd_workflow_skill_md -.->|Violates| R3
+    _agent_skills_webapp_testing_skill_md -.->|Violates| R3
+    _agent_skills_webapp_testing_scripts_playwright_runner_py -.->|Violates| R3
+    _agent_skills_intelligent_routing_skill_md -.->|Violates| R3
+    _agent_skills_code_review_checklist_skill_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_4_client_client_side_data_fetching_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_7_js_javascript_performance_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_1_async_eliminating_waterfalls_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_5_rerender_re_render_optimization_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_6_rendering_rendering_performance_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_3_server_server_side_performance_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_skill_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_2_bundle_bundle_size_optimization_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_8_advanced_advanced_patterns_md -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_scripts_convert_rules_py -.->|Violates| R3
+    _agent_skills_nextjs_react_expert_scripts_react_performance_checker_py -.->|Violates| R3
+    _agent_skills_frontend_design_color_system_md -.->|Violates| R3
+    _agent_skills_frontend_design_decision_trees_md -.->|Violates| R3
+    _agent_skills_frontend_design_typography_system_md -.->|Violates| R3
+    _agent_skills_frontend_design_motion_graphics_md -.->|Violates| R3
+    _agent_skills_frontend_design_skill_md -.->|Violates| R3
+    _agent_skills_frontend_design_animation_guide_md -.->|Violates| R3
+    _agent_skills_frontend_design_ux_psychology_md -.->|Violates| R3
+    _agent_skills_frontend_design_visual_effects_md -.->|Violates| R3
+    _agent_skills_frontend_design_scripts_ux_audit_py -.->|Violates| R3
+    _agent_skills_frontend_design_scripts_accessibility_checker_py -.->|Violates| R3
+    _agent_skills_tailwind_patterns_skill_md -.->|Violates| R3
+    _agent_skills_api_patterns_versioning_md -.->|Violates| R3
+    _agent_skills_api_patterns_trpc_md -.->|Violates| R3
+    _agent_skills_api_patterns_rate_limiting_md -.->|Violates| R3
+    _agent_skills_api_patterns_api_style_md -.->|Violates| R3
+    _agent_skills_api_patterns_auth_md -.->|Violates| R3
+    _agent_skills_api_patterns_skill_md -.->|Violates| R3
+    _agent_skills_api_patterns_graphql_md -.->|Violates| R3
+    _agent_skills_api_patterns_documentation_md -.->|Violates| R3
+    _agent_skills_api_patterns_response_md -.->|Violates| R3
+    _agent_skills_api_patterns_rest_md -.->|Violates| R3
+    _agent_skills_api_patterns_security_testing_md -.->|Violates| R3
+    _agent_skills_api_patterns_scripts_api_validator_py -.->|Violates| R3
+    _agent_skills_game_development_skill_md -.->|Violates| R3
+    _agent_skills_game_development_mobile_games_skill_md -.->|Violates| R3
+    _agent_skills_game_development_web_games_skill_md -.->|Violates| R3
+    _agent_skills_game_development_vr_ar_skill_md -.->|Violates| R3
+    _agent_skills_game_development_2d_games_skill_md -.->|Violates| R3
+    _agent_skills_game_development_pc_games_skill_md -.->|Violates| R3
+    _agent_skills_game_development_game_design_skill_md -.->|Violates| R3
+    _agent_skills_game_development_3d_games_skill_md -.->|Violates| R3
+    _agent_skills_game_development_multiplayer_skill_md -.->|Violates| R3
+    _agent_skills_game_development_game_audio_skill_md -.->|Violates| R3
+    _agent_skills_game_development_game_art_skill_md -.->|Violates| R3
+    _agent_skills_red_team_tactics_skill_md -.->|Violates| R3
+    _agent_skills_mcp_builder_skill_md -.->|Violates| R3
+    _agent_skills_nodejs_best_practices_skill_md -.->|Violates| R3
+    _agent_skills_rust_pro_skill_md -.->|Violates| R3
+    _agent_skills_python_patterns_skill_md -.->|Violates| R3
+    _agent_skills_geo_fundamentals_skill_md -.->|Violates| R3
+    _agent_skills_geo_fundamentals_scripts_geo_checker_py -.->|Violates| R3
+    _agent_skills_parallel_agents_skill_md -.->|Violates| R3
+    _agent_skills_bash_linux_skill_md -.->|Violates| R3
+    _agent_skills_lint_and_validate_skill_md -.->|Violates| R3
+    _agent_skills_lint_and_validate_skill_md -.->|Violates| R4
+    _agent_skills_lint_and_validate_scripts_lint_runner_py -.->|Violates| R3
+    _agent_skills_lint_and_validate_scripts_type_coverage_py -.->|Violates| R3
+    _agent_skills_app_builder_project_detection_md -.->|Violates| R3
+    _agent_skills_app_builder_feature_building_md -.->|Violates| R3
+    _agent_skills_app_builder_tech_stack_md -.->|Violates| R3
+    _agent_skills_app_builder_skill_md -.->|Violates| R3
+    _agent_skills_app_builder_agent_coordination_md -.->|Violates| R3
+    _agent_skills_app_builder_scaffolding_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_skill_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_cli_tool_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_monorepo_turborepo_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_electron_desktop_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_nextjs_static_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_python_fastapi_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_astro_static_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_nextjs_saas_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_chrome_extension_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_express_api_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_flutter_app_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_nextjs_fullstack_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_react_native_app_template_md -.->|Violates| R3
+    _agent_skills_app_builder_templates_nuxt_app_template_md -.->|Violates| R3
+    mkdocs_mkdocs_yml -.->|Violates| R3
+    _brain_audit_py -.->|Violates| R3
+    _brain_maintenance_py -.->|Violates| R3
+    _brain_rbac_py -.->|Violates| R3
+    _brain_cedar_py -.->|Violates| R3
+    99_backup_legacy_docs_20260218_docs_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_INDEX_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_04_guide_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_04_guide_INDEX_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_05_modules_implementation_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_05_modules_implementation_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_05_modules_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_05_modules_INDEX_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_01_vision_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_01_vision_INDEX_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_03_features_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_03_features_INDEX_md -.->|Violates| R4
+    99_backup_legacy_docs_20260218_docs_02_design_INDEX_md -.->|Violates| R2
+    99_backup_legacy_docs_20260218_docs_02_design_INDEX_md -.->|Violates| R4
+    HierarchyEmergence --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine
+    HierarchyEmergence --> 08_infrastructure_02_systems_cortex_cortex_py_Cortex
+    RelationPrimitive --> 08_infrastructure_02_systems_matrix_matrix_py_Edge
+    ConstraintPropagation --> 08_infrastructure_02_systems_matrix_law_parser_py_LawParser
+    ConstraintPropagation --> 08_infrastructure_02_systems_matrix_judge_py_Judge
+    BootstrapVerification --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_scan_reality
+    BootstrapVerification --> 08_infrastructure_02_systems_matrix_matrix_py_MatrixEngine_load_semantic_mappings
+    TriadicStructure --> 08_infrastructure_02_systems_cortex_cortex_py_Cortex
+    BoundaryCognition --> 08_infrastructure_02_systems_antibody_bots_compliance_officer_py_ComplianceOfficer
+    EvolutionaryOpenness --> 08_infrastructure_02_systems_skillforge_skillforge_py_SkillForge
+    EvolutionaryOpenness --> 08_infrastructure_02_systems_cortex_egmp_py_EGMPEngine

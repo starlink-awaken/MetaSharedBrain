@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Ten-Pillar Dynamic Matrix Schema",
+  "type": "object",
+  "properties": {
+    "nodes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MatrixNode"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MatrixRelation"
+      }
+    }
+  },
+  "definitions": {
+    "MatrixNode": {
+      "type": "object",
+      "required": ["id", "pillar", "layer", "name", "type", "status"],
+      "properties": {
+        "id": { "type": "string" },
+        "pillar": { "type": "integer", "minimum": 0, "maximum": 9 },
+        "layer": { "type": "integer", "minimum": 0, "maximum": 4, "description": "0:Concept, 1:Spec, 2:Impl, 3:Runtime, 4:Evolution" },
+        "name": { "type": "string" },
+        "type": { "enum": ["VISION", "PHILOSOPHY", "RULE", "STRATEGY", "GOVERNANCE", "AGENT", "CONTEXT", "KNOWLEDGE", "INFRA", "OUTPUT"] },
+        "status": { "enum": ["DRAFT", "ACTIVE", "DEPRECATED", "ARCHIVED"] }
+      }
+    },
+    "MatrixRelation": {
+      "type": "object",
+      "required": ["source", "target", "relation_type"],
+      "properties": {
+        "source": { "type": "string" },
+        "target": { "type": "string" },
+        "relation_type": { "enum": ["DEFINES", "IMPLEMENTS", "DEPENDS_ON", "EVOLVES_FROM", "CONSTRANS", "REFERENCES", "COMPOSES"] },
+        "strength": { "type": "number", "minimum": 0, "maximum": 1, "default": 1.0 }
+      }
+    }
+  }
+}

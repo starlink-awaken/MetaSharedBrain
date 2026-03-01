@@ -1,0 +1,71 @@
+---
+Type: Configuration
+Status: ACTIVE
+Version: "1.0"
+Owner: "@Prime"
+Authority: 04-governance/INDEX.md
+Created: "2026-02-18"
+Updated: "2026-02-18"
+Layer: L4
+Constraint: REQUIRED
+---
+
+tiers:
+  reasoning:
+    strategy: "performance"
+    group:
+      - id: "deepseek-reasoner"
+        provider: "openai-compatible"
+        base_url: "https://api.deepseek.com/v1"
+        priority: 1
+      - id: "qwen-max"
+        provider: "openai-compatible"
+        base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+        priority: 2
+      - id: "glm-4-0520"
+        provider: "openai-compatible"
+        base_url: "https://open.bigmodel.cn/api/paas/v4"
+        priority: 3
+      - id: "gemini-1.5-pro"
+        provider: "vertex-ai"
+        priority: 4
+
+  operational:
+    strategy: "balanced"
+    group:
+      - id: "deepseek-chat"
+        provider: "openai-compatible"
+        base_url: "https://api.deepseek.com/v1"
+        priority: 1
+      - id: "Qwen/Qwen2.5-Coder-32B-Instruct"
+        provider: "openai-compatible"
+        base_url: "https://api.siliconflow.cn/v1"
+        priority: 2
+      - id: "ep-doubao-pro-32k"
+        provider: "openai-compatible"
+        base_url: "https://ark.cn-beijing.volces.com/api/v3"
+        priority: 3
+      - id: "gemini-1.5-flash"
+        provider: "vertex-ai"
+        priority: 4
+
+  reflex:
+    strategy: "economical"
+    group:
+      - id: "glm-4-flash"
+        provider: "openai-compatible"
+        base_url: "https://open.bigmodel.cn/api/paas/v4"
+        priority: 1
+      - id: "ep-doubao-lite-32k"
+        provider: "openai-compatible"
+        base_url: "https://ark.cn-beijing.volces.com/api/v3"
+        priority: 2
+      - id: "abab6.5s-chat"
+        provider: "openai-compatible"
+        base_url: "https://api.minimax.chat/v1"
+        priority: 3
+
+failover:
+  max_retries: 2
+  timeout_ms: 15000
+  backoff_factor: 1.5

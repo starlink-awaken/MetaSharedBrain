@@ -1,0 +1,24 @@
+# SharedBrain Core Dependencies (V5.2)
+# ==========================================
+
+# 1. Logic & Processing
+pyyaml>=6.0.1
+jsonschema>=4.17.3
+jinja2>=3.1.2
+
+# 2. Database & Storage
+# sqlite3 is part of the standard library, but we list it for context
+# future support for vector extensions:
+# sqlite-vec>=0.1.0 
+
+# 3. System & Networking
+psutil>=5.9.5
+requests>=2.32.0  # Kept for non-sovereign external API integrations
+uvicorn>=0.22.0
+fastapi>=0.95.2
+websockets>=11.0.3
+
+# 4. Utilities
+cryptography>=41.0.0
+python-dotenv>=1.0.0
+sentence-transformers>=2.7.0

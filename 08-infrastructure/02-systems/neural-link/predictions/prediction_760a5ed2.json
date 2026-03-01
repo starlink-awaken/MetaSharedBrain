@@ -1,0 +1,9 @@
+{
+  "id": "760a5ed2-b712-429b-9fc3-20ba3f658e93",
+  "context_id": "c24593b9-9157-40d0-8d12-fd7b34b0bf64",
+  "intent": "research",
+  "confidence": 0.6,
+  "reasoning": "Matched 1 keyword(s) for research",
+  "suggestion": "search_knowledge_base",
+  "timestamp": "2026-02-25T00:40:08.354528"
+}

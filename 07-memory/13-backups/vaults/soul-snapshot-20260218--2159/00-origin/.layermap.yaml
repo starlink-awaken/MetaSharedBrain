@@ -1,0 +1,15 @@
+Layer: "L-2"
+SemanticLayer: "00-origin"
+semantic_index:
+  purpose: "Genesis Origin Layer - Declarations and Meta-Vision"
+  description: "00-origin 是 SharedBrain 的起点，定义了系统的“为什么”。它包含元愿景框架、核心宣言、身份定义以及长期发展的蓝图。"
+  maturity: 100
+  status: "ACTIVE"
+  child_dirs:
+    - "01-meta-vision"
+    - "02-meta-arch"
+    - "03-manifesto"
+    - "04-identity"
+    - "05-blueprint"
+    - "06-values"
+    - "07-legacy"

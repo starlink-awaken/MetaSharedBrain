@@ -1,0 +1,20 @@
+---
+id: gene-intrinsic-self-critique
+type: thematic
+created: 2026-02-23T16:29:45.266555Z
+tags: ['gene', 'planning', 'self-critique', 'deepmind', 'harvest']
+utility_score: 0.97
+---
+
+# Gene: Intrinsic Self-Critique
+
+# Gene: Intrinsic Self-Critique (Google DeepMind 2512.24103)
+
+## Pattern
+Iterative Refinement without external verifier. Plan -> Critique -> Accumulate Failure -> Re-plan.
+
+## Triggers
+Complex planning tasks, multi-step execution, high-constraint environments.
+
+## Expression Template
+Execute iterative self-critique loop for {plan_goal} using PDDL domain knowledge.

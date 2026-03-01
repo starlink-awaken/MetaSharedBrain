@@ -1,0 +1,330 @@
+{
+  "timestamp": "2026-02-28T14:56:28.127159",
+  "version": "1.0.0",
+  "audits": {
+    "architecture": {
+      "status": "PASS",
+      "checks": [
+        {
+          "name": "Genesis Origin Layer (L-2)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/00-origin",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Philosophy Layer (L-1)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/01-philosophy",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Heaven Layer (L0)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/02-heaven",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Vision Layer (L1)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/03-vision",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Governance Layer (L2)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/04-governance",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Actors Layer (L3)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/05-actors",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Context Layer (L3)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/06-context",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Memory Layer (L4)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/07-memory",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Infrastructure Layer (L4)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Output Layer (L4)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/09-output",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        },
+        {
+          "name": "Support Layer (L4)",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/10-support",
+          "exists": true,
+          "status": "✅",
+          "has_index": true
+        }
+      ]
+    },
+    "governance": {
+      "status": "PASS",
+      "components": [
+        {
+          "name": "l0_auditor_v2.py",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure/02-systems/governance/l0_auditor_v2.py",
+          "exists": true,
+          "status": "✅",
+          "size": 5166,
+          "valid": true
+        },
+        {
+          "name": "in_situ_governor.py",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure/02-systems/governance/in_situ_governor.py",
+          "exists": true,
+          "status": "✅",
+          "size": 34012,
+          "valid": true
+        },
+        {
+          "name": "health_manager.py",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure/02-systems/governance/health_manager.py",
+          "exists": true,
+          "status": "✅",
+          "size": 33147,
+          "valid": true
+        },
+        {
+          "name": "ils_gateway.py",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure/02-systems/governance/ils_gateway.py",
+          "exists": true,
+          "status": "✅",
+          "size": 13765,
+          "valid": true
+        },
+        {
+          "name": "evo_engine.py",
+          "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure/02-systems/governance/evo_engine.py",
+          "exists": true,
+          "status": "✅",
+          "size": 6841,
+          "valid": true
+        }
+      ],
+      "audit_logs_count": 0
+    },
+    "age": {
+      "status": "PASS",
+      "components": [
+        {
+          "name": "age_engine.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "policy_engine.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "capability_manager.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "execution_engine.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "scheduler.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "feedback_analyzer.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "adaptive_learning.py",
+          "exists": true,
+          "status": "✅"
+        },
+        {
+          "name": "mapek.py",
+          "exists": true,
+          "status": "✅"
+        }
+      ],
+      "capabilities": [
+        "health_capability.py",
+        "terminology_capability.py",
+        "economy_capability.py",
+        "example_capability.py",
+        "compliance_capability.py",
+        "evolution_capability.py",
+        "welfare_capability.py",
+        "performance_capability.py",
+        "security_capability.py",
+        "notification_capability.py"
+      ],
+      "capabilities_count": 10,
+      "test_count": 20
+    },
+    "documentation": {
+      "status": "PASS",
+      "documents": [
+        {
+          "path": "README.md",
+          "exists": true,
+          "status": "✅",
+          "size": 7984
+        },
+        {
+          "path": "AGENTS.md",
+          "exists": true,
+          "status": "✅",
+          "size": 2217
+        },
+        {
+          "path": "00-origin/INDEX.md",
+          "exists": true,
+          "status": "✅",
+          "size": 743
+        },
+        {
+          "path": "02-heaven/INDEX.md",
+          "exists": true,
+          "status": "✅",
+          "size": 666
+        },
+        {
+          "path": "04-governance/INDEX.md",
+          "exists": true,
+          "status": "✅",
+          "size": 615
+        },
+        {
+          "path": "08-infrastructure/INDEX.md",
+          "exists": true,
+          "status": "✅",
+          "size": 813
+        }
+      ],
+      "rfc_count": 24
+    },
+    "code_quality": {
+      "status": "PASS",
+      "metrics": {
+        "total_py_files": 764,
+        "test_files": 176,
+        "test_ratio": 23.04,
+        "large_files": 57
+      }
+    },
+    "security": {
+      "status": "PASS",
+      "checks": [
+        {
+          "pattern": "password",
+          "description": "密码",
+          "found_count": 0,
+          "status": "✅"
+        },
+        {
+          "pattern": "api_key",
+          "description": "API密钥",
+          "found_count": 0,
+          "status": "✅"
+        },
+        {
+          "pattern": "secret",
+          "description": "密钥",
+          "found_count": 2,
+          "status": "⚠️"
+        },
+        {
+          "pattern": "token",
+          "description": "令牌",
+          "found_count": 2,
+          "status": "⚠️"
+        }
+      ]
+    },
+    "system_health": {
+      "status": "PASS",
+      "health_checks": [
+        {
+          "system": "age",
+          "path": "08-infrastructure/02-systems/age",
+          "exists": true,
+          "status": "✅",
+          "file_count": 55
+        },
+        {
+          "system": "governance",
+          "path": "08-infrastructure/02-systems/governance",
+          "exists": true,
+          "status": "✅",
+          "file_count": 56
+        },
+        {
+          "system": "hive",
+          "path": "08-infrastructure/02-systems/hive",
+          "exists": true,
+          "status": "✅",
+          "file_count": 28
+        },
+        {
+          "system": "core",
+          "path": "08-infrastructure/02-systems/core",
+          "exists": true,
+          "status": "✅",
+          "file_count": 6
+        }
+      ]
+    }
+  },
+  "summary": {
+    "overall_status": "✅ PASS",
+    "total_issues": 0,
+    "total_warnings": 8,
+    "total_successes": 5
+  },
+  "issues": [],
+  "warnings": [
+    "大文件可能需要重构: synapse.py (1984 行)",
+    "大文件可能需要重构: synapse.py (1630 行)",
+    "大文件可能需要重构: ils_core.py (1538 行)",
+    "大文件可能需要重构: test_sprint0_calibration.py (1516 行)",
+    "大文件可能需要重构: sharedbrain-interface.py (1349 行)",
+    "可能存在硬编码密钥: 2 个文件",
+    "可能存在硬编码令牌: 2 个文件",
+    "状态目录不存在"
+  ],
+  "successes": [
+    "L0 审计系统运行正常，0 条记录",
+    "AGE 系统有 10 个能力",
+    "AGE 策略配置完整",
+    "系统有 24 个 RFC 文档",
+    "安全系统已部署"
+  ]
+}

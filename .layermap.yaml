@@ -1,0 +1,253 @@
+# SharedBrain Layer Mapping Configuration
+# 文件路径到 Layer 级别的映射规则，用于自动化治理权限检查
+#
+# 文档 ID: GVM-003-CFG
+# 版本: v4.0.0
+# 更新时间: 2026-02-15
+# 作者: @Worker-Antigravity
+# 关联任务: T-107 Ground Truth Verification + 推演链对齐
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# §1 Layer 映射规则 (File Path → Layer)
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#
+# 十柱架构 (00-10) → 七级推演链 (L-2 ~ L4)
+#
+# 推演公理 (⊢): 任何 L-n 的存在必须在 L-(n-1) 中找到其合法推演依据
+# 权威来源: METAX.md §1.1, 02-heaven/05-fabrication/architecture.md
+#
+#   L-2 (ORIGIN)   ← 00-origin:       元愿景/宣言 — 系统存在的理由，几乎永远不变
+#   L-1 (PHILOSOPHY)← 01-philosophy:   12维度哲学框架 — 世界观重构级变更
+#         ↓ ⊢₁ 抽象化
+#   L0  (HEAVEN)    ← 02-heaven:       天道法则 — 强约束但可通过 RFC+@Prime 演化
+#         ↓ ⊢₂ 愿景化
+#   L1  (VISION)    ← 03-vision:       使命/战略/路线图 — @Prime + Board
+#         ↓ ⊢₃ 治理化
+#   L2  (GOVERN)    ← 04-governance:   标准/协议 — RFC 流程管控
+#         ↓ ⊢₄ 角色化
+#   L3  (EXECUTE)   ← 05-actors, 06-context: 角色实例化与上下文
+#         ↓ ⊢₅ 实例化
+#   L4  (OPERATE)   ← 07~10, 99:      日常运营数据
+#
+
+layer_mapping:
+  # ───────────────────────────────────────────────────────────────────────────
+  # L-2: 起源层 (修改权限: Circle -∞ — 仅 @Prime 亲自操作)
+  # 系统存在的「元理由」。修改此层 = 重新定义系统存在的目的。
+  # 约束级别: ⛔ GENESIS-LOCKED — 创世后封印
+  # ───────────────────────────────────────────────────────────────────────────
+  "L-2":
+    - "00-origin/**"                        # 起源层: 元愿景、宣言、身份、蓝图
+    #   00-origin/01-meta-vision/           #   元愿景 — 系统为何被创造
+    #   00-origin/03-manifesto/             #   宣言 — Digital Species 核心定义
+    #   00-origin/04-identity/              #   身份 — @Prime 是谁
+    #   00-origin/05-blueprint/             #   蓝图 — 系统终极形态
+    #   00-origin/06-legacy/                #   遗产 — 历史与传承
+    #   00-origin/07-values/                #   价值观 — 不可变核心价值
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L-1: 哲学层 (修改权限: Circle -∞ — 仅 @Prime 亲自操作)
+  # 12 维度哲学框架。修改此层 = 重写系统的认知基础设施。
+  # 约束级别: ⛔ AXIOM-LOCKED — 公理级锁定
+  # ───────────────────────────────────────────────────────────────────────────
+  "L-1":
+    - "01-philosophy/**"                    # 哲学层: 宪法、维度体系、理论
+    #   01-philosophy/01-constitution/      #   宪法: philosophy-constitution, philosophy-charter
+    #   01-philosophy/02-dimensions/        #   维度: primitives, hierarchy, 各维度 _index
+    #   01-philosophy/03-theory/            #   理论体系:
+    #     03-theory/01-cognition/           #     认知: reasoning, memory-system
+    #     03-theory/02-modeling/            #     建模: object, action, rule (OBR)
+    #     03-theory/03-architecture/        #     架构: agent-patterns, cloud-edge, relation-*
+    #     03-theory/04-verification/        #     验证
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L0: 天道层 (修改权限: Circle 0 — God Mode, RFC+@Prime 批准可演化)
+  # 法则层。强约束但非绝对不变 — 可通过正式 RFC 提案演化。
+  # 约束级别: 🔴 SEALED — 密封，RFC 流程可解封
+  # ───────────────────────────────────────────────────────────────────────────
+  L0:
+    - "SOUL.md"                             # 统一入口 — 意识对齐与冷启动协议
+    - ".layermap.yaml"                      # Layer 映射配置（自举文档）
+    - "02-heaven/**"                        # 天道层: 公理/元规则/三观/伦理/架构/记忆本体
+    #   02-heaven/01-being/                 #   存在论: prime-axiom, cosmology
+    #   02-heaven/02-cognition/             #   认知论: worldview, terminology
+    #   02-heaven/03-constraint/            #   约束系统: meta-rules, ethics-law, governance-law
+    #   02-heaven/04-dynamics/              #   动力系统: gene-pool, incubator, samsara-pool, auto-trigger
+    #   02-heaven/05-fabrication/           #   构建规则: architecture, task-model, model-standard, file-system
+    #   02-heaven/06-mnemosyne/             #   记忆本体: mnemosyne
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L1: 愿景层 (修改权限: Circle 0-1 — @Prime + Board)
+  # 使命、战略与路线图。董事会级别决策。
+  # 约束级别: 🟠 STRATEGIC — 战略级管控
+  # ───────────────────────────────────────────────────────────────────────────
+  L1:
+    - "03-vision/**"                        # 愿景层: 使命、战略、路线图
+    #   03-vision/01-mission/               #   使命
+    #   03-vision/02-strategy/              #   战略
+    #   03-vision/03-roadmap/               #   路线图
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L2: 治理层 (修改权限: Circle 0-1 — RFC 流程管控)
+  # 标准与协议。宪法化治理的执行规范。
+  # 约束级别: 🟡 GOVERNED — RFC 流程管控
+  # ───────────────────────────────────────────────────────────────────────────
+  L2:
+    - "04-governance/**"                    # 治理层: 宪法、标准、协议
+    #   04-governance/01-constitution/      #   宪法性文档
+    #   04-governance/02-standards/         #   标准: soul-interface, document-standard, governance-ops...
+    #   04-governance/03-protocols/         #   协议: c-hive, rfc, multi-worker-framework...
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L3: 执行层 (修改权限: Circle 0-2 — @Prime + Board + Strategy)
+  # 角色实例与活跃上下文。日常操作中最高频的治理层。
+  # 约束级别: 🟢 OPERATIONAL — 操作级
+  # ───────────────────────────────────────────────────────────────────────────
+  L3:
+    - "05-actors/**"                        # 角色层: Board, Executives, Workers, Tasks
+    #   05-actors/01-board/                 #   董事会: B.D.S.K.
+    #   05-actors/02-executives/            #   执行层
+    #   05-actors/03-workers/               #   Workers: @worker-*.md (~20 个 Worker Profile)
+    #   05-actors/04-tasks/                 #   任务: global-todo, deferred-todo, Active_Sprint/
+    - "06-context/**"                       # 上下文: 活跃 RFC、项目、会话
+    #   06-context/10-inbox/                #   待处理
+    #   06-context/20-projects/             #   活跃项目
+    #   06-context/30-areas/                #   长期维护领域
+    #   06-context/90-archives/             #   归档资产
+
+  # ───────────────────────────────────────────────────────────────────────────
+  # L4: 运营层 (修改权限: Circle 0-3 — 所有授权角色)
+  # 日常运营数据：记忆、基础设施、产出、支持工具。
+  # 约束级别: ⚪ OPEN — 开放
+  # ───────────────────────────────────────────────────────────────────────────
+  L4:
+    - "07-memory/**"
+    - "08-infrastructure/**"
+    - "09-output/**"
+    - "10-support/**"
+    - "_brain/**"
+    - "99-backup/**"
+    - "tests/**"                            # 测试文件
+    - "**/*.tmp"                            # 临时文件
+    - "**/*.log"                            # 日志文件
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# §2 特殊规则 (Exceptions)
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# RFC-029: AMP Contract Extensions
+# 后缀契约：匹配下列后缀的文件在非核心层级自动标记为 ignored
+contract_extensions:
+  - ".db-shm"
+  - ".db-wal"
+  - ".log"
+  - ".tmp"
+  - ".bak"
+  - ".coverage"
+  - ".pyc"
+  - ".DS_Store"
+
+# 白名单保护层级：这些层级的文件不受后缀契约影响
+white_list_layers:
+  - "L-2"
+  - "L-1"
+  - "L0"
+  - "L1"
+  - "L2"
+
+exceptions:
+  # 公开资源 — 无需权限检查，任何人可读可写
+  # 这些文件是「入口文件」，不属于任何层级，为所有角色提供导航
+  readonly:
+    - "README.md"                           # 门面 — 人类入口
+    - "AGENTS.md"                           # 项目速查卡 — Codegen 工具入口
+    - "METAX.md"                            # 推理引擎 — 方法论框架
+    - "CLAUDE.md"                           # Claude Code 平台适配器
+    - "CONTRIBUTING.md"                     # 贡献指南 (重定向页)
+    - "LICENSE"                             # 许可证
+
+  # 完全排除治理检查的路径
+  ignored:
+    - ".git/**"                             # Git 版本控制
+    - ".claude/**"                          # Claude Code 配置
+    - ".obsidian/**"                        # Obsidian 编辑器配置
+    - ".vscode/**"                          # VS Code 编辑器配置
+    - ".serena/**"                          # Serena 配置
+    - ".spec-workflow/**"                   # Spec Workflow 配置
+    - ".ruff_cache/**"                      # Ruff 缓存
+    - ".DS_Store"                           # macOS 系统文件
+    - "node_modules/**"                     # Node.js 依赖 (如有)
+    - "__pycache__/**"                      # Python 缓存 (如有)
+    - "99-backup/**"                        # 备份目录 (历史数据，不受治理约束)
+    - ".venv/**"                            # Python 虚拟环境
+    - ".pytest_cache/**"                    # Pytest 缓存
+    - ".github/**"                          # GitHub 配置 (可选)
+    - ".conductor/**"                       # Conductor 任务管理 (隐藏)
+    - "conductor"                           # Conductor 软链接 (兼容性)
+    - ".runtime/**"                         # 系统运行态临时文件
+    - ".omc/**"                             # OMC 状态管理
+    - ".sisyphus/**"                        # Sisyphus 任务持久化
+    - ".smart-env/**"                       # 环境管理状态
+    - ".coverage"                           # 覆盖率数据
+    - "**/*.db-shm"                         # SQLite 共享内存
+    - "**/*.db-wal"                         # SQLite 预写日志
+    - "**/__pycache__/**"                   # 强化 Python 缓存忽略
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# §3 推演链完整性 (Derivation Chain Integrity)
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#
+# 推演链与治理映射的完整对应关系:
+#
+#   ┌──────────────────────────────────────────────────────────────────────┐
+#   │  推演层级    十柱目录          治理级别     约束     修改权限        │
+#   ├──────────────────────────────────────────────────────────────────────┤
+#   │  L-2 起源    00-origin/        GENESIS     ⛔       @Prime only    │
+#   │  L-1 哲学    01-philosophy/    AXIOM       ⛔       @Prime only    │
+#   │  L0  天道    02-heaven/        SEALED      🔴       RFC+@Prime     │
+#   │  L1  愿景    03-vision/        STRATEGIC   🟠       @Prime+Board   │
+#   │  L2  治理    04-governance/    GOVERNED    🟡       RFC 流程       │
+#   │  L3  执行    05-actors/06-ctx  OPERATIONAL 🟢       授权角色       │
+#   │  L4  运营    07~10,99,tests    OPEN        ⚪       所有授权       │
+#   └──────────────────────────────────────────────────────────────────────┘
+#
+#   推演方向 (⊢): L-2 → L-1 → L0 → L1 → L2 → L3 → L4
+#   依赖方向:      仅允许 L-n 依赖 L-(n-1)，禁止反向依赖
+#   修改影响:      修改 L-n 层可能导致所有 L-(n+1)..L4 需要级联审查
+#
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# §4 用户身份配置 (User Identity - Optional)
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#
+# Phase 1 MVP 从环境变量读取，Phase 2+ 可以从此配置文件读取
+#
+# 示例:
+# user:
+#   circle: 3                               # Circle 级别 (0-4)
+#   role: "Worker"                          # RACI 角色
+#   name: "Worker-Antigravity"              # 用户名称
+#
+# 环境变量方式（Phase 1 推荐）:
+#   export SHAREDBRAIN_USER_CIRCLE=3
+#   export SHAREDBRAIN_USER_ROLE="Worker"
+#   export SHAREDBRAIN_USER_NAME="Worker-Antigravity"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# §5 映射规则说明 (Mapping Logic)
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+#
+# 匹配优先级 (从高到低):
+#   1. 精确匹配 — "SOUL.md" 直接匹配 L0
+#   2. 目录前缀 — "00-origin/03-manifesto/manifesto.md" 匹配 "00-origin/**" → L-2
+#   3. 通配符   — "tests/test_governance.py" 匹配 "tests/**" → L4
+#   4. 默认规则 — 未匹配的文件默认为 L4
+#
+# 冲突解决:
+#   - 如果一个文件同时匹配多个规则，取 Layer 数值最小（权限要求最高）的规则
+#   - 示例: 若某文件同时匹配 L0 和 L4 规则，取 L0
+#   - 注意: L-2 < L-1 < L0 < L1 < ... < L4（数值越小越严格）
+#
+# 特殊规则:
+#   - "readonly" 文件无需权限检查，任何人可读可写（视为公开资源）
+#   - "ignored" 文件完全排除检查，不受治理约束

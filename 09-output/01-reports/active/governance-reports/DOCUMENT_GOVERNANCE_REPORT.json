@@ -1,0 +1,665 @@
+{
+  "timestamp": "2026-02-28T15:03:27.835338",
+  "root_docs": [
+    {
+      "name": "AGENTS.md",
+      "size": 2217,
+      "lines": 47,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Matrix",
+        "Status": "ACTIVE",
+        "Version": "1.0.1",
+        "Owner": "'@Prime'",
+        "Authority": "02-heaven/05-fabrication/architecture.md",
+        "Created": "'2026-02-28'",
+        "Updated": "'2026-02-28'",
+        "Layer": "L4",
+        "Maturity": "100",
+        "Constraint": "REQUIRED"
+      },
+      "modified": "2026-02-28T11:13:42.629016"
+    },
+    {
+      "name": "AGE_COMPLETE_SUMMARY.md",
+      "size": 17149,
+      "lines": 620,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Complete Summary",
+        "Status": "MILESTONE",
+        "Date": "2026-02-28",
+        "Project": "AGE (Autonomous Governance Engine)",
+        "Milestone": "Phase 0 Complete + Phase 1 Foundation 70%"
+      },
+      "modified": "2026-02-28T12:25:20.202585"
+    },
+    {
+      "name": "AGE_ECONOMY_MIGRATION_SUMMARY.md",
+      "size": 5528,
+      "lines": 204,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Migration Summary",
+        "Status": "COMPLETE",
+        "Migration": "EconomySubscriber → EconomyCapability",
+        "Date": "2026-02-28",
+        "Phase": "AGE Phase 2 (Migration #5)"
+      },
+      "modified": "2026-02-28T13:55:51.383575"
+    },
+    {
+      "name": "AGE_EVOLUTION_MIGRATION_SUMMARY.md",
+      "size": 11617,
+      "lines": 361,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Migration Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Migration": "EvolutionSubscriber → EvolutionCapability",
+        "Phase": "Phase 2 - Third Capability Migration"
+      },
+      "modified": "2026-02-28T13:49:38.229059"
+    },
+    {
+      "name": "AGE_FINAL_SUMMARY.md",
+      "size": 9704,
+      "lines": 366,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T14:11:19.441733"
+    },
+    {
+      "name": "AGE_FUTURE_EXECUTIVE_SUMMARY.md",
+      "size": 7503,
+      "lines": 277,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T14:41:52.702476"
+    },
+    {
+      "name": "AGE_HEALTH_MIGRATION_SUMMARY.md",
+      "size": 9677,
+      "lines": 320,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Migration Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Migration": "HealthSubscriber → HealthCapability",
+        "Phase": "Phase 2 - Second Capability Migration"
+      },
+      "modified": "2026-02-28T13:44:12.133642"
+    },
+    {
+      "name": "AGE_PHASE1_PROGRESS.md",
+      "size": 10394,
+      "lines": 410,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Progress Report",
+        "Status": "IN_PROGRESS",
+        "Version": "0.2.0",
+        "Created": "2026-02-28",
+        "Updated": "2026-02-28",
+        "Phase": "Phase 1 Complete + Phase 2 Started"
+      },
+      "modified": "2026-02-28T13:44:23.093755"
+    },
+    {
+      "name": "AGE_PHASE2_COMPLETE.md",
+      "size": 10135,
+      "lines": 271,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Phase Summary",
+        "Status": "COMPLETE",
+        "Phase": "AGE Phase 2 - Pulse Subscriber Migration",
+        "Date": "2026-02-28",
+        "Authority": "RFC-036"
+      },
+      "modified": "2026-02-28T13:56:37.827214"
+    },
+    {
+      "name": "AGE_PHASE3_PHASE4_COMPLETE.md",
+      "size": 11560,
+      "lines": 408,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Phase Summary",
+        "Status": "COMPLETE",
+        "Phases": "AGE Phase 3 & 4",
+        "Date": "2026-02-28",
+        "Authority": "RFC-036"
+      },
+      "modified": "2026-02-28T14:09:02.083247"
+    },
+    {
+      "name": "AGE_PROJECT_COMPLETE.md",
+      "size": 13666,
+      "lines": 474,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Project Summary",
+        "Status": "PHASE_0_COMPLETE",
+        "Version": "1.0.0",
+        "Created": "2026-02-28",
+        "Layer": "L0"
+      },
+      "modified": "2026-02-28T11:54:16.252399"
+    },
+    {
+      "name": "AGE_PROPOSAL_SUMMARY.md",
+      "size": 9421,
+      "lines": 348,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Proposal Summary",
+        "Status": "READY_FOR_REVIEW",
+        "Version": "1.0.0",
+        "Created": "2026-02-28",
+        "Layer": "L0"
+      },
+      "modified": "2026-02-28T11:47:24.305904"
+    },
+    {
+      "name": "AGE_SESSION_2026-02-28_COMPLETE.md",
+      "size": 10845,
+      "lines": 394,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Session Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Session": "Complete Day - 3 Migrations",
+        "Phase": "Phase 1 Complete + Phase 2 60%"
+      },
+      "modified": "2026-02-28T13:50:30.015224"
+    },
+    {
+      "name": "AGE_SESSION_2026-02-28_PART2.md",
+      "size": 9179,
+      "lines": 367,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Session Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Session": "Part 2 - Health Migration",
+        "Phase": "Phase 2 - Capability Migration"
+      },
+      "modified": "2026-02-28T13:45:11.908450"
+    },
+    {
+      "name": "AGE_SESSION_SUMMARY_2026-02-28.md",
+      "size": 13800,
+      "lines": 540,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Session Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Session": "AGE Phase 1 Foundation Development"
+      },
+      "modified": "2026-02-28T12:11:44.954446"
+    },
+    {
+      "name": "AGE_WELFARE_MIGRATION_SUMMARY.md",
+      "size": 4236,
+      "lines": 157,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Migration Summary",
+        "Status": "COMPLETE",
+        "Migration": "WelfareSubscriber → WelfareCapability",
+        "Date": "2026-02-28",
+        "Phase": "AGE Phase 2 (Migration #4)"
+      },
+      "modified": "2026-02-28T13:55:26.282285"
+    },
+    {
+      "name": "CHANGELOG.md",
+      "size": 7246,
+      "lines": 167,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T11:19:52.951356"
+    },
+    {
+      "name": "CODE_OF_CONDUCT.md",
+      "size": 2048,
+      "lines": 51,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T10:06:21.371573"
+    },
+    {
+      "name": "CONFIGURATION.md",
+      "size": 1472,
+      "lines": 60,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Config",
+        "Status": "ACTIVE",
+        "Version": "1.0",
+        "Owner": "'@Prime'",
+        "Created": "2026-02-19",
+        "Layer": "L4"
+      },
+      "modified": "2026-02-24T09:39:05.122590"
+    },
+    {
+      "name": "CONTRIBUTING.md",
+      "size": 4086,
+      "lines": 149,
+      "has_frontmatter": true,
+      "metadata": {
+        "Status": "ACTIVE",
+        "Version": "1.0.0",
+        "Owner": "'@Board'",
+        "Authority": "04-governance/INDEX.md",
+        "Created": "'2026-02-20'",
+        "Updated": "'2026-02-21'",
+        "Layer": "L4",
+        "Constraint": "REQUIRED",
+        "Type": "Standard"
+      },
+      "modified": "2026-02-27T09:23:21.902084"
+    },
+    {
+      "name": "GOVERNANCE_AUDIT_SUMMARY.md",
+      "size": 9996,
+      "lines": 365,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Audit Report",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Auditor": "'@Prime'",
+        "Authority": "04-governance",
+        "Version": "1.0.0"
+      },
+      "modified": "2026-02-28T14:57:45.745428"
+    },
+    {
+      "name": "INTEGRATION_SUMMARY.md",
+      "size": 2826,
+      "lines": 132,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Summary",
+        "Status": "COMPLETE",
+        "Created": "2026-02-28",
+        "Layer": "L4"
+      },
+      "modified": "2026-02-28T11:35:49.455280"
+    },
+    {
+      "name": "METAX.md",
+      "size": 3824,
+      "lines": 122,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Knowledge",
+        "Status": "ACTIVE",
+        "Version": "1.1",
+        "Owner": "'@Prime'",
+        "Created": "2026-02-18",
+        "Updated": "2026-02-28",
+        "Layer": "L1",
+        "Authority": "04-governance/INDEX.md"
+      },
+      "modified": "2026-02-28T11:20:23.130587"
+    },
+    {
+      "name": "README.md",
+      "size": 7984,
+      "lines": 221,
+      "has_frontmatter": true,
+      "metadata": {
+        "Status": "ACTIVE",
+        "Version": "5.4.1",
+        "Owner": "'@Prime'",
+        "Authority": "README.md/INDEX.md",
+        "Created": "2026-02-15",
+        "Updated": "2026-02-28",
+        "Layer": "L4",
+        "Constraint": "REQUIRED",
+        "Type": "Knowledge"
+      },
+      "modified": "2026-02-28T11:32:03.841917"
+    },
+    {
+      "name": "SECURITY.md",
+      "size": 2890,
+      "lines": 88,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T10:06:21.371618"
+    },
+    {
+      "name": "SOUL.md",
+      "size": 27336,
+      "lines": 770,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Knowledge",
+        "Status": "ACTIVE",
+        "Version": "1.3.0",
+        "Owner": "'@Prime'",
+        "Created": "2026-02-18",
+        "Updated": "2026-02-28",
+        "Layer": "L0",
+        "Maturity": "100",
+        "Constraint": "IMMUTABLE"
+      },
+      "modified": "2026-02-28T11:21:10.211585"
+    },
+    {
+      "name": "TODO-AGE-FUTURE-IMPLEMENTATION.md",
+      "size": 10216,
+      "lines": 387,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Global TODO",
+        "Status": "PENDING",
+        "Priority": "P2 (中优先级 - 战略项目)",
+        "Owner": "'@Prime'",
+        "Created": "2026-02-28",
+        "Estimated": "1920 小时 (12 个月)"
+      },
+      "modified": "2026-02-28T14:52:47.976608"
+    },
+    {
+      "name": "TODO-AGE-FUTURE.md",
+      "size": 15488,
+      "lines": 526,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T14:41:04.327321"
+    },
+    {
+      "name": "WORK_COMPLETE_SUMMARY.md",
+      "size": 5249,
+      "lines": 220,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Summary",
+        "Status": "COMPLETE",
+        "Version": "1.0.0",
+        "Owner": "'@Marker'",
+        "Created": "2026-02-28",
+        "Layer": "L4"
+      },
+      "modified": "2026-02-28T11:19:29.800121"
+    },
+    {
+      "name": "WORK_SESSION_COMPLETE.md",
+      "size": 7815,
+      "lines": 293,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Session Summary",
+        "Status": "COMPLETE",
+        "Date": "2026-02-28",
+        "Layer": "L4"
+      },
+      "modified": "2026-02-28T11:48:10.976934"
+    },
+    {
+      "name": "findings.md",
+      "size": 3449,
+      "lines": 95,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T13:59:20.021985"
+    },
+    {
+      "name": "progress.md",
+      "size": 1928,
+      "lines": 55,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T14:09:19.232154"
+    },
+    {
+      "name": "runbook.md",
+      "size": 17314,
+      "lines": 679,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Runbook",
+        "Status": "ACTIVE",
+        "Version": "1.0.0",
+        "Owner": "'@Prime'",
+        "Authority": "02-heaven/05-fabrication/architecture.md",
+        "Created": "'2026-02-26'",
+        "Layer": "L4",
+        "Maturity": "80",
+        "Constraint": "REQUIRED"
+      },
+      "modified": "2026-02-28T12:51:56.972914"
+    },
+    {
+      "name": "state-of-the-union.md",
+      "size": 1609,
+      "lines": 28,
+      "has_frontmatter": true,
+      "metadata": {
+        "Type": "Status",
+        "Status": "ACTIVE",
+        "Version": "5.4.0",
+        "Owner": "'@Prime'",
+        "Created": "2026-02-24",
+        "Updated": "2026-02-27",
+        "Layer": "L4"
+      },
+      "modified": "2026-02-28T12:52:01.163837"
+    },
+    {
+      "name": "task_plan.md",
+      "size": 3978,
+      "lines": 123,
+      "has_frontmatter": false,
+      "metadata": {},
+      "modified": "2026-02-28T14:09:59.204313"
+    }
+  ],
+  "subdirs": {
+    "00-origin": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/00-origin",
+      "file_count": 12,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "01-philosophy": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/01-philosophy",
+      "file_count": 6,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "02-heaven": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/02-heaven",
+      "file_count": 10,
+      "md_count": 3,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "test_shield.md",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "03-vision": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/03-vision",
+      "file_count": 9,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "04-governance": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/04-governance",
+      "file_count": 12,
+      "md_count": 3,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "governance-handbook.md",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "05-actors": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/05-actors",
+      "file_count": 9,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "06-context": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/06-context",
+      "file_count": 8,
+      "md_count": 3,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "01-registry.md",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "07-memory": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/07-memory",
+      "file_count": 21,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "08-infrastructure": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/08-infrastructure",
+      "file_count": 10,
+      "md_count": 3,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "bulletin.md",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "09-output": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/09-output",
+      "file_count": 10,
+      "md_count": 3,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        "audit-graph.json",
+        ".layermap.yaml",
+        "project-apex-phase1-retro-20260226.md",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "10-support": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/10-support",
+      "file_count": 10,
+      "md_count": 2,
+      "has_index": true,
+      "has_readme": false,
+      "files": [
+        ".layermap.yaml",
+        "INDEX.md",
+        "AGENTS.md"
+      ]
+    },
+    "docs": {
+      "path": "/Users/xiamingxing/Workspace/SharedBrain/docs",
+      "file_count": 6,
+      "md_count": 2,
+      "has_index": false,
+      "has_readme": false,
+      "files": [
+        "index.rst",
+        "Makefile",
+        "conf.py",
+        "runbook.md",
+        "state-of-the-union.md"
+      ]
+    }
+  },
+  "issues": [
+    "AGE 总结文档过多: 9 个"
+  ],
+  "recommendations": [
+    {
+      "priority": "HIGH",
+      "category": "归档",
+      "action": "将 9 个 AGE 总结文档归档到 09-output/age-summaries/",
+      "files": [
+        "AGE_COMPLETE_SUMMARY.md",
+        "AGE_ECONOMY_MIGRATION_SUMMARY.md",
+        "AGE_EVOLUTION_MIGRATION_SUMMARY.md",
+        "AGE_FINAL_SUMMARY.md",
+        "AGE_FUTURE_EXECUTIVE_SUMMARY.md",
+        "AGE_HEALTH_MIGRATION_SUMMARY.md",
+        "AGE_PROPOSAL_SUMMARY.md",
+        "AGE_SESSION_SUMMARY_2026-02-28.md",
+        "AGE_WELFARE_MIGRATION_SUMMARY.md"
+      ]
+    },
+    {
+      "priority": "LOW",
+      "category": "清理",
+      "action": "清理 6 个临时数据库文件",
+      "files": [
+        "test_amp.db-shm",
+        "test_amp.db-wal",
+        "test_audit.db",
+        "test_hive_memory.db-shm",
+        "test_hive_memory.db-wal",
+        "age_alerts.db"
+      ]
+    },
+    {
+      "priority": "MEDIUM",
+      "category": "文档",
+      "action": "为 1 个目录创建 INDEX.md",
+      "files": [
+        "docs"
+      ]
+    }
+  ]
+}

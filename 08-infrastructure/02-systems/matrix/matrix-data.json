@@ -1,0 +1,476 @@
+{
+  "nodes": [
+    {
+      "id": "08-ILSGateway",
+      "pillar": 8,
+      "layer": 2,
+      "name": "ILS Gateway",
+      "type": "INFRA",
+      "status": "ACTIVE",
+      "maturity": 86,
+      "last_evolved": "2026-02-17T12:50:44.698932",
+      "metrics": {
+        "total_events": 28,
+        "synced_events": 0,
+        "pending_events": 28,
+        "sync_rate": 0.0,
+        "event_types": {
+          "pulse_start": 6,
+          "system_sense": 5,
+          "external_perception": 4,
+          "intent_prediction": 5,
+          "system_evolution": 3,
+          "pulse_end": 3,
+          "memory_sync_skipped": 2
+        },
+        "avg_event_interval_seconds": 133.537,
+        "context_load": 0.4501,
+        "drift_seconds": 0.0,
+        "low_maturity_nodes": 0,
+        "external_findings": 0,
+        "prediction_confidence": 0.3,
+        "prediction_source": "fallback",
+        "timestamp": 1771303844.698805
+      }
+    },
+    {
+      "id": "08-CryptEngine",
+      "pillar": 8,
+      "layer": 2,
+      "name": "Crypt Engine",
+      "type": "INFRA",
+      "status": "ACTIVE",
+      "maturity": 72,
+      "last_evolved": "2026-02-17T12:50:44.698938",
+      "metrics": {
+        "total_events": 28,
+        "synced_events": 0,
+        "pending_events": 28,
+        "sync_rate": 0.0,
+        "event_types": {
+          "pulse_start": 6,
+          "system_sense": 5,
+          "external_perception": 4,
+          "intent_prediction": 5,
+          "system_evolution": 3,
+          "pulse_end": 3,
+          "memory_sync_skipped": 2
+        },
+        "avg_event_interval_seconds": 133.537,
+        "context_load": 0.4501,
+        "drift_seconds": 0.0,
+        "low_maturity_nodes": 0,
+        "external_findings": 0,
+        "prediction_confidence": 0.3,
+        "prediction_source": "fallback",
+        "timestamp": 1771303844.698805
+      }
+    },
+    {
+      "id": "rfc-theory-20260215-01",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-theory-20260215-01",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-grand-unification-protocol-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-grand-unification-protocol-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-audit-framework-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-audit-framework-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-ten-pillar-placement-20260215",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-ten-pillar-placement-20260215",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-fine-grained-permission-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-fine-grained-permission-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-hot-loading-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-hot-loading-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-comprehensive-audit-system-20260217",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-comprehensive-audit-system-20260217",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-observability-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-observability-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-agentic-workflow-enhancement-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-agentic-workflow-enhancement-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-genesis-epoch-3-symbiosis-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-genesis-epoch-3-symbiosis-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-ten-pillar-antigravity-review-20260215",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-ten-pillar-antigravity-review-20260215",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-review-process-upgrade-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-review-process-upgrade-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-neural-link-prototype-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-neural-link-prototype-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-skillforge-marketplace-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-skillforge-marketplace-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-phase-3-symbiosis-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-phase-3-symbiosis-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-agentic-workflow-quality-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-agentic-workflow-quality-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-argus-exploration-engine-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-argus-exploration-engine-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-capability-system-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-capability-system-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-lightweight-audit-system-20260217",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-lightweight-audit-system-20260217",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-agent-protocol-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-agent-protocol-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-proposal-governance-system-20260217",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-proposal-governance-system-20260217",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-self-check-hardening-p1-p2-20260217",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-self-check-hardening-p1-p2-20260217",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-protocol-20260215-02",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-protocol-20260215-02",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-protocol-negotiation-v1-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-protocol-negotiation-v1-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-self-check-hardening-package-20260217",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-self-check-hardening-package-20260217",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-neuroflow-sop-mechanism-20260216",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-neuroflow-sop-mechanism-20260216",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "rfc-protocol",
+      "pillar": 6,
+      "layer": 1,
+      "name": "RFC: rfc-protocol",
+      "type": "CONTEXT",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-InSituGovernor",
+      "pillar": 8,
+      "layer": 2,
+      "name": "In-situ Governor",
+      "type": "INFRA",
+      "status": "ACTIVE",
+      "maturity": 72,
+      "last_evolved": "2026-02-17T12:50:44.698940",
+      "metrics": {
+        "total_events": 28,
+        "synced_events": 0,
+        "pending_events": 28,
+        "sync_rate": 0.0,
+        "event_types": {
+          "pulse_start": 6,
+          "system_sense": 5,
+          "external_perception": 4,
+          "intent_prediction": 5,
+          "system_evolution": 3,
+          "pulse_end": 3,
+          "memory_sync_skipped": 2
+        },
+        "avg_event_interval_seconds": 133.537,
+        "context_load": 0.4501,
+        "drift_seconds": 0.0,
+        "low_maturity_nodes": 0,
+        "external_findings": 0,
+        "prediction_confidence": 0.3,
+        "prediction_source": "fallback",
+        "timestamp": 1771303844.698805
+      }
+    },
+    {
+      "id": "10-SharedBrainBridge",
+      "pillar": 10,
+      "layer": 2,
+      "name": "SharedBrain Bridge",
+      "type": "INFRA",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "00-origin",
+      "pillar": 0,
+      "layer": 3,
+      "name": "Genesis Origin Layer - Declarations and Meta-Vision",
+      "maturity": 100,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "02-heaven",
+      "pillar": 2,
+      "layer": 3,
+      "name": "Heaven Layer - Universal Meta-Rules and Laws",
+      "maturity": 100,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "03-vision",
+      "pillar": 3,
+      "layer": 3,
+      "name": "Vision Layer - Strategy, Roadmap and Mission",
+      "maturity": 85,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "08-infrastructure",
+      "pillar": 8,
+      "layer": 3,
+      "name": "Infrastructure Layer - Systems, Hive and Core",
+      "maturity": 86,
+      "status": "ACTIVE",
+      "last_evolved": "2026-02-17T12:50:44.698942",
+      "metrics": {
+        "total_events": 28,
+        "synced_events": 0,
+        "pending_events": 28,
+        "sync_rate": 0.0,
+        "event_types": {
+          "pulse_start": 6,
+          "system_sense": 5,
+          "external_perception": 4,
+          "intent_prediction": 5,
+          "system_evolution": 3,
+          "pulse_end": 3,
+          "memory_sync_skipped": 2
+        },
+        "avg_event_interval_seconds": 133.537,
+        "context_load": 0.4501,
+        "drift_seconds": 0.0,
+        "low_maturity_nodes": 0,
+        "external_findings": 0,
+        "prediction_confidence": 0.3,
+        "prediction_source": "fallback",
+        "timestamp": 1771303844.698805
+      }
+    },
+    {
+      "id": "04-governance",
+      "pillar": 4,
+      "layer": 3,
+      "name": "Governance Layer - Standards, Protocols and RFCs",
+      "maturity": 90,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "05-actors",
+      "pillar": 5,
+      "layer": 3,
+      "name": "Actors Layer - Roles, Agents and Workers",
+      "maturity": 92,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "10-support",
+      "pillar": 10,
+      "layer": 3,
+      "name": "Support Layer - Scripts, Tools and Templates",
+      "maturity": 80,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "07-memory",
+      "pillar": 7,
+      "layer": 3,
+      "name": "Memory Layer - Feedback, Knowledge and State",
+      "maturity": 82,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "09-output",
+      "pillar": 9,
+      "layer": 3,
+      "name": "Output Layer - Reports and Archives",
+      "maturity": 75,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "01-philosophy",
+      "pillar": 1,
+      "layer": 3,
+      "name": "Philosophy Layer - Meta-Meta Model and Methodology",
+      "maturity": 100,
+      "status": "ACTIVE"
+    },
+    {
+      "id": "06-context",
+      "pillar": 6,
+      "layer": 3,
+      "name": "Context Layer - RFCs, Projects and Sessions",
+      "maturity": 88,
+      "status": "ACTIVE"
+    }
+  ],
+  "relations": [
+    {
+      "source": "08-ILSGateway",
+      "target": "08-CryptEngine",
+      "relation_type": "DEPENDS_ON",
+      "strength": 1.142,
+      "frequency": 2
+    },
+    {
+      "source": "10-SharedBrainBridge",
+      "target": "08-ILSGateway",
+      "relation_type": "DEPENDS_ON",
+      "strength": 1.142,
+      "frequency": 2
+    },
+    {
+      "source": "08-ILSGateway",
+      "target": "08-InSituGovernor",
+      "relation_type": "COMPOSES",
+      "strength": 1.142,
+      "frequency": 2
+    },
+    {
+      "source": "08-ILSGateway",
+      "target": "08-InSituGovernor",
+      "relation_type": "COMPOSES",
+      "strength": 1.142,
+      "frequency": 2
+    },
+    {
+      "source": "08-ILSGateway",
+      "target": "08-CryptEngine",
+      "relation_type": "DEPENDS_ON",
+      "strength": 1.142,
+      "frequency": 2
+    }
+  ]
+}

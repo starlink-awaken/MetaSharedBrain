@@ -1,0 +1,18 @@
+{
+  "timestamp": 1771553292.851042,
+  "dimensions": {
+    "capability_maturity": 0.85,
+    "file_integrity": 1.0,
+    "arch_rationality": 0.95,
+    "stability": 0.0,
+    "completeness": 0.92,
+    "vision_alignment": 0.65,
+    "intelligence_ratio": 0.74,
+    "turing_completeness": 0.85,
+    "dependency_graph": 0.88,
+    "cross_layer_mapping": 0.78,
+    "scalability": 0.92,
+    "evolvability": 0.88
+  },
+  "global_health_index": 0.514
+}

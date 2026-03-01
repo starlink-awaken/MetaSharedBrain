@@ -1,0 +1,18 @@
+{
+  "id": "80c1aa22-08d3-475f-8bdc-adb9daee15b1",
+  "timestamp": 1771495435.8760698,
+  "type": "pulse_end",
+  "payload": {
+    "cycle_id": "2af59a76-5e6b-4093-9821-7ae1b1eb895f",
+    "status": "success",
+    "duration_seconds": 7.985
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

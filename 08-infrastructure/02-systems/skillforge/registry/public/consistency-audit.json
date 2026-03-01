@@ -1,0 +1,11 @@
+{
+  "id": "consistency-audit",
+  "name": "SSOT Consistency Audit",
+  "version": "1.0.0",
+  "description": "Deep audit of SSOT alignment between .layermap.yaml and physical structure.",
+  "spec": {
+    "runtime": "Python",
+    "entrypoint": "10-support/01-scripts/consistency-audit.py",
+    "provides_capability": "ssot-audit"
+  }
+}

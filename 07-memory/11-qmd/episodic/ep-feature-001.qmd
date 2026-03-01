@@ -1,0 +1,15 @@
+---
+id: ep-feature-001
+type: episodic
+created: 2026-02-28T15:28:07.855144Z
+tags: ['feature', 'qmd', 'storage']
+links: ['ep-track1-001']
+utility_score: 0.8
+---
+
+# 新功能：qmd 存储
+
+## 优势
+1. 减少 token 消耗
+2. 按需加载
+3. 结构化索引

@@ -1,0 +1,150 @@
+{
+  "version": "5.4.1",
+  "epoch": "EPOCH_BETA",
+  "capabilities": [
+    {
+      "id": "CAP-L-2-recursive_reflection-030",
+      "name": "Recursive Self-Reflection",
+      "layer": "L-2",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "The ability to back-propagate empirical evidence into high-level axioms and meta-rules."
+    },
+    {
+      "id": "CAP-L0-zk_poa_v2-011",
+      "name": "ZK-PoA 2.0 Hardening",
+      "layer": "L0",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Hardware-level identity locking with zero-knowledge proof verification for core access."
+    },
+    {
+      "id": "CAP-L2-back_propagation-030",
+      "name": "Governance Back-propagation",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 0.95,
+      "desc": "Standard operating procedure for transforming L4 operational data into L2 governance standards."
+    },
+    {
+      "id": "CAP-L2-pro_gene-014",
+      "name": "Pro-GENE Logic Scaffolding",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 0.98,
+      "desc": "Multi-stage intent penetration and fragment-level sovereign signing for system prompts."
+    },
+    {
+      "id": "CAP-L2-nectar_reward_loop-015",
+      "name": "Nectar Reward Loop",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 0.95,
+      "desc": "Automated economic metabolism including Minting, Staking, Slashing, and Dividends."
+    },
+    {
+      "id": "CAP-L2-amp_metabolism-029",
+      "name": "AMP Adaptive De-noising",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Tri-stage noise filtering (Semantic, Physical, Evolutionary) to optimize cognitive bandwidth."
+    },
+    {
+      "id": "CAP-L2-pdd_engine-020",
+      "name": "PDD Engine — Proposal-Driven Dev",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Unified proposal lifecycle: brain propose → tasks → close → retro. HIVE_CORE.db as SSOT."
+    },
+    {
+      "id": "CAP-L3-evo_loop_rsi-012",
+      "name": "Evo-Loop RSI Engine",
+      "layer": "L3",
+      "status": "REALIZED",
+      "cci": 0.92,
+      "desc": "Recursive Self-Improvement loop analyzing audit logs to generate autonomous defensive patches."
+    },
+    {
+      "id": "CAP-L3-genemaster_pipeline-002",
+      "name": "GeneMaster Birth→Death→Rebirth",
+      "layer": "L3",
+      "status": "REALIZED",
+      "cci": 0.88,
+      "desc": "Agent identity lifecycle: store_residuals() on death, load_residuals() on rebirth via role_residuals table."
+    },
+    {
+      "id": "CAP-L4-structural_memory-028",
+      "name": "SQLite Structural Memory",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "High-performance SQLite vector storage replacing JSON cache for millisecond-level retrieval."
+    },
+    {
+      "id": "CAP-L4-hive_pulse_engine-026",
+      "name": "Decoupled Hive Pulse",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Modular heartbeat system (Ring 1-3) driven by EventBus subscribers, replacing monolithic Pulsar."
+    },
+    {
+      "id": "CAP-L4-immune_response-032",
+      "name": "Immune Response Visualization",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 0.90,
+      "desc": "Ring 4: ImmuneSubscriber scans L0 audit DB every 6 pulses → threat_overlay.json (CLEAN/WARN/CRITICAL)."
+    },
+    {
+      "id": "CAP-L4-subconscious_dreaming-033",
+      "name": "Subconscious Knowledge Dreaming",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 0.88,
+      "desc": "Ring 5: DreamingSubscriber consolidates knowledge every 4 pulses → dream_reports/ (stale genes, orphan RFCs, cache bloat)."
+    },
+    {
+      "id": "CAP-L4-visual_gravity_ui-016",
+      "name": "3D Gravity Dashboard",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 0.95,
+      "desc": "Real-time 3D knowledge graph visualization with bi-directional gravitational control."
+    },
+    {
+      "id": "CAP-L4-eventlog_3pc-005",
+      "name": "Atomic 3PC EventLog",
+      "layer": "L4",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Synchronized persistence across SQLite, Git, and Vector backends."
+    },
+    {
+      "id": "CAP-L2-governance_pulse_subscriber-035",
+      "name": "Governance Pulse Subscriber (Ring 6)",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 0.85,
+      "desc": "Ring 6: GovernancePulseSubscriber scans recently modified .md files every 2 pulses — 3-tier (L1/L2/L3) compliance check. Publishes governance.violation events."
+    },
+    {
+      "id": "CAP-L2-self_governance_gates-035",
+      "name": "Self-Governance Gates (Pre-commit + CI)",
+      "layer": "L2",
+      "status": "REALIZED",
+      "cci": 0.95,
+      "desc": "4-gate pre-commit hook (.githooks/pre-commit): ruff lint → file size → governance check (0 errors) → version sync. Mirrored in CI workflow."
+    },
+    {
+      "id": "CAP-L-2-soul_constitution_v130-035",
+      "name": "SOUL v1.3.0 — Digital Life Constitution",
+      "layer": "L-2",
+      "status": "REALIZED",
+      "cci": 1.0,
+      "desc": "Existence manifesto, ontological foundation (epistemology, ethics), and full life-cycle state machine (BIRTH→ALPHA→BETA→PRODUCTION→DORMANT→DEATH→REBIRTH)."
+    }
+  ]
+}

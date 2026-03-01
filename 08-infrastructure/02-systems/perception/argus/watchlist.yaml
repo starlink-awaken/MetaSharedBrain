@@ -1,0 +1,13 @@
+sources:
+  - name: "Hacker News"
+    url: "https://news.ycombinator.com/rss"
+    type: "rss"
+    tags: ["tech", "news"]
+  - name: "OpenAI Blog"
+    url: "https://openai.com/blog/rss/"
+    type: "rss"
+    tags: ["ai", "research"]
+  - name: "Anthropic Blog"
+    url: "https://www.anthropic.com/index.xml"
+    type: "rss"
+    tags: ["ai", "safety"]

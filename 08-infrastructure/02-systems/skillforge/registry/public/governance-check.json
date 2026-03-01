@@ -1,0 +1,11 @@
+{
+  "id": "governance-check",
+  "name": "Governance Compliance Audit",
+  "version": "1.0.0",
+  "description": "Audits the system for governance violations (metadata, structure, naming).",
+  "spec": {
+    "runtime": "Python",
+    "entrypoint": "10-support/01-scripts/governance-check.py",
+    "provides_capability": "compliance-audit"
+  }
+}

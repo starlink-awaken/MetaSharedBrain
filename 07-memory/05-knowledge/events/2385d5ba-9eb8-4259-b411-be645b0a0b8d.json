@@ -1,0 +1,12 @@
+{
+  "id": "2385d5ba-9eb8-4259-b411-be645b0a0b8d",
+  "timestamp": 1771284503.517598,
+  "type": "pulse_start",
+  "payload": {
+    "timestamp": 1771284503.517478
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  }
+}

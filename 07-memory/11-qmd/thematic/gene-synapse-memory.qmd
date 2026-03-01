@@ -1,0 +1,18 @@
+---
+id: gene-synapse-memory
+type: thematic
+created: 2026-02-23T15:27:47.191109Z
+tags: ['gene', 'memory', 'synapse', 'harvest']
+utility_score: 0.98
+---
+
+# Gene: Synapse Memory
+
+## Pattern
+Spreading Activation on Episodic-Semantic Graph.
+
+## Triggers
+Long-term memory retrieval, causal reasoning.
+
+## Expression Template
+Execute graph-walk with energy propagation for {query}.

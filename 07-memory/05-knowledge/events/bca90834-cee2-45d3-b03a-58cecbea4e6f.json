@@ -1,0 +1,17 @@
+{
+  "id": "bca90834-cee2-45d3-b03a-58cecbea4e6f",
+  "timestamp": 1771495461.981365,
+  "type": "pulse_start",
+  "payload": {
+    "timestamp": 1771495461.981291,
+    "interval_seconds": 0
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

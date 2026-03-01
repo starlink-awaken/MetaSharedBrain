@@ -1,0 +1,21 @@
+{
+  "roles": {
+    "@Worker-Antigravity": {
+      "objective": "Achieve System Singularity through Hardened Defense and Aesthetic Code.",
+      "key_results": [
+        {"id": "KR1", "desc": "Reduce P0 technical debt to zero.", "target": 1.0, "current": 0.95},
+        {"id": "KR2", "desc": "Maintain system coherence above 0.8.", "target": 0.8, "current": 0.42},
+        {"id": "KR3", "desc": "Successfully implement RFC-013 Hive Mind foundation.", "target": 1.0, "current": 0.2}
+      ],
+      "cci_score": 0.92
+    },
+    "pulsar-agent": {
+      "objective": "Ensure Homeostasis and Rhythmic Integrity.",
+      "key_results": [
+        {"id": "KR1", "desc": "Zero heartbeat skips in 100 cycles.", "target": 100, "current": 14},
+        {"id": "KR2", "desc": "Sync Event Log latency < 100ms.", "target": 100, "current": 250}
+      ],
+      "cci_score": 0.85
+    }
+  }
+}

@@ -1,0 +1,35 @@
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Runtime & Packages
+node_modules/
+.runtime/
+dist/
+build/
+.next/
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# Internal Brain State
+.git/
+.brain/
+.agent/
+.gemini/
+.serena/
+.crush/
+.claude/
+.sisyphus/
+.smart-env/
+.synapse/
+
+# Backups & Archives
+99-backup/
+Archive/
+backups/
+11-backups/
+09-output/02-archive/

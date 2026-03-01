@@ -1,0 +1,241 @@
+name: refactor-flow
+version: 1.0.0
+type: development
+
+metadata:
+  owner: Worker-Claude
+  created: 2026-02-16
+  updated: 2026-02-16
+  description: Standardized code refactoring workflow with quality gates and validation
+  tags:
+    - refactoring
+    - code-quality
+    - development
+    - sop
+
+context:
+  required_skills:
+    - code-review
+    - git-master
+  required_context:
+    - 04-governance/03-standards/quality-standards.md
+    - 05-actors/03-workers/README.md
+  prerequisites:
+    - Git repository initialized
+    - Feature branch created
+    - Base branch identified
+  timeout: 3600
+
+constraints:
+  allowed_roles:
+    - Worker-Claude
+    - Worker-*
+  min_priority: INT-2
+  max_parallel: 2
+
+steps:
+  - name: analyze-codebase
+    type: automated
+    priority: critical
+    execute_on: always
+    description: Analyze code structure and identify refactoring opportunities
+    action:
+      tool: code-review
+      parameters:
+        analysis_type: refactoring-opportunities
+        scope: all
+        include_tests: true
+    outputs:
+      artifacts:
+        - 04-governance/05-09-output/01-reports/refactor-analysis.json
+      messages:
+        - Code analysis complete, found N refactoring opportunities
+    timeout: 600
+    retry_policy:
+      max_attempts: 3
+      backoff: exponential
+
+  - name: plan-refactoring
+    type: manual
+    priority: critical
+    execute_on: success
+    dependencies:
+      - analyze-codebase
+    description: Review analysis and create refactoring plan
+    action:
+      instructions: |
+        1. Review the refactor-analysis.json report
+        2. Prioritize refactoring opportunities by impact
+        3. Group related changes
+        4. Create step-by-step refactoring plan
+        5. Estimate effort for each change
+    outputs:
+      artifacts:
+        - 04-governance/04-sops/refactor-plan.md
+    timeout: 300
+
+  - name: implement-refactoring
+    type: automated
+    priority: critical
+    execute_on: success
+    dependencies:
+      - plan-refactoring
+    description: Execute refactoring changes according to plan
+    action:
+      tool: edit
+      parameters:
+        follow_plan: true
+        preserve_tests: true
+    outputs:
+      artifacts:
+        - modified source files
+        - refactoring-log.json
+      updates:
+        - Updated source files
+        - Preserved test suite
+    timeout: 1800
+    retry_policy:
+      max_attempts: 2
+      backoff: fixed
+
+  - name: run-tests
+    type: automated
+    priority: critical
+    execute_on: success
+    dependencies:
+      - implement-refactoring
+    description: Run test suite to verify no regressions
+    action:
+      tool: test
+      parameters:
+        coverage: true
+        verbose: true
+    outputs:
+      artifacts:
+        - 04-governance/05-09-output/01-reports/test-results.json
+      messages:
+        - Test execution completed
+    timeout: 300
+    retry_policy:
+      max_attempts: 3
+      backoff: exponential
+
+  - name: quality-gate-review
+    type: validation
+    priority: critical
+    execute_on: success
+    dependencies:
+      - run-tests
+    description: Quality gate check before completion
+    action:
+      criteria: |
+        All tests must pass with coverage >= 80%
+        No new lint errors
+        No new security vulnerabilities
+        All refactoring goals achieved
+    outputs:
+      messages:
+        - Quality gate passed
+    timeout: 60
+
+  - name: create-commit
+    type: automated
+    priority: important
+    execute_on: success
+    dependencies:
+      - quality-gate-review
+    description: Create git commit for refactoring changes
+    action:
+      tool: git-master
+      parameters:
+        action: commit
+        message_template: "refactor(scope): description"
+        add_all: true
+    outputs:
+      messages:
+        - Commit created successfully
+    timeout: 60
+
+  - name: notify-completion
+    type: notification
+    priority: optional
+    execute_on: success
+    dependencies:
+      - create-commit
+    description: Notify team about completed refactoring
+    action:
+      tool: notification
+      parameters:
+        channel: hive
+        message_template: |
+          Refactoring completed: {name}
+          Files modified: {count}
+          Test coverage: {coverage}%
+    outputs:
+      messages:
+        - Notification sent to Hive
+    timeout: 30
+
+  - name: error-handler
+    type: manual
+    priority: critical
+    execute_on: failure
+    dependencies:
+      - analyze-codebase
+      - implement-refactoring
+      - run-tests
+    description: Handle errors during refactoring process
+    action:
+      instructions: |
+        1. Identify error source
+        2. Review logs and error messages
+        3. Determine if rollback needed
+        4. Document issue and solution
+        5. Update playbook if needed
+    outputs:
+      artifacts:
+        - 04-governance/05-09-output/01-reports/error-report.md
+    timeout: 600
+
+quality_gates:
+  - name: test-coverage
+    condition: test_coverage >= 80
+    severity: blocking
+    action_on_fail: Stop refactoring, improve coverage
+
+  - name: no-regressions
+    condition: failed_tests == 0
+    severity: blocking
+    action_on_fail: Debug and fix before continuing
+
+  - name: lint-clean
+    condition: new_lint_errors == 0
+    severity: warning
+    action_on_fail: Document and create follow-up task
+
+documentation:
+  examples:
+    - title: Simple refactor
+      description: Refactor a single function
+      parameters:
+        scope: single-file
+        tests: required
+    - title: Large refactor
+      description: Refactor entire module
+      parameters:
+        scope: module
+        tests: required
+        review: required
+
+  troubleshooting:
+    - issue: Tests failing after refactor
+      solution: Check test dependencies, verify logic changes
+    - issue: Coverage decreased
+      solution: Add tests for new code paths
+    - issue: Lint errors introduced
+      solution: Fix style issues, consider pre-commit hooks
+
+  references:
+    - ../02-standards/quality-standards.md
+    - ../03-protocols/c-hive.md
+    - ../../../01-philosophy/quality-engineering.md

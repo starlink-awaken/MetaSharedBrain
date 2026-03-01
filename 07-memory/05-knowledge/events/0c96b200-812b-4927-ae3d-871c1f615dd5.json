@@ -1,0 +1,21 @@
+{
+  "id": "0c96b200-812b-4927-ae3d-871c1f615dd5",
+  "timestamp": 1771495435.038343,
+  "type": "external_perception",
+  "payload": {
+    "count": 30,
+    "sample": [
+      "Sizing chaos",
+      "27-year-old Apple iBooks can connect to Wi-Fi and download official updates",
+      "15 years of FP64 segmentation, and why the Blackwell Ultra breaks the pattern"
+    ]
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}

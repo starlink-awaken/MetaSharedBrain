@@ -1,0 +1,21 @@
+{
+  "id": "e25b5cf8-a897-4239-b083-5661217e2ddc",
+  "timestamp": 1771502331.368277,
+  "type": "external_perception",
+  "payload": {
+    "count": 9,
+    "sample": [
+      "GitHub Trending: open-mercato/open-mercato",
+      "GitHub Trending: apps/copilot-pull-request-reviewer",
+      "GitHub Trending: HailToDodongo/pyrite64"
+    ]
+  },
+  "backends": {
+    "git": "pending",
+    "vector": "pending"
+  },
+  "hashes": {
+    "git_commit": null,
+    "vector_embedding": null
+  }
+}
